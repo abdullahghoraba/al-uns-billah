@@ -33,7 +33,8 @@
     "off": "Imezimwa",
     "mb": "MB",
     "search": "Tafuta",
-    "noResults": "Hakuna matokeo"
+    "noResults": "Hakuna matokeo",
+    "copy": "Nakili"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "Kijani-bluu cha kawaida",
     "athkarOptions": "Chaguo za kusoma na kuhesabu adhkari",
     "athanSettings": "Mipangilio ya adhana",
-    "citiesCredit": "Orodha ya miji: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "Orodha ya miji: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "Weka skrini iwake unaposoma Qur’ani",
+    "continuous": "Kisomo mfululizo",
+    "continuousHint": "Msahafu hucheza kila sura kama rekodi moja, kama sheikh alivyoisoma, si aya baada ya aya (kwa wasomaji walio nayo). Kurudia aya ili kuhifadhi hubaki aya kwa aya."
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "Ukurasa uliochapishwa hujaza skrini kila wakati kama msahafu wa karatasi, na aya zake hazihami. Ukubwa wa maandishi ni kwa maandishi yanayofuatana.",
     "printOffline": "Ukurasa huu uliochapishwa unahitaji intaneti mara ya kwanza, hivyo maandishi mfululizo yanaonyeshwa.",
     "backTo": "Rudi ukurasa {{page}}",
-    "glanceTitle": "Tafsir al-Muyassar:"
+    "glanceTitle": "Tafsir al-Muyassar:",
+    "sheetDisplay": "Mwonekano",
+    "sheetListen": "Kusikiliza",
+    "orderActions": "Mpangilio wa vitufe vya aya",
+    "orderActionsShort": "Panga",
+    "orderActionsSub": "Kinachoonekana kwanza unapogusa aya",
+    "orderActionsHint": "Buruta kila kitufe kwa mshiko wake kuvipanga upendavyo. Vitufe {{n}} vya kwanza vinaonekana mara moja ukigusa aya; vingine viko kwenye «Zaidi».",
+    "orderActionsShownEnd": "Hadi hapa vinaonekana mara moja",
+    "orderActionsReset": "Rejesha mpangilio wa awali"
   },
   "quran": {
     "title": "Kurani",
@@ -652,7 +664,16 @@
     "reciters": "Wasomaji",
     "ayat": "aya",
     "anyOrder": "Aya zenye maneno haya yote",
-    "ayatResults": "Aya"
+    "ayatResults": "Aya",
+    "finderHint": "Sura na aya, au neno",
+    "finderTips": "Andika jina la sura na namba ya aya kwenda huko, au neno au kifungu kuona aya zote zenye hicho.",
+    "goTo": "Nenda",
+    "suraWord": "Sura",
+    "recentSearches": "Utafutaji wa karibuni",
+    "clearRecent": "Futa",
+    "ayatCount": "Aya {{count}}",
+    "similarWords": "Maneno yenye herufi zilezile",
+    "showMore": "Onyesha zaidi"
   },
   "qibla": {
     "title": "Kibla",
@@ -758,7 +779,13 @@
     "importNote": "Unaweza kuleta tafsiri uliyo na nakala yake (faili ya JSON yenye maandishi kwa kila aya, yenye funguo kama \"1:1\"). Huhifadhiwa kwenye simu yako, hufanya kazi bila mtandao na haitumwi popote.",
     "translation": "Tafsiri ya maana",
     "translations": "Tafsiri za maana za Kurani",
-    "translationsNote": "Tafsiri moja inayojulikana kwa kila lugha kutoka maktaba ya quran.com, huhifadhiwa kwenye simu baada ya kupakuliwa. Tafsiri huwasilisha maana; si Kurani yenyewe."
+    "translationsNote": "Tafsiri moja inayojulikana kwa kila lugha kutoka maktaba ya quran.com, huhifadhiwa kwenye simu baada ya kupakuliwa. Tafsiri huwasilisha maana; si Kurani yenyewe.",
+    "intro": "Utangulizi",
+    "introOf": "Utangulizi wa sura {{name}}",
+    "allTafsirs": "Tafsiri zote",
+    "searchTafsirs": "Tafuta tafsiri au tarjama",
+    "groupArabic": "Tafsiri za Kiarabu",
+    "groupOther": "Tafsiri za lugha nyingine"
   },
   "athan": {
     "title": "Mipangilio ya adhana",
@@ -1559,7 +1586,25 @@
     "wsHeard": "Usomaji wako",
     "wsSkipped": "Uliacha neno hili",
     "wsPrev": "Kosa lililotangulia",
-    "wsNext": "Kosa linalofuata"
+    "wsNext": "Kosa linalofuata",
+    "forgot": "Nimesahau",
+    "forgotTitle": "Imesahauliwa",
+    "forgot_next": "Sehemu iliyobaki ya aya",
+    "forgot_start": "Mwanzo wa aya",
+    "forgot_whole": "Aya",
+    "forgotCounts": "Kinachoonyeshwa hapa kinahesabiwa kama kusahau katika alama zako. Kisome kisha uendelee.",
+    "forgotNextWord": "Neno linalofuata",
+    "forgotWholeAyah": "Aya nzima",
+    "forgotWord": "Ulisahau, ukaonyeshwa",
+    "wsForgot": "Ulisahau hapa na ukaonyeshwa; inahesabiwa kama kosa",
+    "hiddenUntilSaid": "Aya zinabaki zimefichwa hadi uzisome.",
+    "showAyat": "Onyesha aya",
+    "hideAyat": "Ficha aya",
+    "view": "Onyesho la aya",
+    "viewMadinah": "Msahafu wa Madina",
+    "viewShamarly": "Msahafu wa Shamarly",
+    "viewText": "Maandishi",
+    "pageFailed": "Ukurasa wa msahafu haukuweza kupakiwa (unahitaji intaneti mara ya kwanza), kwa hiyo aya zinaonyeshwa kama maandishi."
   },
   "ruqyah": {
     "title": "Ruqya ya kisheria",
@@ -1572,12 +1617,15 @@
     "loop": "Anza ruqya upya inapoisha",
     "offline": "Sauti haikucheza. Angalia intaneti kisha ujaribu tena.",
     "length": "Aya {{count}} za Qur'ani",
+    "times": "al-Fatiha mara saba, al-Ikhlas na Mu'awwidhatayn mara tatu kila moja (kama katika fatwa ya Sheikh Ibn Baz)",
+    "timesCount": "mara {{count}}",
+    "rep": "{{n}} kati ya {{total}}",
     "verses": "Aya za ruqya",
     "playFrom": "Cheza kuanzia",
     "duas": "Kutoka ruqya ya Mtume ﷺ",
     "duasHint": "Zisome mwenyewe, juu yako au juu ya mgonjwa.",
     "radio": "Redio ya ruqya (mubashara)",
-    "credit": "Visomo: everyayah.com · Hadithi kutoka Sahih mbili na Sunan"
+    "credit": "Visomo: mp3quran.net · Hadithi kutoka Sahih mbili na Sunan"
   },
   "mawarith": {
     "title": "Kikokotoo cha mirathi",
@@ -1860,5 +1908,88 @@
     "coverage": "Maneno {{n}} kati ya {{total}} yamekaguliwa.",
     "nothingChecked": "Hakuna kilichoweza kukaguliwa: hakuna sehemu iliyosikika wazi vya kutosha. Soma kwa sauti kubwa kidogo na usimame kidogo mwishoni mwa kila aya.",
     "noMadd": "Hapa hukurefusha; sahihi ni harakat {{expected}}"
+  },
+  "audio": {
+    "title": "Sauti",
+    "search": "Tafuta ibtihal, nashidi na qiraa",
+    "searchReciters": "Tafuta msomaji kwenye orodha",
+    "quran": "Qur’ani",
+    "qiraat": "Qiraa kumi",
+    "mine": "Maktaba yangu",
+    "liked": "Nilizopenda",
+    "playlists": "Orodha za kucheza",
+    "count": "Nyimbo {{n}}",
+    "playlistCount": "Orodha {{n}}",
+    "downloads": "Vilivyopakuliwa",
+    "downloadsHint": "Sikiliza bila mtandao",
+    "recent": "Zilizosikilizwa karibuni",
+    "source": "Ibtihal na nashidi zinatoka kwenye mikusanyiko iliyochapishwa archive.org. Zinachezwa mtandaoni na hupakuliwa tu ukiomba.",
+    "sourcePd": "Kutoka archive.org, imechapishwa kama mali ya umma.",
+    "sourceShared": "Kutoka mkusanyiko ulioshirikiwa na mtumiaji wa archive.org.",
+    "play": "Cheza",
+    "playOnline": "Sikiliza mtandaoni (bila kupakua)",
+    "playNext": "Cheza inayofuata",
+    "addToQueue": "Ongeza kwenye foleni",
+    "like": "Penda",
+    "unlike": "Ondoa kwenye nilizopenda",
+    "addToPlaylist": "Ongeza kwenye orodha",
+    "removeDownload": "Futa upakuaji",
+    "download": "Pakua usikilize bila mtandao",
+    "goToArtist": "Nenda kwa msanii",
+    "removeFromPlaylist": "Ondoa kwenye orodha hii",
+    "likedToast": "Imeongezwa kwenye nilizopenda",
+    "unlikedToast": "Imeondolewa",
+    "willPlayNext": "Itacheza inayofuata",
+    "addedToQueue": "Imeongezwa kwenye foleni",
+    "newPlaylist": "Orodha mpya",
+    "addedTo": "Imeongezwa kwenye “{{name}}”",
+    "alreadyIn": "Tayari iko kwenye “{{name}}”",
+    "created": "“{{name}}” imeundwa",
+    "playlistName": "Jina la orodha",
+    "listenOnline": "Sikiliza mtandaoni",
+    "speed": "Kasi",
+    "nowPlaying": "Inacheza sasa",
+    "more": "Zaidi",
+    "playlist": "Orodha",
+    "saved": "Imehifadhiwa kwenye kifaa",
+    "upNext": "Inayofuata",
+    "nothingPlaying": "Hakuna kinachocheza",
+    "shuffle": "Changanya",
+    "previous": "Iliyotangulia",
+    "next": "Inayofuata",
+    "openPlayer": "Fungua kicheza",
+    "streams": "Inacheza mtandaoni",
+    "minutes": "Dak {{n}}",
+    "addAllToPlaylist": "Ongeza zote kwenye orodha",
+    "clearRecent": "Futa historia",
+    "rename": "Badilisha jina",
+    "deletePlaylist": "Futa orodha",
+    "browse": "Vinjari sauti",
+    "onlineHint": "unaweza kusikiliza mtandaoni bila kupakua",
+    "sectionHints": {
+      "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi na wengine",
+      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi na Ali Mahmoud",
+      "anasheed": "Nashidi za imani na za familia, bila ala za muziki",
+      "kids": "Nyimbo za kufundisha na visa vya mitume kwa watoto, bila ala za muziki"
+    },
+    "empty": {
+      "liked": "Gusa ♡ kwenye wimbo wowote uuone hapa.",
+      "downloads": "Nyimbo ulizopakua zinaonekana hapa na hucheza bila intaneti.",
+      "recent": "Unachosikiliza kinaonekana hapa.",
+      "playlist": "Orodha hii iko tupu: ongeza kutoka menyu ya wimbo wowote (⋮).",
+      "playlists": "Tengeneza orodha ya sura, ibtihalat na nashidi kwa mpangilio upendao."
+    },
+    "sections": {
+      "ibtihalat": "Ibtihal na tawshih",
+      "recitations": "Qiraa adimu",
+      "anasheed": "Nashidi bila muziki",
+      "kids": "Nashidi za watoto"
+    },
+    "repeat": {
+      "off": "Rudia: zima",
+      "all": "Rudia zote",
+      "one": "Rudia moja"
+    },
+    "savedCount": "Kwenye simu hii: {{count}} kati ya {{total}}"
   }
 }

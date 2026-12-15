@@ -33,7 +33,8 @@
     "off": "O'chiq",
     "mb": "MB",
     "search": "Qidirish",
-    "noResults": "Natija yoʻq"
+    "noResults": "Natija yoʻq",
+    "copy": "Nusxa olish"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "Klassik feruza",
     "athkarOptions": "Zikr o'qish va sanash sozlamalari",
     "athanSettings": "Azon sozlamalari",
-    "citiesCredit": "Shaharlar ro'yxati: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "Shaharlar ro'yxati: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "Qur’on o‘qiyotganda ekranni yoniq qoldirish",
+    "continuous": "Uzluksiz tilovat",
+    "continuousHint": "Mushaf har bir surani shayx qanday o‘qigan bo‘lsa, bitta yozuv sifatida ijro etadi, oyatma-oyat emas (shunday yozuvi bor qorilar uchun). Yodlash uchun oyatni takrorlash oyatma-oyat qoladi."
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "Bosma sahifa qog‘oz mushafdek har doim ekranni to‘ldiradi, oyatlari joyidan siljimaydi. Matn o‘lchami uzluksiz matnga tegishli.",
     "printOffline": "Bu bosma sahifa birinchi marta ochilganda internet talab qiladi, shuning uchun uzluksiz matn koʻrsatildi.",
     "backTo": "{{page}}-sahifaga qaytish",
-    "glanceTitle": "Tafsir al-Muyassar:"
+    "glanceTitle": "Tafsir al-Muyassar:",
+    "sheetDisplay": "Ko‘rinish",
+    "sheetListen": "Tinglash",
+    "orderActions": "Oyat tugmalari tartibi",
+    "orderActionsShort": "Tartib",
+    "orderActionsSub": "Oyatga tegilganda avval chiqadiganlar",
+    "orderActionsHint": "Har bir tugmani dastagidan sudrab, o‘zingizga qulay tartibga qo‘ying. Dastlabki {{n}} tasi oyatga tegishingiz bilan chiqadi, qolganlari «Yana» ichida.",
+    "orderActionsShownEnd": "Shu yergacha darhol chiqadi",
+    "orderActionsReset": "Asl tartibni tiklash"
   },
   "quran": {
     "title": "Qur'on",
@@ -652,7 +664,16 @@
     "reciters": "Qorilar",
     "ayat": "oyat",
     "anyOrder": "Bu so'zlarning hammasi bor oyatlar",
-    "ayatResults": "Oyatlar"
+    "ayatResults": "Oyatlar",
+    "finderHint": "Sura va oyat yoki soʻz",
+    "finderTips": "Oʻsha joyga oʻtish uchun sura nomi va oyat raqamini yozing yoki u qatnashgan barcha oyatlarni koʻrish uchun soʻz yoki iborani yozing.",
+    "goTo": "Oʻtish",
+    "suraWord": "Sura",
+    "recentSearches": "Soʻnggi qidiruvlar",
+    "clearRecent": "Tozalash",
+    "ayatCount": "{{count}} ta oyat",
+    "similarWords": "Harflari bir xil soʻzlar",
+    "showMore": "Yana koʻrsatish"
   },
   "qibla": {
     "title": "Qibla",
@@ -758,7 +779,13 @@
     "importNote": "Nusxasi o'zingizda bo'lgan tafsirni import qilishingiz mumkin (\"1:1\" kabi kalitli, har bir oyat uchun matni bo'lgan JSON fayl). U telefoningizda saqlanadi, oflayn ishlaydi va hech qayerga yuborilmaydi.",
     "translation": "Tarjima",
     "translations": "Qur'on ma'nolari tarjimalari",
-    "translationsNote": "quran.com kutubxonasidan har bir til uchun bitta mashhur tarjima, yuklab olingach telefonda saqlanadi. Tarjima ma'noni yetkazadi; u Qur'onning o'zi emas."
+    "translationsNote": "quran.com kutubxonasidan har bir til uchun bitta mashhur tarjima, yuklab olingach telefonda saqlanadi. Tarjima ma'noni yetkazadi; u Qur'onning o'zi emas.",
+    "intro": "Muqaddima",
+    "introOf": "{{name}} surasi muqaddimasi",
+    "allTafsirs": "Barcha tafsirlar",
+    "searchTafsirs": "Tafsir yoki tarjima qidirish",
+    "groupArabic": "Arabcha tafsirlar",
+    "groupOther": "Boshqa tillardagi tafsirlar"
   },
   "athan": {
     "title": "Azon sozlamalari",
@@ -1559,7 +1586,25 @@
     "wsHeard": "Sizning tilovatingiz",
     "wsSkipped": "Bu soʻzni tashlab ketdingiz",
     "wsPrev": "Oldingi xato",
-    "wsNext": "Keyingi xato"
+    "wsNext": "Keyingi xato",
+    "forgot": "Unutdim",
+    "forgotTitle": "Unutilgan",
+    "forgot_next": "Oyatning davomi",
+    "forgot_start": "Oyatning boshi",
+    "forgot_whole": "Oyat",
+    "forgotCounts": "Bu yerda ko‘rsatilgan narsa natijangizda unutilgan deb hisoblanadi. O‘qing va davom eting.",
+    "forgotNextWord": "Keyingi so‘z",
+    "forgotWholeAyah": "Butun oyat",
+    "forgotWord": "Unutilgan, sizga ko‘rsatildi",
+    "wsForgot": "Buni unutdingiz va sizga ko‘rsatildi; xato hisoblanadi",
+    "hiddenUntilSaid": "Oyatlar siz oʻqiguningizcha yashirin turadi.",
+    "showAyat": "Oyatlarni koʻrsatish",
+    "hideAyat": "Oyatlarni yashirish",
+    "view": "Oyatlar ko‘rinishi",
+    "viewMadinah": "Madina mushafi",
+    "viewShamarly": "Shamarli mushafi",
+    "viewText": "Matn",
+    "pageFailed": "Mushaf sahifasini yuklab bo‘lmadi (birinchi marta internet kerak), shuning uchun oyatlar matn sifatida ko‘rsatildi."
   },
   "ruqyah": {
     "title": "Shar'iy ruqya",
@@ -1572,12 +1617,15 @@
     "loop": "Tugagach ruqyani boshidan boshlash",
     "offline": "Ovoz ijro bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.",
     "length": "Qur'ondan {{count}} oyat",
+    "times": "Fotiha yetti marta, Ixlos va Muavvizatayn uch martadan (Shayx Ibn Boz fatvosiga ko'ra)",
+    "timesCount": "{{count}} marta",
+    "rep": "{{n}}/{{total}}",
     "verses": "Ruqya oyatlari",
     "playFrom": "Shu yerdan ijro",
     "duas": "Payg‘ambar ﷺ ruqyasidan",
     "duasHint": "Ularni o‘zingiz, o‘zingizga yoki bemorga o‘qing.",
     "radio": "Ruqya radiosi (jonli)",
-    "credit": "Tilovatlar: everyayah.com · Hadislar ikki Sahih va Sunanlardan"
+    "credit": "Tilovatlar: mp3quran.net · Hadislar ikki Sahih va Sunanlardan"
   },
   "mawarith": {
     "title": "Meros kalkulyatori",
@@ -1860,5 +1908,88 @@
     "coverage": "{{total}} so‘zdan {{n}} tasi tekshirildi.",
     "nothingChecked": "Hech narsa tekshirilmadi: birorta bo‘lak yetarlicha aniq eshitilmadi. Biroz balandroq o‘qing va har oyat oxirida qisqa to‘xtang.",
     "noMadd": "Bu yerda mad qilinmadi; toʻgʻrisi {{expected}} harakat"
+  },
+  "audio": {
+    "title": "Audio",
+    "search": "Ibtihol, nashida va tilovat qidirish",
+    "searchReciters": "Qorilar roʻyxatidan qidirish",
+    "quran": "Qurʼon",
+    "qiraat": "Oʻn qiroat",
+    "mine": "Mening kutubxonam",
+    "liked": "Yoqtirilganlar",
+    "playlists": "Pleylistlar",
+    "count": "{{n}} ta trek",
+    "playlistCount": "{{n}} ta pleylist",
+    "downloads": "Yuklanganlar",
+    "downloadsHint": "Oflayn tinglash",
+    "recent": "Yaqinda tinglangan",
+    "source": "Ibtiholler va nashidalar archive.org da eʼlon qilingan toʻplamlardan. Ular onlayn ijro etiladi va faqat siz soʻrasangiz yuklanadi.",
+    "sourcePd": "archive.org dan, jamoat mulki sifatida eʼlon qilingan.",
+    "sourceShared": "archive.org da foydalanuvchi ulashgan toʻplamdan.",
+    "play": "Ijro",
+    "playOnline": "Onlayn tinglash (yuklamasdan)",
+    "playNext": "Keyingi qilib ijro",
+    "addToQueue": "Navbatga qoʻshish",
+    "like": "Yoqtirish",
+    "unlike": "Yoqtirilganlardan olib tashlash",
+    "addToPlaylist": "Pleylistga qoʻshish",
+    "removeDownload": "Yuklanganni oʻchirish",
+    "download": "Oflayn uchun yuklash",
+    "goToArtist": "Ijrochiga oʻtish",
+    "removeFromPlaylist": "Bu pleylistdan olib tashlash",
+    "likedToast": "Yoqtirilganlarga qoʻshildi",
+    "unlikedToast": "Olib tashlandi",
+    "willPlayNext": "Keyingi ijro etiladi",
+    "addedToQueue": "Navbatga qoʻshildi",
+    "newPlaylist": "Yangi pleylist",
+    "addedTo": "“{{name}}” ga qoʻshildi",
+    "alreadyIn": "Allaqachon “{{name}}” da",
+    "created": "“{{name}}” yaratildi",
+    "playlistName": "Pleylist nomi",
+    "listenOnline": "Onlayn tinglash",
+    "speed": "Tezlik",
+    "nowPlaying": "Hozir ijro etilmoqda",
+    "more": "Yana",
+    "playlist": "Pleylist",
+    "saved": "Qurilmada saqlangan",
+    "upNext": "Keyingilar",
+    "nothingPlaying": "Hech narsa ijro etilmayapti",
+    "shuffle": "Aralash",
+    "previous": "Oldingi",
+    "next": "Keyingi",
+    "openPlayer": "Pleyerni ochish",
+    "streams": "Onlayn ijro etiladi",
+    "minutes": "{{n}} daq",
+    "addAllToPlaylist": "Hammasini pleylistga qoʻshish",
+    "clearRecent": "Tarixni tozalash",
+    "rename": "Qayta nomlash",
+    "deletePlaylist": "Pleylistni oʻchirish",
+    "browse": "Audioni koʻrish",
+    "onlineHint": "yuklamasdan onlayn tinglashingiz mumkin",
+    "sectionHints": {
+      "ibtihalat": "Naqshbandiy, Tubar, Imron, Fashniy, Tuxiy, Ali Mahmud, Bahtimiy va boshqalar",
+      "recitations": "Sayyid Said, Sayyid Mutavalliy, Bahtimiy va Ali Mahmud",
+      "anasheed": "Imoniy va oilaviy nashidalar, cholg‘usiz",
+      "kids": "Bolalar uchun ta’limiy nashidalar va payg‘ambarlar qissalari, cholg‘usiz"
+    },
+    "empty": {
+      "liked": "Bu yerda ko‘rish uchun istalgan trekda ♡ ni bosing.",
+      "downloads": "Yuklab olingan treklar shu yerda, internetsiz ijro etiladi.",
+      "recent": "Tinglaganlaringiz shu yerda ko‘rinadi.",
+      "playlist": "Ro‘yxat bo‘sh: istalgan trek menyusidan (⋮) qo‘shing.",
+      "playlists": "Suralar, ibtihollar va nashidalarni xohlagan tartibda ro‘yxatga yig‘ing."
+    },
+    "sections": {
+      "ibtihalat": "Ibtihol va tavshihlar",
+      "recitations": "Nodir tilovatlar",
+      "anasheed": "Musiqasiz nashidalar",
+      "kids": "Bolalar nashidalari"
+    },
+    "repeat": {
+      "off": "Takror: oʻchiq",
+      "all": "Hammasini takrorlash",
+      "one": "Bittasini takrorlash"
+    },
+    "savedCount": "Bu telefonda: {{total}} tadan {{count}} ta"
   }
 }

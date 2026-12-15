@@ -33,7 +33,8 @@
     "off": "Mati",
     "mb": "MB",
     "search": "Cari",
-    "noResults": "Tiada hasil"
+    "noResults": "Tiada hasil",
+    "copy": "Salin"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "Hijau kebiruan klasik",
     "athkarOptions": "Pilihan bacaan & kiraan zikir",
     "athanSettings": "Tetapan azan",
-    "citiesCredit": "Senarai bandar: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "Senarai bandar: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "Kekalkan skrin menyala semasa membaca al-Quran",
+    "continuous": "Bacaan berterusan",
+    "continuousHint": "Mushaf memainkan setiap surah sebagai satu rakaman, seperti yang dibaca oleh syeikh, bukan ayat demi ayat (bagi qari yang mempunyainya). Mengulang ayat untuk hafazan kekal ayat demi ayat."
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "Halaman bercetak sentiasa memenuhi skrin seperti mushaf kertas, dan ayatnya tidak beralih. Saiz teks digunakan untuk teks bersambung.",
     "printOffline": "Halaman bercetak ini memerlukan internet kali pertama dibuka, jadi teks berterusan dipaparkan.",
     "backTo": "Kembali ke halaman {{page}}",
-    "glanceTitle": "Tafsir al-Muyassar:"
+    "glanceTitle": "Tafsir al-Muyassar:",
+    "sheetDisplay": "Paparan",
+    "sheetListen": "Mendengar",
+    "orderActions": "Susunan butang ayat",
+    "orderActionsShort": "Susun",
+    "orderActionsSub": "Yang dipaparkan dahulu apabila ayat disentuh",
+    "orderActionsHint": "Seret setiap butang melalui pemegangnya untuk menyusunnya mengikut kehendak anda. {{n}} butang pertama terus dipaparkan apabila ayat disentuh; selebihnya dalam “Lagi”.",
+    "orderActionsShownEnd": "Sehingga sini terus dipaparkan",
+    "orderActionsReset": "Pulihkan susunan asal"
   },
   "quran": {
     "title": "Al-Quran",
@@ -652,7 +664,16 @@
     "reciters": "Qari",
     "ayat": "ayat",
     "anyOrder": "Ayat yang mengandungi semua perkataan ini",
-    "ayatResults": "Ayat"
+    "ayatResults": "Ayat",
+    "finderHint": "Surah dan ayat, atau satu perkataan",
+    "finderTips": "Taip nama surah dan nombor ayat untuk ke sana, atau perkataan atau frasa untuk melihat semua ayat yang mengandunginya.",
+    "goTo": "Pergi ke",
+    "suraWord": "Surah",
+    "recentSearches": "Carian terkini",
+    "clearRecent": "Kosongkan",
+    "ayatCount": "{{count}} ayat",
+    "similarWords": "Perkataan dengan huruf yang sama",
+    "showMore": "Tunjuk lagi"
   },
   "qibla": {
     "title": "Kiblat",
@@ -758,7 +779,13 @@
     "importNote": "Anda boleh mengimport tafsir yang anda miliki salinannya (fail JSON dengan teks bagi setiap ayat, berkunci seperti \"1:1\"). Ia disimpan pada telefon anda, berfungsi di luar talian dan tidak pernah dihantar ke mana-mana.",
     "translation": "Terjemahan",
     "translations": "Terjemahan makna Al-Quran",
-    "translationsNote": "Satu terjemahan terkenal bagi setiap bahasa daripada perpustakaan quran.com, disimpan pada telefon selepas dimuat turun. Terjemahan menyampaikan makna; ia bukan Al-Quran itu sendiri."
+    "translationsNote": "Satu terjemahan terkenal bagi setiap bahasa daripada perpustakaan quran.com, disimpan pada telefon selepas dimuat turun. Terjemahan menyampaikan makna; ia bukan Al-Quran itu sendiri.",
+    "intro": "Pengenalan",
+    "introOf": "Pengenalan surah {{name}}",
+    "allTafsirs": "Semua tafsir",
+    "searchTafsirs": "Cari tafsir atau terjemahan",
+    "groupArabic": "Tafsir dalam bahasa Arab",
+    "groupOther": "Tafsir dalam bahasa lain"
   },
   "athan": {
     "title": "Tetapan azan",
@@ -1559,7 +1586,25 @@
     "wsHeard": "Bacaan anda",
     "wsSkipped": "Anda tertinggal perkataan ini",
     "wsPrev": "Kesilapan sebelumnya",
-    "wsNext": "Kesilapan seterusnya"
+    "wsNext": "Kesilapan seterusnya",
+    "forgot": "Saya terlupa",
+    "forgotTitle": "Terlupa",
+    "forgot_next": "Sambungan ayat",
+    "forgot_start": "Permulaan ayat",
+    "forgot_whole": "Ayat",
+    "forgotCounts": "Apa yang dipaparkan di sini dikira sebagai terlupa dalam skor anda. Bacalah dan teruskan.",
+    "forgotNextWord": "Perkataan seterusnya",
+    "forgotWholeAyah": "Seluruh ayat",
+    "forgotWord": "Terlupa, ditunjukkan kepada anda",
+    "wsForgot": "Anda terlupa bahagian ini dan ia ditunjukkan kepada anda; dikira sebagai kesilapan",
+    "hiddenUntilSaid": "Ayat kekal tersembunyi sehingga anda membacanya.",
+    "showAyat": "Tunjukkan ayat",
+    "hideAyat": "Sembunyikan ayat",
+    "view": "Paparan ayat",
+    "viewMadinah": "Mushaf Madinah",
+    "viewShamarly": "Mushaf Syamarli",
+    "viewText": "Teks",
+    "pageFailed": "Halaman mushaf tidak dapat dimuatkan (perlukan internet kali pertama), jadi ayat dipaparkan sebagai teks."
   },
   "ruqyah": {
     "title": "Ruqyah",
@@ -1572,12 +1617,15 @@
     "loop": "Ulang ruqyah dari awal apabila tamat",
     "offline": "Audio tidak dapat dimainkan. Semak sambungan internet dan cuba lagi.",
     "length": "{{count}} ayat al-Quran",
+    "times": "al-Fatihah tujuh kali, al-Ikhlas dan al-Mu'awwizatain setiap satu tiga kali (seperti fatwa Syeikh Ibn Baz)",
+    "timesCount": "{{count}} kali",
+    "rep": "{{n}} daripada {{total}}",
     "verses": "Ayat-ayat ruqyah",
     "playFrom": "Main dari",
     "duas": "Daripada ruqyah Nabi ﷺ",
     "duasHint": "Bacalah sendiri, untuk diri anda atau orang sakit.",
     "radio": "Radio ruqyah (siaran langsung)",
-    "credit": "Bacaan: everyayah.com · Hadis daripada dua Sahih dan kitab Sunan"
+    "credit": "Bacaan: mp3quran.net · Hadis daripada dua Sahih dan kitab Sunan"
   },
   "mawarith": {
     "title": "Kalkulator faraid",
@@ -1860,5 +1908,88 @@
     "coverage": "{{n}} daripada {{total}} perkataan disemak.",
     "nothingChecked": "Tiada apa yang dapat disemak: tiada bahagian yang didengar dengan cukup jelas. Bacalah sedikit lebih kuat dan berhenti sebentar di hujung setiap ayat.",
     "noMadd": "Tidak dipanjangkan di sini; sepatutnya {{expected}} harakat"
+  },
+  "audio": {
+    "title": "Audio",
+    "search": "Cari ibtihal, nasyid dan tilawah",
+    "searchReciters": "Cari qari dalam senarai",
+    "quran": "Al-Quran",
+    "qiraat": "Qiraat sepuluh",
+    "mine": "Pustaka saya",
+    "liked": "Disukai",
+    "playlists": "Senarai main",
+    "count": "{{n}} trek",
+    "playlistCount": "{{n}} senarai",
+    "downloads": "Muat turun",
+    "downloadsHint": "Main luar talian",
+    "recent": "Dimainkan baru-baru ini",
+    "source": "Ibtihal dan nasyid datang daripada koleksi yang diterbitkan di archive.org. Dimainkan dalam talian dan hanya dimuat turun jika anda minta.",
+    "sourcePd": "Daripada archive.org, diterbitkan sebagai domain awam.",
+    "sourceShared": "Daripada koleksi yang dikongsi pengguna di archive.org.",
+    "play": "Main",
+    "playOnline": "Dengar dalam talian (tanpa muat turun)",
+    "playNext": "Main seterusnya",
+    "addToQueue": "Tambah ke giliran",
+    "like": "Suka",
+    "unlike": "Buang daripada disukai",
+    "addToPlaylist": "Tambah ke senarai main",
+    "removeDownload": "Padam muat turun",
+    "download": "Muat turun untuk luar talian",
+    "goToArtist": "Pergi ke artis",
+    "removeFromPlaylist": "Buang daripada senarai ini",
+    "likedToast": "Ditambah ke disukai",
+    "unlikedToast": "Dibuang daripada disukai",
+    "willPlayNext": "Akan dimainkan seterusnya",
+    "addedToQueue": "Ditambah ke giliran",
+    "newPlaylist": "Senarai main baharu",
+    "addedTo": "Ditambah ke “{{name}}”",
+    "alreadyIn": "Sudah ada dalam “{{name}}”",
+    "created": "“{{name}}” dicipta",
+    "playlistName": "Nama senarai",
+    "listenOnline": "Dengar dalam talian",
+    "speed": "Kelajuan",
+    "nowPlaying": "Sedang dimainkan",
+    "more": "Lagi",
+    "playlist": "Senarai",
+    "saved": "Disimpan pada peranti",
+    "upNext": "Seterusnya",
+    "nothingPlaying": "Tiada yang dimainkan",
+    "shuffle": "Rawak",
+    "previous": "Sebelum",
+    "next": "Seterusnya",
+    "openPlayer": "Buka pemain",
+    "streams": "Dimainkan dalam talian",
+    "minutes": "{{n}} min",
+    "addAllToPlaylist": "Tambah semua ke senarai main",
+    "clearRecent": "Kosongkan sejarah",
+    "rename": "Namakan semula",
+    "deletePlaylist": "Padam senarai",
+    "browse": "Layari audio",
+    "onlineHint": "anda boleh dengar dalam talian tanpa muat turun",
+    "sectionHints": {
+      "ibtihalat": "An-Naqsyabandi, Tobar, Omran, al-Fasyni, at-Tukhi, Ali Mahmud, al-Bahtimi dan lain-lain",
+      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi dan Ali Mahmud",
+      "anasheed": "Nasyid keagamaan dan keluarga, tanpa alat muzik",
+      "kids": "Lagu pendidikan dan kisah para nabi untuk kanak-kanak, tanpa alat muzik"
+    },
+    "empty": {
+      "liked": "Ketik ♡ pada mana-mana trek untuk melihatnya di sini.",
+      "downloads": "Trek yang dimuat turun dipaparkan di sini dan dimainkan luar talian.",
+      "recent": "Apa yang anda dengar dipaparkan di sini.",
+      "playlist": "Senarai ini kosong: tambah dari menu mana-mana trek (⋮).",
+      "playlists": "Buat senarai main surah, ibtihal dan nasyid mengikut susunan anda."
+    },
+    "sections": {
+      "ibtihalat": "Ibtihal & tawasyih",
+      "recitations": "Tilawah jarang",
+      "anasheed": "Nasyid tanpa muzik",
+      "kids": "Nasyid kanak-kanak"
+    },
+    "repeat": {
+      "off": "Ulang: mati",
+      "all": "Ulang semua",
+      "one": "Ulang satu"
+    },
+    "savedCount": "Pada telefon ini: {{count}} daripada {{total}}"
   }
 }

@@ -33,7 +33,8 @@
     "off": "关",
     "mb": "MB",
     "search": "搜索",
-    "noResults": "没有结果"
+    "noResults": "没有结果",
+    "copy": "复制"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "经典青绿",
     "athkarOptions": "记主词阅读与计数选项",
     "athanSettings": "宣礼设置",
-    "citiesCredit": "城市列表：GeoNames（geonames.org），CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "城市列表：GeoNames（geonames.org），CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "阅读古兰经时保持屏幕常亮",
+    "continuous": "连续诵读",
+    "continuousHint": "经书页面将每章作为一段完整录音播放，如同谢赫诵读时那样，而不是逐节播放（适用于有此录音的诵读者）。为背诵而重复经节时仍逐节播放。"
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "印刷页始终像纸质经本一样铺满屏幕，经文位置不变。字体大小适用于连续文本视图。",
     "printOffline": "此印刷页面首次打开需要联网，因此显示连续文本。",
     "backTo": "返回第 {{page}} 页",
-    "glanceTitle": "简明经注："
+    "glanceTitle": "简明经注：",
+    "sheetDisplay": "显示",
+    "sheetListen": "收听",
+    "orderActions": "经文按钮顺序",
+    "orderActionsShort": "排序",
+    "orderActionsSub": "点按经文时先显示的按钮",
+    "orderActionsHint": "按住每个按钮的拖动柄即可按您的习惯排序。前 {{n}} 个在点按经文时直接显示，其余在“更多”中。",
+    "orderActionsShownEnd": "到此为止直接显示",
+    "orderActionsReset": "恢复默认顺序"
   },
   "quran": {
     "title": "古兰经",
@@ -652,7 +664,16 @@
     "reciters": "诵读者",
     "ayat": "节",
     "anyOrder": "包含所有这些词的经文",
-    "ayatResults": "经文"
+    "ayatResults": "经文",
+    "finderHint": "章节和经文，或一个词",
+    "finderTips": "输入章名和节号即可跳转，或输入词语或短语查看所有包含它的经文。",
+    "goTo": "前往",
+    "suraWord": "章",
+    "recentSearches": "最近搜索",
+    "clearRecent": "清除",
+    "ayatCount": "{{count}} 节经文",
+    "similarWords": "字母相同的词",
+    "showMore": "显示更多"
   },
   "qibla": {
     "title": "朝向",
@@ -758,7 +779,13 @@
     "importNote": "你可以导入自己拥有副本的经注（每节一段文本的 JSON 文件，键名如 \"1:1\"）。它保存在你的手机上，可离线使用，绝不会发送到任何地方。",
     "translation": "译文",
     "translations": "古兰经意义译本",
-    "translationsNote": "每种语言一个知名译本，来自 quran.com 库，下载后保存在手机上。译文传达的是意义，并非古兰经本身。"
+    "translationsNote": "每种语言一个知名译本，来自 quran.com 库，下载后保存在手机上。译文传达的是意义，并非古兰经本身。",
+    "intro": "导言",
+    "introOf": "{{name}}章导言",
+    "allTafsirs": "全部经注",
+    "searchTafsirs": "查找经注或译本",
+    "groupArabic": "阿拉伯语经注",
+    "groupOther": "其他语言的经注"
   },
   "athan": {
     "title": "宣礼设置",
@@ -1559,7 +1586,25 @@
     "wsHeard": "您的诵读",
     "wsSkipped": "您漏读了这个词",
     "wsPrev": "上一个错误",
-    "wsNext": "下一个错误"
+    "wsNext": "下一个错误",
+    "forgot": "我忘了",
+    "forgotTitle": "已忘记",
+    "forgot_next": "经文后续",
+    "forgot_start": "经文开头",
+    "forgot_whole": "经文",
+    "forgotCounts": "这里显示的内容在成绩中计为忘记。读出来后继续。",
+    "forgotNextWord": "下一个词",
+    "forgotWholeAyah": "整节经文",
+    "forgotWord": "已忘记，已为你显示",
+    "wsForgot": "你忘记了这里，已为你显示；计为一处错误",
+    "hiddenUntilSaid": "经文在你诵读之前保持隐藏。",
+    "showAyat": "显示经文",
+    "hideAyat": "隐藏经文",
+    "view": "经文显示",
+    "viewMadinah": "麦地那版古兰经",
+    "viewShamarly": "沙麦尔里版古兰经",
+    "viewText": "文本",
+    "pageFailed": "无法加载古兰经页面（首次需要联网），已改为以文本显示经文。"
   },
   "ruqyah": {
     "title": "合法的鲁格耶（诵经祈护）",
@@ -1572,12 +1617,15 @@
     "loop": "结束后从头再播",
     "offline": "无法播放。请检查网络后重试。",
     "length": "《古兰经》{{count}}节经文",
+    "times": "开端章诵读七遍，忠诚章与两护佑章各三遍（依伊本·巴兹长老的教法解答）",
+    "timesCount": "{{count}} 遍",
+    "rep": "第 {{n}}/{{total}} 遍",
     "verses": "鲁格耶经文",
     "playFrom": "从此处播放",
     "duas": "先知ﷺ的鲁格耶",
     "duasHint": "自己为自己或病人诵读。",
     "radio": "鲁格耶电台（直播）",
-    "credit": "诵读：everyayah.com · 圣训出自两大圣训实录及各部圣训集"
+    "credit": "诵读：mp3quran.net · 圣训出自两大圣训实录及各部圣训集"
   },
   "mawarith": {
     "title": "遗产继承计算器",
@@ -1860,5 +1908,88 @@
     "coverage": "已检查 {{total}} 个词中的 {{n}} 个。",
     "nothingChecked": "未能检查任何内容：没有一段听得足够清楚。请稍大声诵读，并在每节结尾稍作停顿。",
     "noMadd": "此处未拉长；应为 {{expected}} 拍"
+  },
+  "audio": {
+    "title": "音频",
+    "search": "搜索赞颂、纳希德和诵读",
+    "searchReciters": "在诵读者列表中查找",
+    "quran": "古兰经",
+    "qiraat": "十种读法",
+    "mine": "我的音乐库",
+    "liked": "喜欢",
+    "playlists": "播放列表",
+    "count": "{{n}} 首",
+    "playlistCount": "{{n}} 个列表",
+    "downloads": "下载",
+    "downloadsHint": "离线播放",
+    "recent": "最近播放",
+    "source": "赞颂和纳希德来自 archive.org 上发布的合集，在线播放，只有在你要求时才会下载。",
+    "sourcePd": "来自 archive.org，以公有领域发布。",
+    "sourceShared": "来自 archive.org 用户分享的合集。",
+    "play": "播放",
+    "playOnline": "在线收听（不下载）",
+    "playNext": "下一首播放",
+    "addToQueue": "加入队列",
+    "like": "喜欢",
+    "unlike": "取消喜欢",
+    "addToPlaylist": "加入播放列表",
+    "removeDownload": "删除下载",
+    "download": "下载以离线收听",
+    "goToArtist": "查看艺人",
+    "removeFromPlaylist": "从此列表移除",
+    "likedToast": "已加入喜欢",
+    "unlikedToast": "已取消喜欢",
+    "willPlayNext": "将在下一首播放",
+    "addedToQueue": "已加入队列",
+    "newPlaylist": "新建播放列表",
+    "addedTo": "已加入“{{name}}”",
+    "alreadyIn": "已在“{{name}}”中",
+    "created": "已创建“{{name}}”",
+    "playlistName": "列表名称",
+    "listenOnline": "在线收听",
+    "speed": "播放速度",
+    "nowPlaying": "正在播放",
+    "more": "更多",
+    "playlist": "列表",
+    "saved": "已保存到设备",
+    "upNext": "接下来",
+    "nothingPlaying": "没有正在播放的内容",
+    "shuffle": "随机播放",
+    "previous": "上一首",
+    "next": "下一首",
+    "openPlayer": "打开播放器",
+    "streams": "在线播放",
+    "minutes": "{{n}} 分钟",
+    "addAllToPlaylist": "全部加入播放列表",
+    "clearRecent": "清除记录",
+    "rename": "重命名",
+    "deletePlaylist": "删除列表",
+    "browse": "浏览音频",
+    "onlineHint": "无需下载即可在线收听",
+    "sectionHints": {
+      "ibtihalat": "纳格什班迪、图巴尔、伊姆兰、法什尼、图希、阿里·马哈茂德、巴赫提米等",
+      "recitations": "赛义德·赛义德、赛义德·穆塔瓦利、巴赫提米和阿里·马哈茂德",
+      "anasheed": "信仰与家庭纳希德，无乐器",
+      "kids": "儿童教育歌曲和众先知故事，无乐器"
+    },
+    "empty": {
+      "liked": "点任意曲目的 ♡，即可在此看到。",
+      "downloads": "下载的曲目显示在这里，可离线播放。",
+      "recent": "你听过的内容显示在这里。",
+      "playlist": "此列表为空：可从任意曲目的菜单（⋮）添加。",
+      "playlists": "按你喜欢的顺序，把章节、祈祷吟诵和纳希德放进一个列表。"
+    },
+    "sections": {
+      "ibtihalat": "赞颂与颂诗",
+      "recitations": "珍贵诵读",
+      "anasheed": "无乐器纳希德",
+      "kids": "儿童纳希德"
+    },
+    "repeat": {
+      "off": "循环：关",
+      "all": "列表循环",
+      "one": "单曲循环"
+    },
+    "savedCount": "本机已存：{{count}}/{{total}}"
   }
 }

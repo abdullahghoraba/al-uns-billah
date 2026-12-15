@@ -33,7 +33,8 @@
     "off": "Off",
     "mb": "MB",
     "search": "Search",
-    "noResults": "No results"
+    "noResults": "No results",
+    "copy": "Copy"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "Classic teal",
     "athkarOptions": "Athkar reading & counting options",
     "athanSettings": "Athan settings",
-    "citiesCredit": "City list: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "City list: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "Keep the screen on while reading the Quran",
+    "continuous": "Continuous recitation",
+    "continuousHint": "The mushaf plays each sura as one recording, as the sheikh recited it, not ayah after ayah (for reciters who have one). Repeating an ayah for memorization stays ayah by ayah."
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "The printed page always fills the screen, as in a paper mushaf, and its ayat never move. The text size applies to the flowing view.",
     "printOffline": "This printed page needs the internet the first time it opens, so the flowing text is shown.",
     "backTo": "Back to page {{page}}",
-    "glanceTitle": "Tafsir al-Muyassar:"
+    "glanceTitle": "Tafsir al-Muyassar:",
+    "sheetDisplay": "Display",
+    "sheetListen": "Listening",
+    "orderActions": "Order ayah buttons",
+    "orderActionsShort": "Order",
+    "orderActionsSub": "What shows first when you tap an ayah",
+    "orderActionsHint": "Drag each button by its handle to put them in the order you like. The first {{n}} show at once when you tap an ayah; the rest are under “More”.",
+    "orderActionsShownEnd": "Shown at once up to here",
+    "orderActionsReset": "Restore the original order"
   },
   "quran": {
     "title": "Quran",
@@ -652,7 +664,16 @@
     "reciters": "Reciters",
     "ayat": "ayat",
     "anyOrder": "Ayat with all these words",
-    "ayatResults": "Ayat"
+    "ayatResults": "Ayat",
+    "finderHint": "A sura and ayah, or a word",
+    "finderTips": "Type a sura name and an ayah number to go there, or a word or phrase to see every ayah with it.",
+    "goTo": "Go to",
+    "suraWord": "Surah",
+    "recentSearches": "Recent searches",
+    "clearRecent": "Clear",
+    "ayatCount": "{{count}} ayat",
+    "similarWords": "Words with the same letters",
+    "showMore": "Show more"
   },
   "qibla": {
     "title": "Qibla",
@@ -758,7 +779,13 @@
     "importNote": "You can import a tafsir you have a copy of (a JSON file with text per verse, keyed like \"1:1\"). It's stored on your phone, works offline, and is never sent anywhere.",
     "translation": "Translation",
     "translations": "Translations of the meanings",
-    "translationsNote": "One well-known translation per language from the quran.com library, kept on the phone once downloaded. A translation conveys the meaning; it is not the Quran itself."
+    "translationsNote": "One well-known translation per language from the quran.com library, kept on the phone once downloaded. A translation conveys the meaning; it is not the Quran itself.",
+    "intro": "Intro",
+    "introOf": "Introduction to {{name}}",
+    "allTafsirs": "All tafsirs",
+    "searchTafsirs": "Find a tafsir or translation",
+    "groupArabic": "Tafsirs in Arabic",
+    "groupOther": "Tafsirs in other languages"
   },
   "athan": {
     "title": "Athan settings",
@@ -1559,7 +1586,25 @@
     "wsHeard": "You said",
     "wsSkipped": "You left this word out",
     "wsPrev": "Previous mistake",
-    "wsNext": "Next mistake"
+    "wsNext": "Next mistake",
+    "forgot": "I forgot",
+    "forgotTitle": "Forgotten",
+    "forgot_next": "Rest of ayah",
+    "forgot_start": "Start of ayah",
+    "forgot_whole": "Ayah",
+    "forgotCounts": "What is shown here counts as forgotten in your score. Read it and go on.",
+    "forgotNextWord": "Next word",
+    "forgotWholeAyah": "Whole ayah",
+    "forgotWord": "Forgotten, shown to you",
+    "wsForgot": "You forgot this and it was shown to you; it counts as a mistake",
+    "hiddenUntilSaid": "The ayat stay hidden until you recite them.",
+    "showAyat": "Show the ayat",
+    "hideAyat": "Hide the ayat",
+    "view": "Show the ayat",
+    "viewMadinah": "Madinah Mushaf",
+    "viewShamarly": "Shamarly Mushaf",
+    "viewText": "Text",
+    "pageFailed": "The mushaf page could not be loaded (it needs the internet the first time), so the ayat are shown as text."
   },
   "ruqyah": {
     "title": "Ruqyah",
@@ -1572,12 +1617,15 @@
     "loop": "Start the ruqyah again when it ends",
     "offline": "The audio could not play. Check your internet connection and try again.",
     "length": "{{count}} ayat of the Quran",
+    "times": "al-Fatihah seven times, al-Ikhlas and the two Mu'awwidhat three times each (as in Sheikh Ibn Baz's fatwa)",
+    "timesCount": "{{count}} times",
+    "rep": "{{n}} of {{total}}",
     "verses": "Ruqyah verses",
     "playFrom": "Play from",
     "duas": "From the ruqyah of the Prophet ﷺ",
     "duasHint": "Read them yourself, over yourself or over the sick.",
     "radio": "Ruqyah radio (live)",
-    "credit": "Recitations: everyayah.com · Hadith from the two Sahihs and the Sunan"
+    "credit": "Recitations: mp3quran.net · Hadith from the two Sahihs and the Sunan"
   },
   "mawarith": {
     "title": "Inheritance calculator",
@@ -1860,5 +1908,88 @@
     "coverage": "Checked {{n}} of {{total}} words.",
     "nothingChecked": "Nothing could be checked: no phrase was heard clearly enough. Recite a little louder and pause briefly at the end of each ayah.",
     "noMadd": "Not lengthened here; it should be {{expected}} counts"
+  },
+  "audio": {
+    "title": "Audio",
+    "search": "Search ibtihalat, anasheed and recitations",
+    "searchReciters": "Find a reciter in the reciters list",
+    "quran": "The Quran",
+    "qiraat": "Ten Qira’at",
+    "mine": "My library",
+    "liked": "Liked",
+    "playlists": "Playlists",
+    "count": "{{n}} tracks",
+    "playlistCount": "{{n}} playlists",
+    "downloads": "Downloads",
+    "downloadsHint": "Play offline",
+    "recent": "Recently played",
+    "source": "Ibtihalat and anasheed come from collections published on archive.org. They stream online and are only downloaded if you ask.",
+    "sourcePd": "From archive.org, published as public domain.",
+    "sourceShared": "From a collection shared by a user on archive.org.",
+    "play": "Play",
+    "playOnline": "Listen online (no download)",
+    "playNext": "Play next",
+    "addToQueue": "Add to queue",
+    "like": "Like",
+    "unlike": "Remove from liked",
+    "addToPlaylist": "Add to playlist",
+    "removeDownload": "Remove download",
+    "download": "Download for offline",
+    "goToArtist": "Go to artist",
+    "removeFromPlaylist": "Remove from this playlist",
+    "likedToast": "Added to liked",
+    "unlikedToast": "Removed from liked",
+    "willPlayNext": "Will play next",
+    "addedToQueue": "Added to queue",
+    "newPlaylist": "New playlist",
+    "addedTo": "Added to “{{name}}”",
+    "alreadyIn": "Already in “{{name}}”",
+    "created": "Created “{{name}}”",
+    "playlistName": "Playlist name",
+    "listenOnline": "Listen online",
+    "speed": "Playback speed",
+    "nowPlaying": "Now playing",
+    "more": "More",
+    "playlist": "Playlist",
+    "saved": "Saved on device",
+    "upNext": "Up next",
+    "nothingPlaying": "Nothing is playing",
+    "shuffle": "Shuffle",
+    "previous": "Previous",
+    "next": "Next",
+    "openPlayer": "Open player",
+    "streams": "Streams online",
+    "minutes": "{{n}} min",
+    "addAllToPlaylist": "Add all to a playlist",
+    "clearRecent": "Clear history",
+    "rename": "Rename",
+    "deletePlaylist": "Delete playlist",
+    "browse": "Browse audio",
+    "onlineHint": "you can listen online without downloading",
+    "sections": {
+      "ibtihalat": "Ibtihalat & Tawashih",
+      "recitations": "Rare recitations",
+      "anasheed": "Anasheed without music",
+      "kids": "Children’s anasheed"
+    },
+    "sectionHints": {
+      "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi and more",
+      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi and Ali Mahmoud",
+      "anasheed": "Devotional and family anasheed, no instruments",
+      "kids": "Learning songs and stories of the prophets for children, no instruments"
+    },
+    "repeat": {
+      "off": "Repeat: off",
+      "all": "Repeat all",
+      "one": "Repeat one"
+    },
+    "empty": {
+      "liked": "Tap ♡ on any track to see it here.",
+      "downloads": "Tracks you download show here and play offline.",
+      "recent": "What you listen to shows here.",
+      "playlist": "This playlist is empty: add to it from any track’s menu (⋮).",
+      "playlists": "Make a playlist of suras, ibtihalat and anasheed in the order you like."
+    },
+    "savedCount": "On this phone: {{count}} of {{total}}"
   }
 }

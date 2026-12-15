@@ -33,7 +33,8 @@
     "off": "A kashe",
     "mb": "MB",
     "search": "Nema",
-    "noResults": "Babu sakamako"
+    "noResults": "Babu sakamako",
+    "copy": "Kwafi"
   },
   "home": {
     "title": "Al-Uns Billah",
@@ -229,7 +230,10 @@
     "styleClassic": "Shuɗi-kore na gargajiya",
     "athkarOptions": "Zaɓuɓɓukan karatu da ƙirga zikiri",
     "athanSettings": "Saitunan kiran sallah",
-    "citiesCredit": "Jerin birane: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0"
+    "citiesCredit": "Jerin birane: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
+    "keepScreenOn": "Bar allon a kunne yayin karanta Alƙur’ani",
+    "continuous": "Karatu a jere",
+    "continuousHint": "Mushafi yana kunna kowace sura a matsayin rikodi guda, kamar yadda malamin ya karanta ta, ba aya bayan aya ba (ga makaranta da suke da shi). Maimaita aya don haddacewa yana zama aya-aya."
   },
   "language": {
     "ar": "العربية",
@@ -601,7 +605,15 @@
     "printZoomHint": "Shafin da aka buga koyaushe yana cika allo kamar Alƙur’ani na takarda, ayoyinsa ba sa motsi. Girman rubutu na rubutu mai ci gaba ne.",
     "printOffline": "Wannan shafin bugu yana bukatar intanet a karon farko, don haka an nuna rubutu a jere.",
     "backTo": "Koma shafi na {{page}}",
-    "glanceTitle": "Tafsirin al-Muyassar:"
+    "glanceTitle": "Tafsirin al-Muyassar:",
+    "sheetDisplay": "Nuni",
+    "sheetListen": "Saurare",
+    "orderActions": "Jerin maɓallan aya",
+    "orderActionsShort": "Jera",
+    "orderActionsSub": "Abin da ke bayyana farko idan an taɓa aya",
+    "orderActionsHint": "Ja kowane maɓalli ta hannunsa don jera su yadda kake so. Na farko {{n}} suna bayyana nan take idan an taɓa aya; sauran suna cikin «Ƙari».",
+    "orderActionsShownEnd": "Har nan suna bayyana nan take",
+    "orderActionsReset": "Maido da jerin asali"
   },
   "quran": {
     "title": "Alƙur'ani",
@@ -652,7 +664,16 @@
     "reciters": "Masu karatu",
     "ayat": "ayoyi",
     "anyOrder": "Ayoyin da ke da duk waɗannan kalmomi",
-    "ayatResults": "Ayoyi"
+    "ayatResults": "Ayoyi",
+    "finderHint": "Sura da aya, ko kalma",
+    "finderTips": "Rubuta sunan sura da lambar aya don zuwa can, ko kalma ko jimla don ganin duk ayoyin da ke dauke da ita.",
+    "goTo": "Je zuwa",
+    "suraWord": "Sura",
+    "recentSearches": "Binciken kwanan nan",
+    "clearRecent": "Share",
+    "ayatCount": "Ayoyi {{count}}",
+    "similarWords": "Kalmomi masu haruffa iri daya",
+    "showMore": "Nuna karin"
   },
   "qibla": {
     "title": "Alƙibla",
@@ -758,7 +779,13 @@
     "importNote": "Kana iya shigo da tafsirin da kake da kwafinsa (fayil ɗin JSON mai rubutu ga kowace aya, da maɓallai kamar \"1:1\"). Ana ajiye shi a wayarka, yana aiki ba tare da intanet ba kuma ba a aika shi ko'ina.",
     "translation": "Fassara",
     "translations": "Fassarorin ma'anonin Alƙur'ani",
-    "translationsNote": "Fassara ɗaya sananniya ga kowane harshe daga ɗakin karatu na quran.com, ana ajiye ta a waya bayan saukewa. Fassara tana isar da ma'ana; ba ita ce Alƙur'ani kansa ba."
+    "translationsNote": "Fassara ɗaya sananniya ga kowane harshe daga ɗakin karatu na quran.com, ana ajiye ta a waya bayan saukewa. Fassara tana isar da ma'ana; ba ita ce Alƙur'ani kansa ba.",
+    "intro": "Gabatarwa",
+    "introOf": "Gabatarwar surar {{name}}",
+    "allTafsirs": "Dukkan tafsiri",
+    "searchTafsirs": "Nemo tafsiri ko fassara",
+    "groupArabic": "Tafsiri da Larabci",
+    "groupOther": "Tafsiri da wasu harsuna"
   },
   "athan": {
     "title": "Saitunan kiran sallah",
@@ -1559,7 +1586,25 @@
     "wsHeard": "Karatunku",
     "wsSkipped": "Kun tsallake wannan kalma",
     "wsPrev": "Kuskuren baya",
-    "wsNext": "Kuskure na gaba"
+    "wsNext": "Kuskure na gaba",
+    "forgot": "Na manta",
+    "forgotTitle": "An manta",
+    "forgot_next": "Ragowar aya",
+    "forgot_start": "Farkon aya",
+    "forgot_whole": "Aya",
+    "forgotCounts": "Abin da aka nuna a nan ana ƙirga shi a matsayin mantuwa a makinka. Karanta shi ka ci gaba.",
+    "forgotNextWord": "Kalma ta gaba",
+    "forgotWholeAyah": "Dukan aya",
+    "forgotWord": "An manta, an nuna maka",
+    "wsForgot": "Ka manta da wannan kuma an nuna maka; ana ƙirga shi a matsayin kuskure",
+    "hiddenUntilSaid": "Ayoyin suna boye har sai kun karanta su.",
+    "showAyat": "Nuna ayoyi",
+    "hideAyat": "Boye ayoyi",
+    "view": "Nuna ayoyi",
+    "viewMadinah": "Mushafin Madina",
+    "viewShamarly": "Mushafin Shamarly",
+    "viewText": "Rubutu",
+    "pageFailed": "Ba a iya loda shafin mushafi ba (yana bukatar intanet a karon farko), don haka an nuna ayoyin a matsayin rubutu."
   },
   "ruqyah": {
     "title": "Ruƙiyya ta shari'a",
@@ -1572,12 +1617,15 @@
     "loop": "Fara ruƙiyya daga farko idan ta ƙare",
     "offline": "Ba a iya kunna sautin ba. Duba intanet ka sake gwadawa.",
     "length": "Ayoyi {{count}} na Alƙur'ani",
+    "times": "Fatiha sau bakwai, Ikhlas da Mu'awwizatain sau uku kowanne (kamar yadda yake a fatawar Sheikh Ibn Baz)",
+    "timesCount": "sau {{count}}",
+    "rep": "{{n}} cikin {{total}}",
     "verses": "Ayoyin ruƙiyya",
     "playFrom": "Kunna daga",
     "duas": "Daga ruƙiyyar Annabi ﷺ",
     "duasHint": "Ka karanta su da kanka, a kanka ko a kan mara lafiya.",
     "radio": "Rediyon ruƙiyya (kai tsaye)",
-    "credit": "Karatu: everyayah.com · Hadisai daga Sahihai biyu da Sunan"
+    "credit": "Karatu: mp3quran.net · Hadisai daga Sahihai biyu da Sunan"
   },
   "mawarith": {
     "title": "Lissafin gado",
@@ -1860,5 +1908,88 @@
     "coverage": "An duba kalmomi {{n}} cikin {{total}}.",
     "nothingChecked": "Ba a iya duba komai ba: ba a ji wani yanki sosai ba. Ka ɗaga murya kaɗan, ka ɗan tsaya a ƙarshen kowace aya.",
     "noMadd": "Ba ku ja nan ba; daidai shi ne harakat {{expected}}"
+  },
+  "audio": {
+    "title": "Sauti",
+    "search": "Nemo ibtihal, nashidi da karatu",
+    "searchReciters": "Nemo mai karatu a jerin",
+    "quran": "Alƙur’ani",
+    "qiraat": "Kira’o’i goma",
+    "mine": "Ɗakin karatuna",
+    "liked": "Waɗanda na so",
+    "playlists": "Jerin kunna",
+    "count": "Waƙoƙi {{n}}",
+    "playlistCount": "Jeri {{n}}",
+    "downloads": "Saukewa",
+    "downloadsHint": "Saurara ba tare da intanet ba",
+    "recent": "Na kwanan nan",
+    "source": "Ibtihal da nashidi daga tarin da aka wallafa a archive.org suke. Ana kunna su ta intanet, ana sauke su ne kawai idan ka nema.",
+    "sourcePd": "Daga archive.org, an wallafa a matsayin mallakar jama’a.",
+    "sourceShared": "Daga tarin da wani mai amfani ya raba a archive.org.",
+    "play": "Kunna",
+    "playOnline": "Saurara ta intanet (ba sauke ba)",
+    "playNext": "Kunna na gaba",
+    "addToQueue": "Saka a layi",
+    "like": "So",
+    "unlike": "Cire daga waɗanda na so",
+    "addToPlaylist": "Saka a jerin kunna",
+    "removeDownload": "Goge saukewa",
+    "download": "Sauke don babu intanet",
+    "goToArtist": "Je wurin mai zane",
+    "removeFromPlaylist": "Cire daga wannan jerin",
+    "likedToast": "An saka a waɗanda na so",
+    "unlikedToast": "An cire",
+    "willPlayNext": "Za a kunna na gaba",
+    "addedToQueue": "An saka a layi",
+    "newPlaylist": "Sabon jerin kunna",
+    "addedTo": "An saka a “{{name}}”",
+    "alreadyIn": "Ya riga ya kasance a “{{name}}”",
+    "created": "An ƙirƙiri “{{name}}”",
+    "playlistName": "Sunan jeri",
+    "listenOnline": "Saurara ta intanet",
+    "speed": "Sauri",
+    "nowPlaying": "Ana kunnawa yanzu",
+    "more": "Ƙari",
+    "playlist": "Jeri",
+    "saved": "An ajiye a na’ura",
+    "upNext": "Na gaba",
+    "nothingPlaying": "Babu abin da ke kunnawa",
+    "shuffle": "Gauraya",
+    "previous": "Na baya",
+    "next": "Na gaba",
+    "openPlayer": "Buɗe mai kunnawa",
+    "streams": "Ana kunnawa ta intanet",
+    "minutes": "Minti {{n}}",
+    "addAllToPlaylist": "Saka duka a jerin kunna",
+    "clearRecent": "Share tarihi",
+    "rename": "Canza suna",
+    "deletePlaylist": "Goge jeri",
+    "browse": "Duba sauti",
+    "onlineHint": "za ka iya saurara ta intanet ba tare da saukewa ba",
+    "sectionHints": {
+      "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi da sauransu",
+      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi da Ali Mahmoud",
+      "anasheed": "Wakokin imani da na iyali, ba kida",
+      "kids": "Wakokin koyarwa da labaran annabawa ga yara, ba kida"
+    },
+    "empty": {
+      "liked": "Taɓa ♡ a kowace waƙa don ganinta a nan.",
+      "downloads": "Waƙoƙin da ka sauke suna nan kuma suna aiki ba tare da intanet ba.",
+      "recent": "Abin da kake saurare yana bayyana a nan.",
+      "playlist": "Wannan jeri babu komai: ƙara daga menu na kowace waƙa (⋮).",
+      "playlists": "Haɗa surori, ibtihalat da wakoki a jeri yadda kake so."
+    },
+    "sections": {
+      "ibtihalat": "Ibtihal da tawshih",
+      "recitations": "Karatu masu wuya",
+      "anasheed": "Nashidi ba kiɗa",
+      "kids": "Nashidin yara"
+    },
+    "repeat": {
+      "off": "Maimaita: a kashe",
+      "all": "Maimaita duka",
+      "one": "Maimaita ɗaya"
+    },
+    "savedCount": "A wannan wayar: {{count}} cikin {{total}}"
   }
 }
