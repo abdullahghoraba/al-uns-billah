@@ -1336,7 +1336,8 @@
     "explainSimilar": "Isto explica uma narração próxima deste hadith com outras palavras; o sentido é o mesmo:",
     "explainEarlier": "Esta narração dá outra cadeia do hadith anterior no livro; esta é a explicação desse hadith:",
     "explainArabicOnly": "A explicação deste hadith só existe em árabe.",
-    "explainDorarCredit": "Explicação: enciclopédia de hadith Dorar, dorar.net"
+    "explainDorarCredit": "Explicação: enciclopédia de hadith Dorar, dorar.net",
+    "gradeLabel": "Grau"
   },
   "wbw": {
     "meaningsIn": "Significados em",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Como imagem",
-    "asText": "Como texto"
+    "asText": "Como texto",
+    "asVoice": "Como áudio",
+    "asVideo": "Como vídeo",
+    "preparing": "Preparando a recitação…",
+    "makingVideo": "Criando o vídeo… {{percent}}%",
+    "tooLong": "Longo demais para compartilhar. Escolha menos versículos.",
+    "recitationFailed": "Não foi possível preparar a recitação. Verifique a conexão.",
+    "ready": "A recitação está pronta para compartilhar",
+    "hadithOnly": "só o hadith",
+    "hadithFull": "com explicação e grau"
   },
   "recall": {
     "title": "Teste-se",
@@ -1968,7 +1978,7 @@
     "onlineHint": "você pode ouvir online sem baixar",
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi e outros",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi e Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar e seu filho Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi e Ali Mahmoud",
       "anasheed": "Anashid devocionais e familiares, sem instrumentos",
       "kids": "Canções educativas e histórias dos profetas para crianças, sem instrumentos"
     },
@@ -1991,5 +2001,13 @@
       "one": "Repetir uma"
     },
     "savedCount": "Neste telefone: {{count}} de {{total}}"
+  },
+  "whatsNew": {
+    "title": "Novidades",
+    "voice": "Compartilhe um versículo, ou vários seguidos em uma só gravação, na voz do recitador, no WhatsApp e em outros: botão Compartilhar",
+    "video": "Ou como vídeo do versículo com a recitação, para o Status do WhatsApp, Facebook e Instagram",
+    "shahat": "Recitações mujawwad do xeique Al-Shahat Muhammad Anwar e de seu filho, o xeique Mahmoud, na biblioteca de áudio",
+    "tasmee": "Tasmi‘ na própria página do mushaf, que vira conforme você recita",
+    "hadith": "Compartilhe um hadith sozinho, ou com sua explicação e seu grau"
   }
 }

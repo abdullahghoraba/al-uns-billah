@@ -1336,7 +1336,8 @@
     "explainSimilar": "Haya ni maelezo ya riwaya iliyo karibu na hadithi hii kwa maneno mengine; maana ni moja:",
     "explainEarlier": "Riwaya hii inataja mnyororo mwingine wa hadithi iliyoitangulia kitabuni; haya ni maelezo ya hadithi hiyo:",
     "explainArabicOnly": "Maelezo ya hadithi hii yapo kwa Kiarabu tu.",
-    "explainDorarCredit": "Maelezo: ensaiklopidia ya hadithi Dorar, dorar.net"
+    "explainDorarCredit": "Maelezo: ensaiklopidia ya hadithi Dorar, dorar.net",
+    "gradeLabel": "Daraja la hadithi"
   },
   "wbw": {
     "meaningsIn": "Maana kwa lugha",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Kama picha",
-    "asText": "Kama maandishi"
+    "asText": "Kama maandishi",
+    "asVoice": "Kama sauti",
+    "asVideo": "Kama video",
+    "preparing": "Inaandaa kisomo…",
+    "makingVideo": "Inatengeneza video… {{percent}}%",
+    "tooLong": "Ni ndefu mno kushiriki. Chagua aya chache.",
+    "recitationFailed": "Kisomo hakikuweza kuandaliwa. Angalia muunganisho.",
+    "ready": "Kisomo kiko tayari kushirikiwa",
+    "hadithOnly": "hadithi pekee",
+    "hadithFull": "pamoja na maelezo na daraja"
   },
   "recall": {
     "title": "Jipime",
@@ -1968,7 +1978,7 @@
     "onlineHint": "unaweza kusikiliza mtandaoni bila kupakua",
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi na wengine",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi na Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar na mwanawe Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi na Ali Mahmoud",
       "anasheed": "Nashidi za imani na za familia, bila ala za muziki",
       "kids": "Nyimbo za kufundisha na visa vya mitume kwa watoto, bila ala za muziki"
     },
@@ -1991,5 +2001,13 @@
       "one": "Rudia moja"
     },
     "savedCount": "Kwenye simu hii: {{count}} kati ya {{total}}"
+  },
+  "whatsNew": {
+    "title": "Mambo mapya",
+    "voice": "Shiriki aya, au aya kadhaa mfululizo katika rekodi moja, kwa sauti ya msomaji kwenye WhatsApp na kwingine: kitufe cha Shiriki",
+    "video": "Au ishiriki kama video ya aya pamoja na kisomo chake, kwa WhatsApp Status, Facebook na Instagram",
+    "shahat": "Visomo vya mujawwad vya Sheikh Al-Shahat Muhammad Anwar na mwanawe Sheikh Mahmoud, katika maktaba ya sauti",
+    "tasmee": "Tasmi‘ moja kwa moja kwenye kurasa za msahafu, huku kurasa zikigeuka zenyewe unaposoma",
+    "hadith": "Shiriki hadithi pekee, au pamoja na maelezo na daraja lake"
   }
 }

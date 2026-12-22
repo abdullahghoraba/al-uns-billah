@@ -1,1 +1,0 @@
-import{Ft as _,Qn as x,ar as zy,g as Ee}from"./chunk-IOLM0FKS.js";var a=class c{constructor(){let t=x(zy),e=x(_).nativeElement;e.okText=t.instant(`common.ok`),e.cancelText=t.instant(`common.cancel`)}static ɵfac=function(e){return new(e||c)};static ɵdir=Ee({type:c,selectors:[[`ion-select`]]})};export{a as t};

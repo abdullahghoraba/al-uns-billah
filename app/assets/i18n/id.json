@@ -1336,7 +1336,8 @@
     "explainSimilar": "Ini menjelaskan riwayat yang dekat dengan hadis ini dengan lafaz lain; maknanya sama:",
     "explainEarlier": "Riwayat ini menyebut sanad lain untuk hadis sebelumnya dalam kitab; ini penjelasan hadis tersebut:",
     "explainArabicOnly": "Penjelasan hadis ini hanya tersedia dalam bahasa Arab.",
-    "explainDorarCredit": "Penjelasan: ensiklopedia hadis Dorar, dorar.net"
+    "explainDorarCredit": "Penjelasan: ensiklopedia hadis Dorar, dorar.net",
+    "gradeLabel": "Derajat hadis"
   },
   "wbw": {
     "meaningsIn": "Arti dalam",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Sebagai gambar",
-    "asText": "Sebagai teks"
+    "asText": "Sebagai teks",
+    "asVoice": "Sebagai suara",
+    "asVideo": "Sebagai video",
+    "preparing": "Menyiapkan tilawah…",
+    "makingVideo": "Membuat video… {{percent}}%",
+    "tooLong": "Terlalu panjang untuk dibagikan. Pilih lebih sedikit ayat.",
+    "recitationFailed": "Tilawah tidak dapat disiapkan. Periksa koneksi.",
+    "ready": "Tilawah siap dibagikan",
+    "hadithOnly": "hadis saja",
+    "hadithFull": "dengan penjelasan dan derajat"
   },
   "recall": {
     "title": "Uji hafalan",
@@ -1968,7 +1978,7 @@
     "onlineHint": "Anda bisa mendengarkan online tanpa mengunduh",
     "sectionHints": {
       "ibtihalat": "An-Naqsyabandi, Tobar, Omran, al-Fasyni, at-Tukhi, Ali Mahmud, al-Bahtimi, dan lainnya",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi, dan Ali Mahmud",
+      "recitations": "Al-Shahat Anwar dan putranya Mahmud, Sayed Said, al-Sayed Metwally, al-Bahtimi, dan Ali Mahmud",
       "anasheed": "Nasyid religi dan keluarga, tanpa alat musik",
       "kids": "Lagu edukatif dan kisah para nabi untuk anak, tanpa alat musik"
     },
@@ -1991,5 +2001,13 @@
       "one": "Ulangi satu"
     },
     "savedCount": "Di ponsel ini: {{count}} dari {{total}}"
+  },
+  "whatsNew": {
+    "title": "Yang baru",
+    "voice": "Bagikan satu ayat, atau beberapa ayat berurutan dalam satu rekaman, dengan suara qari ke WhatsApp dan lainnya: dari tombol Bagikan",
+    "video": "Atau bagikan sebagai video ayat dengan tilawahnya, untuk Status WhatsApp, Facebook, dan Instagram",
+    "shahat": "Tilawah mujawwad Syekh Al-Shahat Muhammad Anwar dan putranya Syekh Mahmud, di pustaka audio",
+    "tasmee": "Tasmi‘ langsung di halaman mushaf, yang berganti seiring bacaan Anda",
+    "hadith": "Bagikan hadis saja, atau dengan penjelasan dan derajatnya"
   }
 }

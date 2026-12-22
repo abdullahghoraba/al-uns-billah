@@ -1336,7 +1336,8 @@
     "explainSimilar": "This explains a close narration of this hadith in other words; the meaning is the same:",
     "explainEarlier": "This narration gives another chain for the hadith before it in the book; this is that hadith's explanation:",
     "explainArabicOnly": "The explanation of this hadith is only available in Arabic.",
-    "explainDorarCredit": "Explanation: Dorar hadith encyclopedia, dorar.net"
+    "explainDorarCredit": "Explanation: Dorar hadith encyclopedia, dorar.net",
+    "gradeLabel": "Grade"
   },
   "wbw": {
     "meaningsIn": "Meanings in",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "As a picture",
-    "asText": "As text"
+    "asText": "As text",
+    "asVoice": "As voice",
+    "asVideo": "As a video",
+    "preparing": "Preparing the recitation…",
+    "makingVideo": "Making the video… {{percent}}%",
+    "tooLong": "Too long to share. Choose fewer ayat.",
+    "recitationFailed": "Could not prepare the recitation. Check the connection.",
+    "ready": "The recitation is ready to share",
+    "hadithOnly": "hadith only",
+    "hadithFull": "with explanation and grade"
   },
   "recall": {
     "title": "Test yourself",
@@ -1974,7 +1984,7 @@
     },
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi and more",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi and Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar and his son Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi and Ali Mahmoud",
       "anasheed": "Devotional and family anasheed, no instruments",
       "kids": "Learning songs and stories of the prophets for children, no instruments"
     },
@@ -1991,5 +2001,13 @@
       "playlists": "Make a playlist of suras, ibtihalat and anasheed in the order you like."
     },
     "savedCount": "On this phone: {{count}} of {{total}}"
+  },
+  "whatsNew": {
+    "title": "What’s new",
+    "voice": "Share an ayah, or several in one continuous recording, in the reciter’s voice on WhatsApp and others: the Share button",
+    "video": "Or share it as a video of the ayah with its recitation, for WhatsApp Status, Facebook and Instagram",
+    "shahat": "Mujawwad recitations by Sheikh Al-Shahat Muhammad Anwar and his son Sheikh Mahmoud, in the audio library",
+    "tasmee": "Tasmee’ on the mushaf page itself, turning pages as you recite",
+    "hadith": "Share a hadith by itself, or with its explanation and grade"
   }
 }

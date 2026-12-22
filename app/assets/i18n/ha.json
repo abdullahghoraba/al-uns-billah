@@ -1336,7 +1336,8 @@
     "explainSimilar": "Wannan bayanin wata riwaya ce mai kusanci da wannan hadisi da wasu kalmomi; ma'anar ɗaya ce:",
     "explainEarlier": "Wannan riwaya ta ambaci wani isnadi na hadisin da ke gabaninta a littafin; ga bayanin wannan hadisin:",
     "explainArabicOnly": "Bayanin wannan hadisi yana cikin Larabci kawai.",
-    "explainDorarCredit": "Bayani: kundin hadisi na Dorar, dorar.net"
+    "explainDorarCredit": "Bayani: kundin hadisi na Dorar, dorar.net",
+    "gradeLabel": "Matsayin hadisi"
   },
   "wbw": {
     "meaningsIn": "Ma'anoni da harshe",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "A matsayin hoto",
-    "asText": "A matsayin rubutu"
+    "asText": "A matsayin rubutu",
+    "asVoice": "A matsayin sauti",
+    "asVideo": "A matsayin bidiyo",
+    "preparing": "Ana shirya karatun…",
+    "makingVideo": "Ana yin bidiyon… {{percent}}%",
+    "tooLong": "Ya yi tsawo don rabawa. Zaɓi ayoyi kaɗan.",
+    "recitationFailed": "Ba a iya shirya karatun ba. Duba haɗin intanet.",
+    "ready": "Karatun ya shirya don rabawa",
+    "hadithOnly": "hadisi kaɗai",
+    "hadithFull": "tare da bayani da matsayi"
   },
   "recall": {
     "title": "Gwada haddarka",
@@ -1968,7 +1978,7 @@
     "onlineHint": "za ka iya saurara ta intanet ba tare da saukewa ba",
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi da sauransu",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi da Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar da ɗansa Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi da Ali Mahmoud",
       "anasheed": "Wakokin imani da na iyali, ba kida",
       "kids": "Wakokin koyarwa da labaran annabawa ga yara, ba kida"
     },
@@ -1991,5 +2001,13 @@
       "one": "Maimaita ɗaya"
     },
     "savedCount": "A wannan wayar: {{count}} cikin {{total}}"
+  },
+  "whatsNew": {
+    "title": "Sabbin abubuwa",
+    "voice": "Raba aya, ko ayoyi da dama a jere a rikodi ɗaya, da muryar mai karatu a WhatsApp da sauransu: daga maɓallin Raba",
+    "video": "Ko ka raba ta a matsayin bidiyon ayar tare da karatunta, don WhatsApp Status, Facebook da Instagram",
+    "shahat": "Karatun mujawwad na Sheikh Al-Shahat Muhammad Anwar da ɗansa Sheikh Mahmoud, a ɗakin karatun sauti",
+    "tasmee": "Tasmi‘ a kan shafin mushafi, shafin yana juyawa yayin karatunka",
+    "hadith": "Raba hadisi shi kaɗai, ko tare da bayaninsa da matsayinsa"
   }
 }

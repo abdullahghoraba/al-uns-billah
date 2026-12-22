@@ -1336,7 +1336,8 @@
     "explainSimilar": "这是对本圣训另一相近传述（措辞不同）的讲解，意思相同：",
     "explainEarlier": "这段传述是书中前一段圣训的另一传述链；以下是那段圣训的讲解：",
     "explainArabicOnly": "这段圣训的讲解只有阿拉伯语版本。",
-    "explainDorarCredit": "讲解：Dorar 圣训百科，dorar.net"
+    "explainDorarCredit": "讲解：Dorar 圣训百科，dorar.net",
+    "gradeLabel": "圣训等级"
   },
   "wbw": {
     "meaningsIn": "释义语言",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "生成图片",
-    "asText": "纯文本"
+    "asText": "纯文本",
+    "asVoice": "诵读音频",
+    "asVideo": "诵读视频",
+    "preparing": "正在准备诵读…",
+    "makingVideo": "正在制作视频… {{percent}}%",
+    "tooLong": "内容太长，无法分享。请选择较少的经文。",
+    "recitationFailed": "无法准备诵读。请检查网络连接。",
+    "ready": "诵读已可分享",
+    "hadithOnly": "仅圣训",
+    "hadithFull": "附讲解与等级"
   },
   "recall": {
     "title": "自我测验",
@@ -1968,7 +1978,7 @@
     "onlineHint": "无需下载即可在线收听",
     "sectionHints": {
       "ibtihalat": "纳格什班迪、图巴尔、伊姆兰、法什尼、图希、阿里·马哈茂德、巴赫提米等",
-      "recitations": "赛义德·赛义德、赛义德·穆塔瓦利、巴赫提米和阿里·马哈茂德",
+      "recitations": "沙哈特·安瓦尔及其子马哈茂德、赛义德·赛义德、赛义德·穆塔瓦利、巴赫提米和阿里·马哈茂德",
       "anasheed": "信仰与家庭纳希德，无乐器",
       "kids": "儿童教育歌曲和众先知故事，无乐器"
     },
@@ -1991,5 +2001,13 @@
       "one": "单曲循环"
     },
     "savedCount": "本机已存：{{count}}/{{total}}"
+  },
+  "whatsNew": {
+    "title": "新功能",
+    "voice": "以诵读者的声音将一节经文，或连续多节经文合成一段录音，分享到 WhatsApp 等应用：点按分享按钮",
+    "video": "或分享带诵读的经文视频，适用于 WhatsApp 动态、Facebook 和 Instagram",
+    "shahat": "音频库新增沙哈特·穆罕默德·安瓦尔长老及其子马哈茂德长老的 Mujawwad 诵读",
+    "tasmee": "直接在古兰经页面上背诵检查，随您的诵读自动翻页",
+    "hadith": "可单独分享圣训，或连同讲解与等级一起分享"
   }
 }

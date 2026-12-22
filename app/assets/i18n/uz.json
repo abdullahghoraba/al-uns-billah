@@ -1336,7 +1336,8 @@
     "explainSimilar": "Bu — hadisning boshqa lafzdagi yaqin rivoyati sharhi; ma’nosi bir:",
     "explainEarlier": "Bu rivoyat kitobdagi oldingi hadisning boshqa sanadi; quyida o‘sha hadis sharhi:",
     "explainArabicOnly": "Bu hadisning sharhi faqat arab tilida mavjud.",
-    "explainDorarCredit": "Sharh: Dorar hadis ensiklopediyasi, dorar.net"
+    "explainDorarCredit": "Sharh: Dorar hadis ensiklopediyasi, dorar.net",
+    "gradeLabel": "Hadis darajasi"
   },
   "wbw": {
     "meaningsIn": "Ma'nolar tili",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Rasm sifatida",
-    "asText": "Matn sifatida"
+    "asText": "Matn sifatida",
+    "asVoice": "Ovoz sifatida",
+    "asVideo": "Video sifatida",
+    "preparing": "Tilovat tayyorlanmoqda…",
+    "makingVideo": "Video tayyorlanmoqda… {{percent}}%",
+    "tooLong": "Ulashish uchun juda uzun. Kamroq oyat tanlang.",
+    "recitationFailed": "Tilovatni tayyorlab bo'lmadi. Aloqani tekshiring.",
+    "ready": "Tilovat ulashishga tayyor",
+    "hadithOnly": "faqat hadis",
+    "hadithFull": "sharhi va darajasi bilan"
   },
   "recall": {
     "title": "O'zingizni sinang",
@@ -1968,7 +1978,7 @@
     "onlineHint": "yuklamasdan onlayn tinglashingiz mumkin",
     "sectionHints": {
       "ibtihalat": "Naqshbandiy, Tubar, Imron, Fashniy, Tuxiy, Ali Mahmud, Bahtimiy va boshqalar",
-      "recitations": "Sayyid Said, Sayyid Mutavalliy, Bahtimiy va Ali Mahmud",
+      "recitations": "Shahhot Anvar va o'g'li Mahmud, Sayyid Said, Sayyid Mutavalliy, Bahtimiy va Ali Mahmud",
       "anasheed": "Imoniy va oilaviy nashidalar, cholg‘usiz",
       "kids": "Bolalar uchun ta’limiy nashidalar va payg‘ambarlar qissalari, cholg‘usiz"
     },
@@ -1991,5 +2001,13 @@
       "one": "Bittasini takrorlash"
     },
     "savedCount": "Bu telefonda: {{total}} tadan {{count}} ta"
+  },
+  "whatsNew": {
+    "title": "Yangiliklar",
+    "voice": "Bir oyatni yoki ketma-ket bir nechta oyatni bitta yozuvda, qori ovozida WhatsApp va boshqalarda ulashing: Ulashish tugmasi orqali",
+    "video": "Yoki tilovatli oyat videosi sifatida ulashing: WhatsApp Status, Facebook va Instagram uchun",
+    "shahat": "Audio kutubxonada shayx Shahhot Muhammad Anvar va o‘g‘li shayx Mahmudning mujavvad tilovatlari",
+    "tasmee": "Tasmi’ mushaf sahifasining o‘zida, o‘qiganingiz sari sahifa varaqlanadi",
+    "hadith": "Hadisni yolg‘iz yoki sharhi va darajasi bilan ulashing"
   }
 }

@@ -1336,7 +1336,8 @@
     "explainSimilar": "Ceci explique une narration proche de ce hadith avec d'autres mots ; le sens est le même :",
     "explainEarlier": "Cette narration donne une autre chaîne du hadith qui la précède dans le livre ; voici l'explication de ce hadith :",
     "explainArabicOnly": "L'explication de ce hadith n'existe qu'en arabe.",
-    "explainDorarCredit": "Explication : encyclopédie de hadith Dorar, dorar.net"
+    "explainDorarCredit": "Explication : encyclopédie de hadith Dorar, dorar.net",
+    "gradeLabel": "Degré"
   },
   "wbw": {
     "meaningsIn": "Sens en",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "En image",
-    "asText": "En texte"
+    "asText": "En texte",
+    "asVoice": "En audio",
+    "asVideo": "En vidéo",
+    "preparing": "Préparation de la récitation…",
+    "makingVideo": "Création de la vidéo… {{percent}} %",
+    "tooLong": "Trop long à partager. Choisissez moins de versets.",
+    "recitationFailed": "Impossible de préparer la récitation. Vérifiez la connexion.",
+    "ready": "La récitation est prête à être partagée",
+    "hadithOnly": "le hadith seul",
+    "hadithFull": "avec explication et degré"
   },
   "recall": {
     "title": "Testez-vous",
@@ -1968,7 +1978,7 @@
     "onlineHint": "vous pouvez écouter en ligne sans télécharger",
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi et d’autres",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi et Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar et son fils Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi et Ali Mahmoud",
       "anasheed": "Anachids spirituels et familiaux, sans instruments",
       "kids": "Chants éducatifs et histoires des prophètes pour enfants, sans instruments"
     },
@@ -1991,5 +2001,13 @@
       "one": "Répéter un"
     },
     "savedCount": "Sur ce téléphone : {{count}} sur {{total}}"
+  },
+  "whatsNew": {
+    "title": "Nouveautés",
+    "voice": "Partagez un verset, ou plusieurs à la suite en un seul enregistrement, avec la voix du récitateur, sur WhatsApp et ailleurs : bouton Partager",
+    "video": "Ou en vidéo, le verset avec sa récitation, pour les statuts WhatsApp, Facebook et Instagram",
+    "shahat": "Récitations mujawwad du cheikh Al-Shahat Muhammad Anwar et de son fils le cheikh Mahmoud, dans la bibliothèque audio",
+    "tasmee": "Le tasmî‘ sur la page même du mushaf, qui tourne au fil de votre récitation",
+    "hadith": "Partagez un hadith seul, ou avec son explication et son degré"
   }
 }

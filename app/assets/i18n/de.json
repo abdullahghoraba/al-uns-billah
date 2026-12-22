@@ -1336,7 +1336,8 @@
     "explainSimilar": "Dies erklärt eine nahe Überlieferung dieses Hadith mit anderen Worten; die Bedeutung ist dieselbe:",
     "explainEarlier": "Diese Überlieferung nennt eine andere Kette für den vorherigen Hadith im Buch; dies ist dessen Erklärung:",
     "explainArabicOnly": "Die Erklärung dieses Hadith gibt es nur auf Arabisch.",
-    "explainDorarCredit": "Erklärung: Hadith-Enzyklopädie Dorar, dorar.net"
+    "explainDorarCredit": "Erklärung: Hadith-Enzyklopädie Dorar, dorar.net",
+    "gradeLabel": "Einstufung"
   },
   "wbw": {
     "meaningsIn": "Bedeutungen auf",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Als Bild",
-    "asText": "Als Text"
+    "asText": "Als Text",
+    "asVoice": "Als Audio",
+    "asVideo": "Als Video",
+    "preparing": "Rezitation wird vorbereitet…",
+    "makingVideo": "Video wird erstellt… {{percent}} %",
+    "tooLong": "Zu lang zum Teilen. Wähle weniger Verse.",
+    "recitationFailed": "Die Rezitation konnte nicht vorbereitet werden. Prüfe die Verbindung.",
+    "ready": "Die Rezitation ist bereit zum Teilen",
+    "hadithOnly": "nur der Hadith",
+    "hadithFull": "mit Erklärung und Einstufung"
   },
   "recall": {
     "title": "Teste dich",
@@ -1968,7 +1978,7 @@
     "onlineHint": "du kannst online hören, ohne herunterzuladen",
     "sectionHints": {
       "ibtihalat": "An-Naqshabandi, Tobar, Omran, al-Fashny, at-Tokhy, Ali Mahmoud, al-Bahtimi und mehr",
-      "recitations": "Sayed Said, al-Sayed Metwally, al-Bahtimi und Ali Mahmoud",
+      "recitations": "Al-Shahat Anwar und sein Sohn Mahmoud, Sayed Said, al-Sayed Metwally, al-Bahtimi und Ali Mahmoud",
       "anasheed": "Andächtige und Familien-Anaschid, ohne Instrumente",
       "kids": "Lernlieder und Prophetengeschichten für Kinder, ohne Instrumente"
     },
@@ -1991,5 +2001,13 @@
       "one": "Einen wiederholen"
     },
     "savedCount": "Auf diesem Telefon: {{count}} von {{total}}"
+  },
+  "whatsNew": {
+    "title": "Neu in der App",
+    "voice": "Teile einen Vers oder mehrere in einer durchgehenden Aufnahme mit der Stimme des Rezitators, etwa über WhatsApp: über „Teilen“",
+    "video": "Oder als Video mit Vers und Rezitation, für WhatsApp-Status, Facebook und Instagram",
+    "shahat": "Mujawwad-Rezitationen von Scheich Al-Shahat Muhammad Anwar und seinem Sohn Scheich Mahmoud in der Audiobibliothek",
+    "tasmee": "Tasmi‘ direkt auf der Mushaf-Seite, die beim Rezitieren umblättert",
+    "hadith": "Teile einen Hadith allein oder mit Erklärung und Einstufung"
   }
 }

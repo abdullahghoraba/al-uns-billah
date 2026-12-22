@@ -1336,7 +1336,8 @@
     "explainSimilar": "Bu, hadisin başka kelimelerle gelen yakın bir rivayetinin açıklamasıdır; anlam aynıdır:",
     "explainEarlier": "Bu rivayet, kitapta kendinden önceki hadisin başka bir senedidir; o hadisin açıklaması:",
     "explainArabicOnly": "Bu hadisin açıklaması yalnızca Arapça mevcut.",
-    "explainDorarCredit": "Açıklama: Dorar hadis ansiklopedisi, dorar.net"
+    "explainDorarCredit": "Açıklama: Dorar hadis ansiklopedisi, dorar.net",
+    "gradeLabel": "Hadisin derecesi"
   },
   "wbw": {
     "meaningsIn": "Anlamların dili",
@@ -1348,7 +1349,16 @@
   },
   "share": {
     "asImage": "Resim olarak",
-    "asText": "Metin olarak"
+    "asText": "Metin olarak",
+    "asVoice": "Ses olarak",
+    "asVideo": "Video olarak",
+    "preparing": "Tilavet hazırlanıyor…",
+    "makingVideo": "Video hazırlanıyor… %{{percent}}",
+    "tooLong": "Paylaşmak için çok uzun. Daha az ayet seçin.",
+    "recitationFailed": "Tilavet hazırlanamadı. Bağlantıyı kontrol edin.",
+    "ready": "Tilavet paylaşılmaya hazır",
+    "hadithOnly": "yalnız hadis",
+    "hadithFull": "şerhi ve derecesiyle"
   },
   "recall": {
     "title": "Kendini sına",
@@ -1968,7 +1978,7 @@
     "onlineHint": "indirmeden çevrimiçi dinleyebilirsiniz",
     "sectionHints": {
       "ibtihalat": "Nakşibendî, Tobar, Imrân, Feşnî, Tûhî, Ali Mahmud, Bahtîmî ve diğerleri",
-      "recitations": "Seyyid Saîd, Seyyid Mütevellî, Bahtîmî ve Ali Mahmud",
+      "recitations": "Şehhat Muhammed Enver ve oğlu Mahmud, Seyyid Saîd, Seyyid Mütevellî, Bahtîmî ve Ali Mahmud",
       "anasheed": "Manevi ve aile ilahileri, enstrümansız",
       "kids": "Çocuklar için öğretici ilahiler ve peygamber kıssaları, enstrümansız"
     },
@@ -1991,5 +2001,13 @@
       "one": "Birini tekrarla"
     },
     "savedCount": "Bu telefonda: {{count}} / {{total}}"
+  },
+  "whatsNew": {
+    "title": "Yenilikler",
+    "voice": "Bir ayeti ya da art arda birkaç ayeti tek kayıtta, kârinin sesiyle WhatsApp ve diğer uygulamalarda paylaşın: Paylaş düğmesiyle",
+    "video": "Ya da WhatsApp Durum, Facebook ve Instagram için tilavetli ayet videosu olarak paylaşın",
+    "shahat": "Ses kütüphanesinde Şeyh Şehhat Muhammed Enver ve oğlu Şeyh Mahmud’dan mücevved tilavetler",
+    "tasmee": "Tesmi doğrudan mushaf sayfasında; siz okudukça sayfa çevrilir",
+    "hadith": "Hadisi tek başına ya da şerhi ve derecesiyle paylaşın"
   }
 }
