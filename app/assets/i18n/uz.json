@@ -1358,7 +1358,8 @@
     "recitationFailed": "Tilovatni tayyorlab bo'lmadi. Aloqani tekshiring.",
     "ready": "Tilovat ulashishga tayyor",
     "hadithOnly": "faqat hadis",
-    "hadithFull": "sharhi va darajasi bilan"
+    "hadithFull": "sharhi va darajasi bilan",
+    "separate": "Bu oyatlar turli formatlarda yozilgan, shuning uchun har biri alohida fayl sifatida ulashiladi."
   },
   "recall": {
     "title": "O'zingizni sinang",

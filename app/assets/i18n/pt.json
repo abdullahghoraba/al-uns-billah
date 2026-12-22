@@ -1358,7 +1358,8 @@
     "recitationFailed": "Não foi possível preparar a recitação. Verifique a conexão.",
     "ready": "A recitação está pronta para compartilhar",
     "hadithOnly": "só o hadith",
-    "hadithFull": "com explicação e grau"
+    "hadithFull": "com explicação e grau",
+    "separate": "Estes versículos foram gravados em formatos diferentes, por isso cada um será compartilhado em seu próprio arquivo."
   },
   "recall": {
     "title": "Teste-se",

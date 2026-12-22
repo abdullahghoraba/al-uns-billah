@@ -1358,7 +1358,8 @@
     "recitationFailed": "Tilavet hazırlanamadı. Bağlantıyı kontrol edin.",
     "ready": "Tilavet paylaşılmaya hazır",
     "hadithOnly": "yalnız hadis",
-    "hadithFull": "şerhi ve derecesiyle"
+    "hadithFull": "şerhi ve derecesiyle",
+    "separate": "Bu ayetler farklı biçimlerde kaydedilmiş, bu yüzden her biri ayrı dosya olarak paylaşılacak."
   },
   "recall": {
     "title": "Kendini sına",

@@ -1358,7 +1358,8 @@
     "recitationFailed": "Impossible de préparer la récitation. Vérifiez la connexion.",
     "ready": "La récitation est prête à être partagée",
     "hadithOnly": "le hadith seul",
-    "hadithFull": "avec explication et degré"
+    "hadithFull": "avec explication et degré",
+    "separate": "Ces versets ont été enregistrés dans des formats différents : chacun sera partagé dans son propre fichier."
   },
   "recall": {
     "title": "Testez-vous",

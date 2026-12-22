@@ -1358,7 +1358,8 @@
     "recitationFailed": "Die Rezitation konnte nicht vorbereitet werden. Prüfe die Verbindung.",
     "ready": "Die Rezitation ist bereit zum Teilen",
     "hadithOnly": "nur der Hadith",
-    "hadithFull": "mit Erklärung und Einstufung"
+    "hadithFull": "mit Erklärung und Einstufung",
+    "separate": "Diese Verse wurden in verschiedenen Formaten aufgenommen, daher wird jeder als eigene Datei geteilt."
   },
   "recall": {
     "title": "Teste dich",

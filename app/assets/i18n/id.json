@@ -1358,7 +1358,8 @@
     "recitationFailed": "Tilawah tidak dapat disiapkan. Periksa koneksi.",
     "ready": "Tilawah siap dibagikan",
     "hadithOnly": "hadis saja",
-    "hadithFull": "dengan penjelasan dan derajat"
+    "hadithFull": "dengan penjelasan dan derajat",
+    "separate": "Ayat-ayat ini direkam dalam format berbeda, jadi masing-masing dibagikan sebagai berkas sendiri."
   },
   "recall": {
     "title": "Uji hafalan",

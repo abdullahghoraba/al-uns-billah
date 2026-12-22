@@ -1358,7 +1358,8 @@
     "recitationFailed": "No se pudo preparar la recitación. Comprueba la conexión.",
     "ready": "La recitación está lista para compartir",
     "hadithOnly": "solo el hadiz",
-    "hadithFull": "con explicación y grado"
+    "hadithFull": "con explicación y grado",
+    "separate": "Estas aleyas se grabaron en formatos distintos, así que cada una se compartirá en su propio archivo."
   },
   "recall": {
     "title": "Ponte a prueba",

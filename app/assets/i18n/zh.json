@@ -1358,7 +1358,8 @@
     "recitationFailed": "无法准备诵读。请检查网络连接。",
     "ready": "诵读已可分享",
     "hadithOnly": "仅圣训",
-    "hadithFull": "附讲解与等级"
+    "hadithFull": "附讲解与等级",
+    "separate": "这些经文的录音格式不同，因此每节将作为单独的文件分享。"
   },
   "recall": {
     "title": "自我测验",

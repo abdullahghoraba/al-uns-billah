@@ -1358,7 +1358,8 @@
     "recitationFailed": "Bacaan tidak dapat disediakan. Semak sambungan.",
     "ready": "Bacaan sedia untuk dikongsi",
     "hadithOnly": "hadis sahaja",
-    "hadithFull": "dengan huraian dan darjat"
+    "hadithFull": "dengan huraian dan darjat",
+    "separate": "Ayat-ayat ini dirakam dalam format berbeza, jadi setiap satu akan dikongsi sebagai fail sendiri."
   },
   "recall": {
     "title": "Uji hafalan",

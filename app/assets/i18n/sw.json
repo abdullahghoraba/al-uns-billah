@@ -1358,7 +1358,8 @@
     "recitationFailed": "Kisomo hakikuweza kuandaliwa. Angalia muunganisho.",
     "ready": "Kisomo kiko tayari kushirikiwa",
     "hadithOnly": "hadithi pekee",
-    "hadithFull": "pamoja na maelezo na daraja"
+    "hadithFull": "pamoja na maelezo na daraja",
+    "separate": "Aya hizi zilirekodiwa kwa miundo tofauti, kwa hiyo kila moja itashirikiwa kama faili yake."
   },
   "recall": {
     "title": "Jipime",

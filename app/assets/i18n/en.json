@@ -1358,7 +1358,8 @@
     "recitationFailed": "Could not prepare the recitation. Check the connection.",
     "ready": "The recitation is ready to share",
     "hadithOnly": "hadith only",
-    "hadithFull": "with explanation and grade"
+    "hadithFull": "with explanation and grade",
+    "separate": "These ayat were recorded in different formats, so each will be shared as its own file."
   },
   "recall": {
     "title": "Test yourself",
