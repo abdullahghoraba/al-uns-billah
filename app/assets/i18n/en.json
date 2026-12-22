@@ -233,7 +233,8 @@
     "citiesCredit": "City list: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Keep the screen on while reading the Quran",
     "continuous": "Continuous recitation",
-    "continuousHint": "The mushaf plays each sura as one recording, as the sheikh recited it, not ayah after ayah (for reciters who have one). Repeating an ayah for memorization stays ayah by ayah."
+    "continuousHint": "The mushaf plays each sura as one recording, as the sheikh recited it, not ayah after ayah (for reciters who have one). Repeating an ayah for memorization stays ayah by ayah.",
+    "fullScreen": "Full-screen mushaf (hide the clock bar)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Or share it as a video of the ayah with its recitation, for WhatsApp Status, Facebook and Instagram",
     "shahat": "Mujawwad recitations by Sheikh Al-Shahat Muhammad Anwar and his son Sheikh Mahmoud, in the audio library",
     "tasmee": "Tasmee’ on the mushaf page itself, turning pages as you recite",
-    "hadith": "Share a hadith by itself, or with its explanation and grade"
+    "hadith": "Share a hadith by itself, or with its explanation and grade",
+    "group": "Group khatmah: share the parts among family and friends with a WhatsApp link",
+    "similar": "Similar ayat: tap an ayah to see those worded like it and how they differ",
+    "fullScreen": "Full-screen mushaf without the clock bar"
+  },
+  "groupKhatmah": {
+    "title": "Group khatmah",
+    "intro": "Share the thirty parts of the Quran among family or friends: each takes a part, and you send updates as a link on WhatsApp. No account needed.",
+    "name": "Name of the khatmah",
+    "until": "Finish by {{date}}",
+    "untilLabel": "Finish by (optional)",
+    "create": "Start a group khatmah",
+    "paste": "Paste a khatmah link",
+    "pasteHint": "Copy the khatmah message from WhatsApp and paste it here.",
+    "badLink": "This link is incomplete or is not a khatmah link. Ask for it to be sent again.",
+    "progress": "{{done}} of {{total}} parts read",
+    "free": "Parts not taken yet: {{list}}",
+    "joinLink": "Choose your part from this link, then send the update here:",
+    "updateLink": "Mark what you have read from this link, then send the update here:",
+    "isFree": "Free",
+    "take": "I will read it",
+    "give": "Someone else…",
+    "done": "It has been read",
+    "notDone": "Not read yet",
+    "release": "Make it free",
+    "read": "Open this part",
+    "yourName": "Your name? The others in the khatmah see it",
+    "whoReads": "Who will read it?",
+    "unsent": "Your update has not been sent to the group yet",
+    "send": "Send to the group",
+    "lost": "Someone took it before you: part {{list}}. Choose another.",
+    "again": "New khatmah, same parts",
+    "remove": "It is removed from this phone only; the others keep it.",
+    "complete": "The khatmah is complete. May Allah accept it from you all!",
+    "tapHint": "Tap a part to take it, or to mark it as read."
+  },
+  "similar": {
+    "title": "Similar ayat",
+    "short": "Similar",
+    "hint": "Words that differ from the ayah you chose are coloured. Tap an ayah to open it in its place.",
+    "none": "No ayat are worded closely to this one."
   }
 }

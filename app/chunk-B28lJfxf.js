@@ -1,0 +1,1 @@
+import{t as D}from"./chunk-BVqY8ea2.js";var t=D(`Preferences`,{web:()=>import(`./chunk-DlSTm7mP.js`).then(r=>new r.PreferencesWeb)});export{t};

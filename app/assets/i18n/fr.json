@@ -233,7 +233,8 @@
     "citiesCredit": "Liste des villes : GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Garder l’écran allumé pendant la lecture du Coran",
     "continuous": "Récitation continue",
-    "continuousHint": "Le mushaf joue chaque sourate comme un seul enregistrement, tel que le cheikh l’a récitée, et non verset après verset (pour les récitateurs qui en ont un). La répétition d’un verset pour la mémorisation reste verset par verset."
+    "continuousHint": "Le mushaf joue chaque sourate comme un seul enregistrement, tel que le cheikh l’a récitée, et non verset après verset (pour les récitateurs qui en ont un). La répétition d’un verset pour la mémorisation reste verset par verset.",
+    "fullScreen": "Mushaf plein écran (masquer la barre de l’heure)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Ou en vidéo, le verset avec sa récitation, pour les statuts WhatsApp, Facebook et Instagram",
     "shahat": "Récitations mujawwad du cheikh Al-Shahat Muhammad Anwar et de son fils le cheikh Mahmoud, dans la bibliothèque audio",
     "tasmee": "Le tasmî‘ sur la page même du mushaf, qui tourne au fil de votre récitation",
-    "hadith": "Partagez un hadith seul, ou avec son explication et son degré"
+    "hadith": "Partagez un hadith seul, ou avec son explication et son degré",
+    "group": "Khatma en groupe : répartissez les parties entre famille et amis par un lien WhatsApp",
+    "similar": "Versets similaires : touchez un verset pour voir ceux qui lui ressemblent et leurs différences",
+    "fullScreen": "Mushaf plein écran sans la barre de l’heure"
+  },
+  "groupKhatmah": {
+    "title": "Khatma en groupe",
+    "intro": "Répartissez les trente parties du Coran entre famille ou amis : chacun prend une partie et vous envoyez les changements par un lien WhatsApp. Sans compte.",
+    "name": "Nom de la khatma",
+    "until": "À finir avant le {{date}}",
+    "untilLabel": "À finir avant le (facultatif)",
+    "create": "Commencer une khatma en groupe",
+    "paste": "Coller un lien de khatma",
+    "pasteHint": "Copiez le message de la khatma dans WhatsApp et collez-le ici.",
+    "badLink": "Ce lien est incomplet ou n’est pas un lien de khatma. Demandez qu’on vous le renvoie.",
+    "progress": "{{done}} parties lues sur {{total}}",
+    "free": "Parties encore libres : {{list}}",
+    "joinLink": "Choisissez votre partie avec ce lien, puis envoyez le changement ici :",
+    "updateLink": "Notez ce que vous avez lu avec ce lien, puis envoyez le changement ici :",
+    "isFree": "Libre",
+    "take": "Je la lis",
+    "give": "Quelqu’un d’autre…",
+    "done": "Elle a été lue",
+    "notDone": "Pas encore lue",
+    "release": "La libérer",
+    "read": "Ouvrir cette partie",
+    "yourName": "Votre nom ? Les autres participants le verront",
+    "whoReads": "Qui la lira ?",
+    "unsent": "Votre changement n’a pas encore été envoyé au groupe",
+    "send": "Envoyer au groupe",
+    "lost": "Quelqu’un l’a prise avant vous : partie {{list}}. Choisissez-en une autre.",
+    "again": "Nouvelle khatma, même répartition",
+    "remove": "Elle est supprimée de ce téléphone seulement ; les autres la gardent.",
+    "complete": "La khatma est terminée. Qu’Allah l’accepte de vous tous !",
+    "tapHint": "Touchez une partie pour la prendre ou la marquer comme lue."
+  },
+  "similar": {
+    "title": "Versets similaires",
+    "short": "Similaires",
+    "hint": "Les mots différents du verset choisi sont en couleur. Touchez un verset pour l’ouvrir à sa place.",
+    "none": "Aucun verset n’a une formulation proche."
   }
 }

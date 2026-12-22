@@ -233,7 +233,8 @@
     "citiesCredit": "Shaharlar ro'yxati: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Qur’on o‘qiyotganda ekranni yoniq qoldirish",
     "continuous": "Uzluksiz tilovat",
-    "continuousHint": "Mushaf har bir surani shayx qanday o‘qigan bo‘lsa, bitta yozuv sifatida ijro etadi, oyatma-oyat emas (shunday yozuvi bor qorilar uchun). Yodlash uchun oyatni takrorlash oyatma-oyat qoladi."
+    "continuousHint": "Mushaf har bir surani shayx qanday o‘qigan bo‘lsa, bitta yozuv sifatida ijro etadi, oyatma-oyat emas (shunday yozuvi bor qorilar uchun). Yodlash uchun oyatni takrorlash oyatma-oyat qoladi.",
+    "fullScreen": "To‘liq ekranli mushaf (soat qatorini yashirish)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Yoki tilovatli oyat videosi sifatida ulashing: WhatsApp Status, Facebook va Instagram uchun",
     "shahat": "Audio kutubxonada shayx Shahhot Muhammad Anvar va o‘g‘li shayx Mahmudning mujavvad tilovatlari",
     "tasmee": "Tasmi’ mushaf sahifasining o‘zida, o‘qiganingiz sari sahifa varaqlanadi",
-    "hadith": "Hadisni yolg‘iz yoki sharhi va darajasi bilan ulashing"
+    "hadith": "Hadisni yolg‘iz yoki sharhi va darajasi bilan ulashing",
+    "group": "Jamoaviy xatm: poralarni WhatsApp havolasi bilan oila va do‘stlarga taqsimlang",
+    "similar": "O‘xshash oyatlar: oyatni bosib, o‘xshashlari va farqini ko‘ring",
+    "fullScreen": "Soat qatorisiz to‘liq ekranli mushaf"
+  },
+  "groupKhatmah": {
+    "title": "Jamoaviy xatm",
+    "intro": "Qur’onning o‘ttiz porasini oila yoki do‘stlar orasida taqsimlang: har kim bitta pora oladi, o‘zgarishlarni WhatsApp’da havola bilan yuborasiz. Hisob kerak emas.",
+    "name": "Xatm nomi",
+    "until": "{{date}} gacha tugatish",
+    "untilLabel": "Tugatish sanasi (ixtiyoriy)",
+    "create": "Jamoaviy xatm boshlash",
+    "paste": "Xatm havolasini joylash",
+    "pasteHint": "WhatsApp’dagi xatm xabaridan nusxa olib, shu yerga joylang.",
+    "badLink": "Bu havola to‘liq emas yoki xatm havolasi emas. Qayta yuborishni so‘rang.",
+    "progress": "{{total}} poradan {{done}} tasi o‘qildi",
+    "free": "Hali olinmagan poralar: {{list}}",
+    "joinLink": "Shu havoladan porangizni tanlang, so‘ng o‘zgarishni shu yerga yuboring:",
+    "updateLink": "O‘qiganingizni shu havolada belgilang, so‘ng o‘zgarishni shu yerga yuboring:",
+    "isFree": "Bo‘sh",
+    "take": "Men o‘qiyman",
+    "give": "Boshqa odam…",
+    "done": "O‘qildi",
+    "notDone": "Hali o‘qilmadi",
+    "release": "Bo‘shatish",
+    "read": "Shu porani ochish",
+    "yourName": "Ismingiz? Xatmdagi boshqalar ko‘radi",
+    "whoReads": "Kim o‘qiydi?",
+    "unsent": "O‘zgarishingiz hali guruhga yuborilmadi",
+    "send": "Guruhga yuborish",
+    "lost": "Sizdan oldin boshqa odam oldi: {{list}}-pora. Boshqasini tanlang.",
+    "again": "Shu taqsimot bilan yangi xatm",
+    "remove": "Faqat shu telefondan o‘chiriladi; boshqalarda qoladi.",
+    "complete": "Xatm tugadi. Alloh hammangizdan qabul qilsin!",
+    "tapHint": "Porani olish yoki o‘qilgan deb belgilash uchun ustiga bosing."
+  },
+  "similar": {
+    "title": "O‘xshash oyatlar",
+    "short": "O‘xshash",
+    "hint": "Tanlangan oyatdan farqli so‘zlar rangli. Oyatni o‘z joyida ochish uchun bosing.",
+    "none": "Bu oyatga lafzi yaqin oyat yo‘q."
   }
 }

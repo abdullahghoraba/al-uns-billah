@@ -233,7 +233,8 @@
     "citiesCredit": "Senarai bandar: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Kekalkan skrin menyala semasa membaca al-Quran",
     "continuous": "Bacaan berterusan",
-    "continuousHint": "Mushaf memainkan setiap surah sebagai satu rakaman, seperti yang dibaca oleh syeikh, bukan ayat demi ayat (bagi qari yang mempunyainya). Mengulang ayat untuk hafazan kekal ayat demi ayat."
+    "continuousHint": "Mushaf memainkan setiap surah sebagai satu rakaman, seperti yang dibaca oleh syeikh, bukan ayat demi ayat (bagi qari yang mempunyainya). Mengulang ayat untuk hafazan kekal ayat demi ayat.",
+    "fullScreen": "Mushaf skrin penuh (sembunyikan bar jam)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Atau kongsi sebagai video ayat dengan bacaannya, untuk Status WhatsApp, Facebook dan Instagram",
     "shahat": "Bacaan mujawwad Syeikh Al-Shahat Muhammad Anwar dan anaknya Syeikh Mahmud, dalam pustaka audio",
     "tasmee": "Tasmi‘ pada halaman mushaf itu sendiri, yang bertukar mengikut bacaan anda",
-    "hadith": "Kongsi hadis sahaja, atau dengan huraian dan darjatnya"
+    "hadith": "Kongsi hadis sahaja, atau dengan huraian dan darjatnya",
+    "group": "Khatam berkumpulan: bahagikan juzuk kepada keluarga dan rakan melalui pautan WhatsApp",
+    "similar": "Ayat serupa: ketik ayat untuk melihat yang serupa dan perbezaannya",
+    "fullScreen": "Mushaf skrin penuh tanpa bar jam"
+  },
+  "groupKhatmah": {
+    "title": "Khatam berkumpulan",
+    "intro": "Bahagikan tiga puluh juzuk al-Quran kepada keluarga atau rakan: setiap orang mengambil satu juzuk, dan kemas kini dihantar melalui pautan WhatsApp. Tanpa akaun.",
+    "name": "Nama khatam",
+    "until": "Siap sebelum {{date}}",
+    "untilLabel": "Siap sebelum (pilihan)",
+    "create": "Mulakan khatam berkumpulan",
+    "paste": "Tampal pautan khatam",
+    "pasteHint": "Salin mesej khatam dari WhatsApp dan tampal di sini.",
+    "badLink": "Pautan ini tidak lengkap atau bukan pautan khatam. Minta dihantar semula.",
+    "progress": "{{done}} daripada {{total}} juzuk telah dibaca",
+    "free": "Juzuk yang belum diambil: {{list}}",
+    "joinLink": "Pilih juzuk anda daripada pautan ini, kemudian hantar kemas kini di sini:",
+    "updateLink": "Tandakan yang telah dibaca daripada pautan ini, kemudian hantar kemas kini di sini:",
+    "isFree": "Kosong",
+    "take": "Saya akan baca",
+    "give": "Orang lain…",
+    "done": "Telah dibaca",
+    "notDone": "Belum dibaca",
+    "release": "Kosongkan",
+    "read": "Buka juzuk ini",
+    "yourName": "Nama anda? Peserta lain akan melihatnya",
+    "whoReads": "Siapa yang akan baca?",
+    "unsent": "Kemas kini anda belum dihantar kepada kumpulan",
+    "send": "Hantar kepada kumpulan",
+    "lost": "Orang lain telah mengambilnya dahulu: juzuk {{list}}. Pilih yang lain.",
+    "again": "Khatam baharu, pembahagian sama",
+    "remove": "Ia dibuang dari telefon ini sahaja; yang lain masih menyimpannya.",
+    "complete": "Khatam telah selesai. Semoga Allah menerimanya daripada anda semua!",
+    "tapHint": "Ketik juzuk untuk mengambilnya atau menandakannya telah dibaca."
+  },
+  "similar": {
+    "title": "Ayat serupa",
+    "short": "Serupa",
+    "hint": "Perkataan yang berbeza daripada ayat pilihan diwarnakan. Ketik ayat untuk membukanya di tempatnya.",
+    "none": "Tiada ayat yang hampir sama lafaznya."
   }
 }

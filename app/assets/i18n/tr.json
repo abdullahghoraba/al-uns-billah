@@ -233,7 +233,8 @@
     "citiesCredit": "Şehir listesi: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Kur’an okurken ekranı açık tut",
     "continuous": "Kesintisiz tilavet",
-    "continuousHint": "Mushaf her sureyi, hocanın okuduğu gibi tek bir kayıt olarak çalar, ayet ayet değil (böyle kaydı olan kâriler için). Ezber için ayet tekrarı ayet ayet kalır."
+    "continuousHint": "Mushaf her sureyi, hocanın okuduğu gibi tek bir kayıt olarak çalar, ayet ayet değil (böyle kaydı olan kâriler için). Ezber için ayet tekrarı ayet ayet kalır.",
+    "fullScreen": "Tam ekran mushaf (saat çubuğunu gizle)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Ya da WhatsApp Durum, Facebook ve Instagram için tilavetli ayet videosu olarak paylaşın",
     "shahat": "Ses kütüphanesinde Şeyh Şehhat Muhammed Enver ve oğlu Şeyh Mahmud’dan mücevved tilavetler",
     "tasmee": "Tesmi doğrudan mushaf sayfasında; siz okudukça sayfa çevrilir",
-    "hadith": "Hadisi tek başına ya da şerhi ve derecesiyle paylaşın"
+    "hadith": "Hadisi tek başına ya da şerhi ve derecesiyle paylaşın",
+    "group": "Toplu hatim: cüzleri aile ve arkadaşlarla WhatsApp bağlantısıyla paylaşın",
+    "similar": "Benzer ayetler: bir ayete dokunup benzerlerini ve farklarını görün",
+    "fullScreen": "Saat çubuğu olmadan tam ekran mushaf"
+  },
+  "groupKhatmah": {
+    "title": "Toplu hatim",
+    "intro": "Kur’an’ın otuz cüzünü aileniz veya arkadaşlarınız arasında paylaşın: herkes bir cüz alır, değişiklikleri WhatsApp’ta bağlantıyla gönderirsiniz. Hesap gerekmez.",
+    "name": "Hatmin adı",
+    "until": "{{date}} tarihine kadar",
+    "untilLabel": "Bitiş tarihi (isteğe bağlı)",
+    "create": "Toplu hatim başlat",
+    "paste": "Hatim bağlantısı yapıştır",
+    "pasteHint": "WhatsApp’taki hatim mesajını kopyalayıp buraya yapıştırın.",
+    "badLink": "Bu bağlantı eksik ya da hatim bağlantısı değil. Yeniden gönderilmesini isteyin.",
+    "progress": "{{total}} cüzün {{done}} tanesi okundu",
+    "free": "Henüz alınmayan cüzler: {{list}}",
+    "joinLink": "Bu bağlantıdan cüzünüzü seçin, sonra değişikliği buraya gönderin:",
+    "updateLink": "Okuduğunuzu bu bağlantıdan işaretleyin, sonra değişikliği buraya gönderin:",
+    "isFree": "Boş",
+    "take": "Ben okuyacağım",
+    "give": "Başka biri…",
+    "done": "Okundu",
+    "notDone": "Henüz okunmadı",
+    "release": "Boşa çıkar",
+    "read": "Bu cüzü aç",
+    "yourName": "Adınız? Hatimdeki diğerleri görür",
+    "whoReads": "Kim okuyacak?",
+    "unsent": "Değişikliğiniz henüz gruba gönderilmedi",
+    "send": "Gruba gönder",
+    "lost": "Sizden önce başkası aldı: {{list}}. cüz. Başka birini seçin.",
+    "again": "Aynı paylaşımla yeni hatim",
+    "remove": "Yalnızca bu telefondan silinir; diğerlerinde kalır.",
+    "complete": "Hatim tamamlandı. Allah hepinizden kabul etsin!",
+    "tapHint": "Almak veya okundu işaretlemek için bir cüze dokunun."
+  },
+  "similar": {
+    "title": "Benzer ayetler",
+    "short": "Benzerler",
+    "hint": "Seçtiğiniz ayetten farklı kelimeler renklidir. Bir ayeti yerinde açmak için dokunun.",
+    "none": "Bu ayete yakın lafızda ayet yok."
   }
 }

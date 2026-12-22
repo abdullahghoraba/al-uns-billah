@@ -1,0 +1,1 @@
+import{t as m}from"./chunk-CAZVaa8a.js";async function a(e){let o=e.path.slice(0,e.path.lastIndexOf(`/`));if(o)try{await m.mkdir({path:o,directory:e.directory,recursive:!0})}catch{}return m.downloadFile(e)}export{a as t};

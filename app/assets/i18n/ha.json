@@ -233,7 +233,8 @@
     "citiesCredit": "Jerin birane: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Bar allon a kunne yayin karanta Alƙur’ani",
     "continuous": "Karatu a jere",
-    "continuousHint": "Mushafi yana kunna kowace sura a matsayin rikodi guda, kamar yadda malamin ya karanta ta, ba aya bayan aya ba (ga makaranta da suke da shi). Maimaita aya don haddacewa yana zama aya-aya."
+    "continuousHint": "Mushafi yana kunna kowace sura a matsayin rikodi guda, kamar yadda malamin ya karanta ta, ba aya bayan aya ba (ga makaranta da suke da shi). Maimaita aya don haddacewa yana zama aya-aya.",
+    "fullScreen": "Mushafi cikakken allo (ɓoye sandar agogo)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Ko ka raba ta a matsayin bidiyon ayar tare da karatunta, don WhatsApp Status, Facebook da Instagram",
     "shahat": "Karatun mujawwad na Sheikh Al-Shahat Muhammad Anwar da ɗansa Sheikh Mahmoud, a ɗakin karatun sauti",
     "tasmee": "Tasmi‘ a kan shafin mushafi, shafin yana juyawa yayin karatunka",
-    "hadith": "Raba hadisi shi kaɗai, ko tare da bayaninsa da matsayinsa"
+    "hadith": "Raba hadisi shi kaɗai, ko tare da bayaninsa da matsayinsa",
+    "group": "Saukar rukuni: raba juz’i ga iyali da abokai ta mahaɗin WhatsApp",
+    "similar": "Ayoyi masu kama: taɓa aya don ganin masu kama da ita da bambancinsu",
+    "fullScreen": "Mushafi cikakken allo ba tare da sandar agogo ba"
+  },
+  "groupKhatmah": {
+    "title": "Saukar rukuni",
+    "intro": "Raba juz’i talatin na Alƙur’ani tsakanin iyali ko abokai: kowa ya ɗauki juz’i, ku aika sabuntawa ta hanyar mahaɗi a WhatsApp. Ba a buƙatar asusu.",
+    "name": "Sunan saukar",
+    "until": "A gama kafin {{date}}",
+    "untilLabel": "Ranar gamawa (zaɓi)",
+    "create": "Fara saukar rukuni",
+    "paste": "Liƙa mahaɗin sauka",
+    "pasteHint": "Kwafi saƙon saukar daga WhatsApp ka liƙa a nan.",
+    "badLink": "Wannan mahaɗin bai cika ba ko ba na sauka ba ne. Ka nemi a sake aikawa.",
+    "progress": "An karanta {{done}} cikin {{total}}",
+    "free": "Juz’i da ba a ɗauka ba: {{list}}",
+    "joinLink": "Zaɓi juz’inka daga wannan mahaɗin, sannan ka aika sabuntawa a nan:",
+    "updateLink": "Yi alama ga abin da ka karanta daga wannan mahaɗin, sannan ka aika sabuntawa a nan:",
+    "isFree": "Babu kowa",
+    "take": "Ni zan karanta",
+    "give": "Wani dabam…",
+    "done": "An karanta shi",
+    "notDone": "Ba a karanta ba tukuna",
+    "release": "Bar shi ga wani",
+    "read": "Buɗe juz’in",
+    "yourName": "Sunanka? Sauran masu saukar za su gani",
+    "whoReads": "Wa zai karanta?",
+    "unsent": "Ba a aika sabuntawarka ga rukuni ba tukuna",
+    "send": "Aika wa rukuni",
+    "lost": "Wani ya riga ka ɗauka: juz’i {{list}}. Zaɓi wani.",
+    "again": "Sabuwar sauka da rabon nan",
+    "remove": "Za a cire ta daga wannan wayar kawai; sauran suna da ita.",
+    "complete": "An gama saukar. Allah Ya karɓa daga gare ku duka!",
+    "tapHint": "Taɓa juz’i don ɗaukarsa ko yin alamar an karanta."
+  },
+  "similar": {
+    "title": "Ayoyi masu kama",
+    "short": "Masu kama",
+    "hint": "Kalmomin da suka bambanta da ayar da ka zaɓa suna da launi. Taɓa aya don buɗe ta a wurinta.",
+    "none": "Babu ayar da lafazinta ya yi kusa da wannan."
   }
 }

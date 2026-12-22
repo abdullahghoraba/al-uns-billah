@@ -233,7 +233,8 @@
     "citiesCredit": "Lista de ciudades: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Mantener la pantalla encendida al leer el Corán",
     "continuous": "Recitación continua",
-    "continuousHint": "El mushaf reproduce cada sura como una sola grabación, tal como la recitó el jeque, no aleya tras aleya (para los recitadores que la tienen). Repetir una aleya para memorizar sigue siendo aleya por aleya."
+    "continuousHint": "El mushaf reproduce cada sura como una sola grabación, tal como la recitó el jeque, no aleya tras aleya (para los recitadores que la tienen). Repetir una aleya para memorizar sigue siendo aleya por aleya.",
+    "fullScreen": "Mushaf a pantalla completa (ocultar la barra del reloj)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "O compártela como vídeo con su recitación, para estados de WhatsApp, Facebook e Instagram",
     "shahat": "Recitaciones muyawwad del jeque Al-Shahat Muhammad Anwar y de su hijo, el jeque Mahmoud, en la biblioteca de audio",
     "tasmee": "Tasmí‘ sobre la propia página del mushaf, que pasa de página mientras recitas",
-    "hadith": "Comparte un hadiz solo, o con su explicación y su grado"
+    "hadith": "Comparte un hadiz solo, o con su explicación y su grado",
+    "group": "Jatma en grupo: reparte las partes entre familia y amigos con un enlace de WhatsApp",
+    "similar": "Aleyas similares: toca una aleya para ver las parecidas y sus diferencias",
+    "fullScreen": "Mushaf a pantalla completa sin la barra del reloj"
+  },
+  "groupKhatmah": {
+    "title": "Jatma en grupo",
+    "intro": "Reparte las treinta partes del Corán entre familia o amigos: cada uno toma una parte y enviáis los cambios en un enlace por WhatsApp. Sin cuenta.",
+    "name": "Nombre de la jatma",
+    "until": "Terminar antes del {{date}}",
+    "untilLabel": "Terminar antes del (opcional)",
+    "create": "Empezar una jatma en grupo",
+    "paste": "Pegar un enlace de jatma",
+    "pasteHint": "Copia el mensaje de la jatma en WhatsApp y pégalo aquí.",
+    "badLink": "El enlace está incompleto o no es de una jatma. Pide que te lo envíen otra vez.",
+    "progress": "{{done}} de {{total}} partes leídas",
+    "free": "Partes libres: {{list}}",
+    "joinLink": "Elige tu parte en este enlace y luego envía el cambio aquí:",
+    "updateLink": "Marca lo que has leído en este enlace y luego envía el cambio aquí:",
+    "isFree": "Libre",
+    "take": "La leeré yo",
+    "give": "Otra persona…",
+    "done": "Ya se ha leído",
+    "notDone": "Aún no se ha leído",
+    "release": "Dejarla libre",
+    "read": "Abrir esta parte",
+    "yourName": "¿Tu nombre? Lo verán los demás de la jatma",
+    "whoReads": "¿Quién la leerá?",
+    "unsent": "Tu cambio aún no se ha enviado al grupo",
+    "send": "Enviar al grupo",
+    "lost": "Otra persona la tomó antes: parte {{list}}. Elige otra.",
+    "again": "Nueva jatma con el mismo reparto",
+    "remove": "Se elimina solo de este teléfono; los demás la conservan.",
+    "complete": "La jatma está completa. ¡Que Alá la acepte de todos!",
+    "tapHint": "Toca una parte para tomarla o marcarla como leída."
+  },
+  "similar": {
+    "title": "Aleyas similares",
+    "short": "Similares",
+    "hint": "Las palabras distintas de la aleya elegida están en color. Toca una aleya para abrirla en su lugar.",
+    "none": "No hay aleyas con palabras parecidas a esta."
   }
 }

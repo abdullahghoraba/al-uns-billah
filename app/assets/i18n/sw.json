@@ -233,7 +233,8 @@
     "citiesCredit": "Orodha ya miji: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Weka skrini iwake unaposoma Qur’ani",
     "continuous": "Kisomo mfululizo",
-    "continuousHint": "Msahafu hucheza kila sura kama rekodi moja, kama sheikh alivyoisoma, si aya baada ya aya (kwa wasomaji walio nayo). Kurudia aya ili kuhifadhi hubaki aya kwa aya."
+    "continuousHint": "Msahafu hucheza kila sura kama rekodi moja, kama sheikh alivyoisoma, si aya baada ya aya (kwa wasomaji walio nayo). Kurudia aya ili kuhifadhi hubaki aya kwa aya.",
+    "fullScreen": "Msahafu skrini nzima (ficha upau wa saa)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Au ishiriki kama video ya aya pamoja na kisomo chake, kwa WhatsApp Status, Facebook na Instagram",
     "shahat": "Visomo vya mujawwad vya Sheikh Al-Shahat Muhammad Anwar na mwanawe Sheikh Mahmoud, katika maktaba ya sauti",
     "tasmee": "Tasmi‘ moja kwa moja kwenye kurasa za msahafu, huku kurasa zikigeuka zenyewe unaposoma",
-    "hadith": "Shiriki hadithi pekee, au pamoja na maelezo na daraja lake"
+    "hadith": "Shiriki hadithi pekee, au pamoja na maelezo na daraja lake",
+    "group": "Khatma ya kikundi: gawa juzuu kwa familia na marafiki kwa kiungo cha WhatsApp",
+    "similar": "Aya zinazofanana: gusa aya uone zinazofanana nayo na tofauti zake",
+    "fullScreen": "Msahafu skrini nzima bila upau wa saa"
+  },
+  "groupKhatmah": {
+    "title": "Khatma ya kikundi",
+    "intro": "Gawa juzuu thelathini za Qurani kwa familia au marafiki: kila mtu huchukua juzuu, na mnatuma mabadiliko kwa kiungo cha WhatsApp. Bila akaunti.",
+    "name": "Jina la khatma",
+    "until": "Imalizike kabla ya {{date}}",
+    "untilLabel": "Imalizike kabla ya (si lazima)",
+    "create": "Anza khatma ya kikundi",
+    "paste": "Bandika kiungo cha khatma",
+    "pasteHint": "Nakili ujumbe wa khatma kutoka WhatsApp na uubandike hapa.",
+    "badLink": "Kiungo hiki hakijakamilika au si cha khatma. Omba kitumwe tena.",
+    "progress": "Juzuu {{done}} kati ya {{total}} zimesomwa",
+    "free": "Juzuu ambazo hazijachukuliwa: {{list}}",
+    "joinLink": "Chagua juzuu yako kwenye kiungo hiki, kisha tuma mabadiliko hapa:",
+    "updateLink": "Weka alama ulichosoma kwenye kiungo hiki, kisha tuma mabadiliko hapa:",
+    "isFree": "Iko wazi",
+    "take": "Nitaisoma mimi",
+    "give": "Mtu mwingine…",
+    "done": "Imesomwa",
+    "notDone": "Bado haijasomwa",
+    "release": "Iache wazi",
+    "read": "Fungua juzuu hii",
+    "yourName": "Jina lako? Wengine kwenye khatma wataliona",
+    "whoReads": "Nani ataisoma?",
+    "unsent": "Mabadiliko yako bado hayajatumwa kwa kikundi",
+    "send": "Tuma kwa kikundi",
+    "lost": "Mtu mwingine aliichukua kabla yako: juzuu {{list}}. Chagua nyingine.",
+    "again": "Khatma mpya kwa mgawanyo uleule",
+    "remove": "Itaondolewa kwenye simu hii tu; wengine wanabaki nayo.",
+    "complete": "Khatma imekamilika. Allah aikubali kutoka kwenu nyote!",
+    "tapHint": "Gusa juzuu ili uichukue au uweke alama kuwa imesomwa."
+  },
+  "similar": {
+    "title": "Aya zinazofanana",
+    "short": "Zinazofanana",
+    "hint": "Maneno yanayotofautiana na aya uliyochagua yana rangi. Gusa aya ili kuifungua mahali pake.",
+    "none": "Hakuna aya yenye maneno yanayokaribiana na hii."
   }
 }

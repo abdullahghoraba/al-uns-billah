@@ -233,7 +233,8 @@
     "citiesCredit": "Städteliste: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Bildschirm beim Lesen des Korans anlassen",
     "continuous": "Durchgehende Rezitation",
-    "continuousHint": "Der Mushaf spielt jede Sure als eine Aufnahme, so wie der Scheich sie rezitiert hat, nicht Vers für Vers (bei Rezitatoren, für die es eine gibt). Das Wiederholen eines Verses zum Auswendiglernen bleibt Vers für Vers."
+    "continuousHint": "Der Mushaf spielt jede Sure als eine Aufnahme, so wie der Scheich sie rezitiert hat, nicht Vers für Vers (bei Rezitatoren, für die es eine gibt). Das Wiederholen eines Verses zum Auswendiglernen bleibt Vers für Vers.",
+    "fullScreen": "Mushaf im Vollbild (Uhrleiste ausblenden)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Oder als Video mit Vers und Rezitation, für WhatsApp-Status, Facebook und Instagram",
     "shahat": "Mujawwad-Rezitationen von Scheich Al-Shahat Muhammad Anwar und seinem Sohn Scheich Mahmoud in der Audiobibliothek",
     "tasmee": "Tasmi‘ direkt auf der Mushaf-Seite, die beim Rezitieren umblättert",
-    "hadith": "Teile einen Hadith allein oder mit Erklärung und Einstufung"
+    "hadith": "Teile einen Hadith allein oder mit Erklärung und Einstufung",
+    "group": "Gemeinsame Khatma: Teile per WhatsApp-Link unter Familie und Freunden aufteilen",
+    "similar": "Ähnliche Verse: Tippe auf einen Vers und sieh Ähnliche und die Unterschiede",
+    "fullScreen": "Mushaf im Vollbild ohne Uhrleiste"
+  },
+  "groupKhatmah": {
+    "title": "Gemeinsame Khatma",
+    "intro": "Teile die dreißig Teile des Korans unter Familie oder Freunden auf: Jeder nimmt einen Teil, Änderungen schickt ihr als Link über WhatsApp. Ohne Konto.",
+    "name": "Name der Khatma",
+    "until": "Fertig bis {{date}}",
+    "untilLabel": "Fertig bis (optional)",
+    "create": "Gemeinsame Khatma beginnen",
+    "paste": "Khatma-Link einfügen",
+    "pasteHint": "Kopiere die Khatma-Nachricht aus WhatsApp und füge sie hier ein.",
+    "badLink": "Dieser Link ist unvollständig oder kein Khatma-Link. Lass ihn dir noch einmal schicken.",
+    "progress": "{{done}} von {{total}} Teilen gelesen",
+    "free": "Noch frei: {{list}}",
+    "joinLink": "Wähle deinen Teil über diesen Link und schicke dann die Änderung hierher:",
+    "updateLink": "Markiere über diesen Link, was du gelesen hast, und schicke dann die Änderung hierher:",
+    "isFree": "Frei",
+    "take": "Ich lese ihn",
+    "give": "Jemand anderes…",
+    "done": "Wurde gelesen",
+    "notDone": "Noch nicht gelesen",
+    "release": "Wieder freigeben",
+    "read": "Diesen Teil öffnen",
+    "yourName": "Dein Name? Die anderen in der Khatma sehen ihn",
+    "whoReads": "Wer liest ihn?",
+    "unsent": "Deine Änderung wurde noch nicht an die Gruppe geschickt",
+    "send": "An die Gruppe senden",
+    "lost": "Jemand war schneller: Teil {{list}}. Wähle einen anderen.",
+    "again": "Neue Khatma, gleiche Aufteilung",
+    "remove": "Sie wird nur von diesem Telefon entfernt; die anderen behalten sie.",
+    "complete": "Die Khatma ist vollendet. Möge Allah sie von euch allen annehmen!",
+    "tapHint": "Tippe auf einen Teil, um ihn zu nehmen oder als gelesen zu markieren."
+  },
+  "similar": {
+    "title": "Ähnliche Verse",
+    "short": "Ähnliche",
+    "hint": "Wörter, die vom gewählten Vers abweichen, sind farbig. Tippe auf einen Vers, um ihn an seiner Stelle zu öffnen.",
+    "none": "Kein Vers hat einen ähnlichen Wortlaut."
   }
 }

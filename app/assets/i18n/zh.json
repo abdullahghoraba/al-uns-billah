@@ -233,7 +233,8 @@
     "citiesCredit": "城市列表：GeoNames（geonames.org），CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "阅读古兰经时保持屏幕常亮",
     "continuous": "连续诵读",
-    "continuousHint": "经书页面将每章作为一段完整录音播放，如同谢赫诵读时那样，而不是逐节播放（适用于有此录音的诵读者）。为背诵而重复经节时仍逐节播放。"
+    "continuousHint": "经书页面将每章作为一段完整录音播放，如同谢赫诵读时那样，而不是逐节播放（适用于有此录音的诵读者）。为背诵而重复经节时仍逐节播放。",
+    "fullScreen": "全屏阅读经文（隐藏时钟栏）"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "或分享带诵读的经文视频，适用于 WhatsApp 动态、Facebook 和 Instagram",
     "shahat": "音频库新增沙哈特·穆罕默德·安瓦尔长老及其子马哈茂德长老的 Mujawwad 诵读",
     "tasmee": "直接在古兰经页面上背诵检查，随您的诵读自动翻页",
-    "hadith": "可单独分享圣训，或连同讲解与等级一起分享"
+    "hadith": "可单独分享圣训，或连同讲解与等级一起分享",
+    "group": "集体通读：用 WhatsApp 链接把各卷分给家人和朋友",
+    "similar": "相似经文：点按一节，查看相近经文及其差异",
+    "fullScreen": "全屏阅读经文，不显示时钟栏"
+  },
+  "groupKhatmah": {
+    "title": "集体通读",
+    "intro": "把《古兰经》三十卷分给家人或朋友：每人认领一卷，用 WhatsApp 链接发送更新。无需账号。",
+    "name": "通读名称",
+    "until": "{{date}} 前完成",
+    "untilLabel": "完成日期（可选）",
+    "create": "开始集体通读",
+    "paste": "粘贴通读链接",
+    "pasteHint": "从 WhatsApp 复制通读消息，粘贴到这里。",
+    "badLink": "链接不完整或不是通读链接，请让对方重新发送。",
+    "progress": "已读 {{done}} / {{total}} 卷",
+    "free": "尚未认领：{{list}}",
+    "joinLink": "通过此链接选择你的一卷，然后把更新发到这里：",
+    "updateLink": "通过此链接标记已读，然后把更新发到这里：",
+    "isFree": "空闲",
+    "take": "我来读",
+    "give": "其他人…",
+    "done": "已读完",
+    "notDone": "尚未读完",
+    "release": "放弃认领",
+    "read": "打开这一卷",
+    "yourName": "你的名字？其他参与者会看到",
+    "whoReads": "谁来读？",
+    "unsent": "你的更新还没有发到群里",
+    "send": "发送到群里",
+    "lost": "已被他人先认领：第 {{list}} 卷。请另选。",
+    "again": "按同样分配再读一遍",
+    "remove": "仅从本手机删除，其他人仍保留。",
+    "complete": "通读完成。愿真主接受你们的功修！",
+    "tapHint": "点按一卷即可认领或标记为已读。"
+  },
+  "similar": {
+    "title": "相似经文",
+    "short": "相似",
+    "hint": "与所选经文不同的词以颜色标出。点按经文可打开其所在位置。",
+    "none": "没有措辞相近的经文。"
   }
 }

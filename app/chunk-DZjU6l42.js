@@ -1,0 +1,1 @@
+import{t as D}from"./chunk-BVqY8ea2.js";var p=D(`KeepAwake`,{web:()=>import(`./chunk-CVnLU2lw.js`).then(r=>new r.KeepAwakeWeb)});export{p as t};

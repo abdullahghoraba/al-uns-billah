@@ -233,7 +233,8 @@
     "citiesCredit": "Lista de cidades: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Manter a tela ligada ao ler o Alcorão",
     "continuous": "Recitação contínua",
-    "continuousHint": "O mushaf toca cada surata como uma só gravação, tal como o xeique a recitou, e não versículo após versículo (para os recitadores que a têm). Repetir um versículo para memorizar continua versículo a versículo."
+    "continuousHint": "O mushaf toca cada surata como uma só gravação, tal como o xeique a recitou, e não versículo após versículo (para os recitadores que a têm). Repetir um versículo para memorizar continua versículo a versículo.",
+    "fullScreen": "Mushaf em tela cheia (ocultar a barra do relógio)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Ou como vídeo do versículo com a recitação, para o Status do WhatsApp, Facebook e Instagram",
     "shahat": "Recitações mujawwad do xeique Al-Shahat Muhammad Anwar e de seu filho, o xeique Mahmoud, na biblioteca de áudio",
     "tasmee": "Tasmi‘ na própria página do mushaf, que vira conforme você recita",
-    "hadith": "Compartilhe um hadith sozinho, ou com sua explicação e seu grau"
+    "hadith": "Compartilhe um hadith sozinho, ou com sua explicação e seu grau",
+    "group": "Khatma em grupo: divida as partes entre família e amigos por um link do WhatsApp",
+    "similar": "Versículos semelhantes: toque em um versículo e veja os parecidos e as diferenças",
+    "fullScreen": "Mushaf em tela cheia sem a barra do relógio"
+  },
+  "groupKhatmah": {
+    "title": "Khatma em grupo",
+    "intro": "Divida as trinta partes do Alcorão entre família ou amigos: cada um fica com uma parte e vocês enviam as mudanças por um link no WhatsApp. Sem conta.",
+    "name": "Nome da khatma",
+    "until": "Terminar até {{date}}",
+    "untilLabel": "Terminar até (opcional)",
+    "create": "Começar uma khatma em grupo",
+    "paste": "Colar um link de khatma",
+    "pasteHint": "Copie a mensagem da khatma no WhatsApp e cole aqui.",
+    "badLink": "Este link está incompleto ou não é de uma khatma. Peça para enviarem de novo.",
+    "progress": "{{done}} de {{total}} partes lidas",
+    "free": "Partes ainda livres: {{list}}",
+    "joinLink": "Escolha sua parte neste link e depois envie a mudança aqui:",
+    "updateLink": "Marque o que você leu neste link e depois envie a mudança aqui:",
+    "isFree": "Livre",
+    "take": "Eu vou ler",
+    "give": "Outra pessoa…",
+    "done": "Já foi lida",
+    "notDone": "Ainda não foi lida",
+    "release": "Deixar livre",
+    "read": "Abrir esta parte",
+    "yourName": "Seu nome? Os outros da khatma vão ver",
+    "whoReads": "Quem vai ler?",
+    "unsent": "Sua mudança ainda não foi enviada ao grupo",
+    "send": "Enviar ao grupo",
+    "lost": "Alguém pegou antes: parte {{list}}. Escolha outra.",
+    "again": "Nova khatma com a mesma divisão",
+    "remove": "Ela é removida só deste telefone; os outros continuam com ela.",
+    "complete": "A khatma está completa. Que Allah a aceite de todos!",
+    "tapHint": "Toque em uma parte para ficar com ela ou marcá-la como lida."
+  },
+  "similar": {
+    "title": "Versículos semelhantes",
+    "short": "Semelhantes",
+    "hint": "As palavras diferentes do versículo escolhido estão coloridas. Toque em um versículo para abri-lo em seu lugar.",
+    "none": "Nenhum versículo tem palavras parecidas com este."
   }
 }

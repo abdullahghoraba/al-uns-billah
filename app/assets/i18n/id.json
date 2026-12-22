@@ -233,7 +233,8 @@
     "citiesCredit": "Daftar kota: GeoNames (geonames.org), CC BY 4.0 · Wikidata (wikidata.org), CC0",
     "keepScreenOn": "Biarkan layar menyala saat membaca Al-Qur’an",
     "continuous": "Bacaan bersambung",
-    "continuousHint": "Mushaf memutar setiap surah sebagai satu rekaman, sebagaimana syekh membacanya, bukan ayat demi ayat (untuk qari yang memilikinya). Mengulang ayat untuk hafalan tetap ayat demi ayat."
+    "continuousHint": "Mushaf memutar setiap surah sebagai satu rekaman, sebagaimana syekh membacanya, bukan ayat demi ayat (untuk qari yang memilikinya). Mengulang ayat untuk hafalan tetap ayat demi ayat.",
+    "fullScreen": "Mushaf layar penuh (sembunyikan bilah jam)"
   },
   "language": {
     "ar": "العربية",
@@ -2009,6 +2010,46 @@
     "video": "Atau bagikan sebagai video ayat dengan tilawahnya, untuk Status WhatsApp, Facebook, dan Instagram",
     "shahat": "Tilawah mujawwad Syekh Al-Shahat Muhammad Anwar dan putranya Syekh Mahmud, di pustaka audio",
     "tasmee": "Tasmi‘ langsung di halaman mushaf, yang berganti seiring bacaan Anda",
-    "hadith": "Bagikan hadis saja, atau dengan penjelasan dan derajatnya"
+    "hadith": "Bagikan hadis saja, atau dengan penjelasan dan derajatnya",
+    "group": "Khatam bersama: bagi juz ke keluarga dan teman lewat tautan WhatsApp",
+    "similar": "Ayat serupa: ketuk ayat untuk melihat yang mirip dan perbedaannya",
+    "fullScreen": "Mushaf layar penuh tanpa bilah jam"
+  },
+  "groupKhatmah": {
+    "title": "Khatam bersama",
+    "intro": "Bagi tiga puluh juz Al-Qur’an kepada keluarga atau teman: setiap orang mengambil satu juz, dan pembaruan dikirim lewat tautan WhatsApp. Tanpa akun.",
+    "name": "Nama khatam",
+    "until": "Selesai sebelum {{date}}",
+    "untilLabel": "Selesai sebelum (opsional)",
+    "create": "Mulai khatam bersama",
+    "paste": "Tempel tautan khatam",
+    "pasteHint": "Salin pesan khatam dari WhatsApp lalu tempel di sini.",
+    "badLink": "Tautan ini tidak lengkap atau bukan tautan khatam. Minta dikirim ulang.",
+    "progress": "{{done}} dari {{total}} juz sudah dibaca",
+    "free": "Juz yang belum diambil: {{list}}",
+    "joinLink": "Pilih juz Anda dari tautan ini, lalu kirim pembaruannya di sini:",
+    "updateLink": "Tandai yang sudah dibaca dari tautan ini, lalu kirim pembaruannya di sini:",
+    "isFree": "Kosong",
+    "take": "Saya yang membaca",
+    "give": "Orang lain…",
+    "done": "Sudah dibaca",
+    "notDone": "Belum dibaca",
+    "release": "Kosongkan",
+    "read": "Buka juz ini",
+    "yourName": "Nama Anda? Peserta lain akan melihatnya",
+    "whoReads": "Siapa yang membaca?",
+    "unsent": "Pembaruan Anda belum dikirim ke grup",
+    "send": "Kirim ke grup",
+    "lost": "Sudah diambil orang lain lebih dulu: juz {{list}}. Pilih yang lain.",
+    "again": "Khatam baru dengan pembagian sama",
+    "remove": "Hanya dihapus dari ponsel ini; yang lain tetap memilikinya.",
+    "complete": "Khatam selesai. Semoga Allah menerimanya dari kalian semua!",
+    "tapHint": "Ketuk juz untuk mengambilnya atau menandainya sudah dibaca."
+  },
+  "similar": {
+    "title": "Ayat serupa",
+    "short": "Serupa",
+    "hint": "Kata yang berbeda dari ayat pilihan diberi warna. Ketuk ayat untuk membukanya di tempatnya.",
+    "none": "Tidak ada ayat dengan lafaz yang mirip."
   }
 }
