@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عائلتي · الأُنس بالله</title>
+  <meta name="description" content="تابع صلوات أبنائك وحفظهم في تطبيق الأُنس بالله.">
+  <meta name="robots" content="noindex">
+  <!-- Link previews (WhatsApp, Telegram, Facebook, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="الأُنس بالله">
+  <meta property="og:title" content="عائلتي · الأُنس بالله">
+  <meta property="og:description" content="متابعة صلوات الأبناء وحفظهم">
+  <meta property="og:image" content="https://abdullahghoraba.github.io/al-uns-billah/icon.png">
+  <link rel="icon" href="../icon.png">
+  <style>
+    :root { --bg: #f7f4ec; --card: #ffffff; --ink: #1d3b2f; --muted: #5d6f66; --accent: #1f6b4f; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1a15; --card: #17261f; --ink: #e8efe9; --muted: #a3b5ab; --accent: #2f8a67; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", Tahoma, sans-serif; }
+    main { background: var(--card); border-radius: 24px; padding: 32px 24px; max-width: 420px; width: 100%; text-align: center; box-shadow: 0 8px 30px rgb(0 0 0 / .08); }
+    img { width: 88px; height: 88px; border-radius: 22px; }
+    h1 { font-size: 1.5rem; margin: 14px 0 6px; }
+    p { color: var(--muted); line-height: 1.7; margin: 0 0 18px; }
+    a.btn { display: block; background: var(--accent); color: #fff; text-decoration: none; padding: 13px 24px; border-radius: 999px; font-weight: 600; margin: 0 0 12px; }
+    a.btn.alt { background: transparent; color: var(--ink); border: 2px solid var(--accent); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="../icon.png" alt="">
+    <h1>عائلتي</h1>
+    <p id="hint">تابع صلوات أبنائك وحفظهم في التطبيق.<br><span lang="en" dir="ltr">Follow your children’s prayers and memorization in the app.</span></p>
+    <a class="btn" id="app" hidden>افتح في التطبيق · Open in the app</a>
+    <a class="btn alt" id="web" href="../app/family">المتابعة في المتصفح · Continue in the browser</a>
+  </main>
+  <script>
+    // The report is after the #, which stays on this device.
+    var code = location.hash.slice(1);
+    if (/^[\w-]{8,6000}$/.test(code)) {
+      var web = new URL('../app/family/open#' + code, location.href).href;
+      document.getElementById('web').href = web;
+      if (/Android/i.test(navigator.userAgent)) {
+        var app = document.getElementById('app');
+        // Without the app (or with an older one), Chrome goes on in the browser.
+        app.href = 'intent://family/' + code + '#Intent;scheme=alunsbillah;package=com.abdullahghoraba.muslimfriend;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
+        app.hidden = false;
+      } else location.replace(web);
+    }
+  </script>
+</body>
+</html>

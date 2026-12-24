@@ -59,7 +59,16 @@
     "readKahf": "Ler a surata al-Kahf",
     "sinceAthan": "Desde o adhan do {{prayer}}",
     "sinceSunrise": "Desde o nascer do sol",
-    "continueReading": "Continuar lendo"
+    "continueReading": "Continuar lendo",
+    "searchHint": "Busque uma sura, um dhikr, um recitador…",
+    "quick": "Atalhos",
+    "myDay": "Meu dia",
+    "prayedOf": "{{n}} de 5 orações feitas",
+    "allFeatures": "Tudo no aplicativo",
+    "editShortcuts": "Escolha seus atalhos",
+    "shortcutsHint": "Toque no que você quer no topo do início: {{n}} de {{max}}",
+    "fullDays": "Dias completos seguidos: {{n}}",
+    "lastWeek": "Orações dos últimos sete dias"
   },
   "category": {
     "start": "Começar a ler",
@@ -145,7 +154,8 @@
       "large": "Grande",
       "show": "Mostrar contador flutuante",
       "hide": "Ocultar contador flutuante"
-    }
+    },
+    "undo": "Desfazer a última contagem"
   },
   "myAthkar": {
     "title": "Meus adhkar",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Manter a tela ligada ao ler o Alcorão",
     "continuous": "Recitação contínua",
     "continuousHint": "O mushaf toca cada surata como uma só gravação, tal como o xeique a recitou, e não versículo após versículo (para os recitadores que a têm). Repetir um versículo para memorizar continua versículo a versículo.",
-    "fullScreen": "Mushaf em tela cheia (ocultar a barra do relógio)"
+    "fullScreen": "Mushaf em tela cheia (ocultar a barra do relógio)",
+    "tapToTurn": "Tocar para virar a página",
+    "tapToTurnHint": "Toque na borda de uma página do mushaf: à esquerda para a próxima, à direita para a anterior. O meio mostra as ferramentas.",
+    "photosCredit": "Ícones e paisagens: Google Gemini (AI) · Fotos: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Esta versão de backup não é suportada.",
       "app": "Este backup pertence a outro app.",
       "generic": "A operação não pôde ser concluída. Tente novamente."
-    }
+    },
+    "auto": "Salvar automaticamente no Google Drive",
+    "autoHint": "Escolha um lugar na sua conta uma vez; depois tudo é salvo a cada dia em que você abrir o aplicativo, incluindo a cidade ou a localização aproximada para os horários de oração",
+    "saveNow": "Salvar agora",
+    "saved": "Último salvamento: {{date}}",
+    "saveFailed": "Não foi possível salvar. Tente de novo, ou pare e escolha outro lugar.",
+    "stop": "Parar de salvar automaticamente",
+    "driveRestore": "Restaurar do Google Drive",
+    "driveRestoreHint": "No telefone novo: escolha o arquivo salvo pelo antigo",
+    "restoreWarning": "O conteúdo do arquivo substituirá o deste telefone.",
+    "moving": "Tenho uma cópia de outro telefone",
+    "offline": "Preparar o aplicativo sem internet",
+    "offlineHint": "Baixa o Alcorão, os athkar e os tafsires incluídos, cerca de {{mb}} MB",
+    "offlineReady": "O aplicativo está pronto sem internet",
+    "keepSaving": "Este telefone deve continuar salvando todos os dias no mesmo arquivo? A nova cópia substitui o que há nele."
   },
   "onboarding": {
     "setup": "Primeiros passos",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Permissões",
     "permissionsText": "Internet para as recitações e a rádio que você toca, hadiths (o hadith do dia e o que você abre ou pesquisa) e os mushafs e tafsirs extras que você baixa; exibir sobre outros apps e serviço em primeiro plano (só se você ativar o cartão ou o contador flutuante); notificações para lembretes; iniciar com o sistema para restaurá-los; vibração para contar.",
     "locationTitle": "Localização",
-    "locationText": "Só se você escolher a localização automática para os horários de oração: lida uma vez, arredondada para cerca de 1 km, guardada no aparelho e nunca compartilhada. Você pode escolher uma cidade em vez disso.",
+    "locationText": "Só se você escolher a localização automática para os horários de oração: lida uma vez, arredondada para cerca de 1 km, guardada no aparelho e nunca compartilhada. Você pode escolher uma cidade em vez disso. Só sai do telefone nas cópias que você mesmo salva ou compartilha.",
     "backupTitle": "Backups",
     "backupText": "Exportar cria um arquivo e abre o menu de compartilhar. Você decide para onde vai; o app não envia nada. As fontes online (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) recebem só o pedido do arquivo ou do hadith, nada sobre você.",
     "mediaTitle": "Microfone e câmera",
     "mediaText": "Pedidos apenas quando você grava sua recitação no estúdio ou recita para o app corrigir. A remoção de ruído e o corretor inteligente funcionam no seu telefone e não enviam nada. Se você escolher o mecanismo \"Telefone\" para o tasmee', sua voz vai para o serviço de reconhecimento de fala do telefone (geralmente o Google), conforme a política de privacidade dele. As gravações ficam no app até você compartilhar, salvar ou excluir.",
     "tajweedTitle": "Verificação do tajwid",
-    "tajweedText": "Só se você escolher verificar harakat ou tajwid no tasmee: enquanto você recita, o áudio de cada trecho e os números dos seus versículos são enviados ao servidor de tajwid do próprio app (no Hugging Face) para um modelo de IA verificar, e depois apagados; nada é guardado nem compartilhado."
+    "tajweedText": "Só se você escolher verificar harakat ou tajwid no tasmee: enquanto você recita, o áudio de cada trecho e os números dos seus versículos são enviados ao servidor de tajwid do próprio app (no Hugging Face) para um modelo de IA verificar, e depois apagados; nada é guardado nem compartilhado.",
+    "syncTitle": "Cópia automática, família e relógio",
+    "syncText": "A cópia automática só funciona se você a ativar e só grava no arquivo escolhido, por exemplo no seu Google Drive; o aplicativo não vê nenhum outro arquivo lá. Um link da família leva seus dados dentro dele e só chega a quem você enviar. Os horários de oração vão apenas para o relógio emparelhado com seu telefone. A cópia contém todos os seus dados, incluindo a cidade ou a localização aproximada usada para os horários de oração."
   },
   "prayer": {
     "fajr": "Fajr",
@@ -493,7 +522,8 @@
     "athanSettings": "Ajustes do adhan",
     "notificationsHint": "Esses lembretes chegam como notificações do celular na hora certa. Desligue qualquer chave para parar aquela notificação.",
     "afterFajr": "Depois do Fajr",
-    "fixedTime": "Horário fixo"
+    "fixedTime": "Horário fixo",
+    "places": "Lugares anteriores"
   },
   "stats": {
     "title": "Estatísticas",
@@ -614,7 +644,11 @@
     "orderActionsSub": "O que aparece primeiro ao tocar um versículo",
     "orderActionsHint": "Arraste cada botão pela alça para ordená-los como preferir. Os primeiros {{n}} aparecem ao tocar um versículo; os demais ficam em “Mais”.",
     "orderActionsShownEnd": "Visíveis diretamente até aqui",
-    "orderActionsReset": "Restaurar a ordem original"
+    "orderActionsReset": "Restaurar a ordem original",
+    "rightPage": "Página direita",
+    "leftPage": "Página esquerda",
+    "rightShort": "Direita",
+    "leftShort": "Esquerda"
   },
   "quran": {
     "title": "Alcorão",
@@ -689,7 +723,14 @@
     "waiting": "Aguardando a bússola…",
     "noSensor": "Bússola em tempo real indisponível. Use o diagrama com o Norte como referência.",
     "calibrate": "Mantenha o celular na horizontal, longe de ímãs e metal. Calibre fazendo um movimento em 8.",
-    "loadFailed": "Não foi possível carregar sua localização salva."
+    "loadFailed": "Não foi possível carregar sua localização salva.",
+    "start": "Ligar a bússola",
+    "turnRight": "Vire {{degrees}}° à direita",
+    "turnLeft": "Vire {{degrees}}° à esquerda",
+    "sun": "A Qibla pelo sol",
+    "sunRight": "Fique de frente para o sol e vire {{degrees}}° à direita",
+    "sunLeft": "Fique de frente para o sol e vire {{degrees}}° à esquerda",
+    "sunFacing": "A Qibla está agora na direção do sol"
   },
   "hijri": {
     "label": "Data hijri e gregoriana",
@@ -722,7 +763,9 @@
     "gold": "Dourado",
     "red": "Vermelho",
     "purple": "Roxo",
-    "error": "Não foi possível salvar ou carregar suas marcas. Tente novamente."
+    "error": "Não foi possível salvar ou carregar suas marcas. Tente novamente.",
+    "search": "Procure nas suas marcas e notas",
+    "deleted": "Marca excluída"
   },
   "khatmah": {
     "title": "Khatma",
@@ -752,7 +795,10 @@
     "save": "Salvar",
     "cancel": "Cancelar",
     "error": "Não foi possível carregar ou salvar seu plano. Tente novamente.",
-    "invalid": "Digite um número de página inteiro (1–604) e um número inteiro positivo de dias. Encerre antes qualquer plano ativo."
+    "invalid": "Digite um número de página inteiro (1–604) e um número inteiro positivo de dias. Encerre antes qualquer plano ativo.",
+    "byPrayer": "Dividido entre as cinco orações",
+    "notStarted": "Leitura ainda não iniciada",
+    "partRead": "Lido"
   },
   "tafsirLib": {
     "title": "Biblioteca de tafsir",
@@ -879,7 +925,15 @@
     "iftarTitle": "Hora de quebrar o jejum",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — A sede se foi, as veias se umedeceram e a recompensa está garantida, se Allah quiser.",
     "lastThirdTitle": "O último terço da noite",
-    "lastThirdBody": "Um momento para a súplica e a oração noturna."
+    "lastThirdBody": "Um momento para a súplica e a oração noturna.",
+    "check": "Verificar o adhan",
+    "scheduledUntil": "O adhan está programado até {{date}}",
+    "test": "Testar o adhan em 30 segundos",
+    "testSoon": "Bloqueie a tela e espere 30 segundos",
+    "testTitle": "Teste do adhan",
+    "testBody": "O adhan funciona no seu telefone.",
+    "renewTitle": "Abra o aplicativo para o adhan continuar",
+    "renewBody": "Os horários programados do adhan estão acabando. Abra o aplicativo uma vez para renová-los."
   },
   "athkarPrefs": {
     "title": "Opções dos adhkar",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Mushaf de Medina",
     "viewShamarly": "Mushaf Shamarly",
     "viewText": "Texto",
-    "pageFailed": "Não foi possível carregar a página do mushaf (precisa de internet na primeira vez); os versículos aparecem como texto."
+    "pageFailed": "Não foi possível carregar a página do mushaf (precisa de internet na primeira vez); os versículos aparecem como texto.",
+    "often": "Erros repetidos",
+    "times": "Vezes: {{n}}",
+    "practise": "Recitar este versículo"
   },
   "ruqyah": {
     "title": "Ruqya",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Áudio",
-    "search": "Buscar ibtihalat, anachid e recitações",
+    "search": "Buscar em todo o áudio: recitador, munshid ou faixa",
     "searchReciters": "Encontrar um recitador na lista",
     "quran": "O Alcorão",
     "qiraat": "As dez leituras",
@@ -2002,7 +2059,12 @@
       "all": "Repetir tudo",
       "one": "Repetir uma"
     },
-    "savedCount": "Neste telefone: {{count}} de {{total}}"
+    "savedCount": "Neste telefone: {{count}} de {{total}}",
+    "showAll": "Mostrar tudo ({{n}})",
+    "artists": "Artistas e xeiques",
+    "tracks": "Faixas",
+    "all": "Tudo",
+    "searchAll": "Buscar em todo o áudio"
   },
   "whatsNew": {
     "title": "Novidades",
@@ -2013,7 +2075,16 @@
     "hadith": "Compartilhe um hadith sozinho, ou com sua explicação e seu grau",
     "group": "Khatma em grupo: divida as partes entre família e amigos por um link do WhatsApp",
     "similar": "Versículos semelhantes: toque em um versículo e veja os parecidos e as diferenças",
-    "fullScreen": "Mushaf em tela cheia sem a barra do relógio"
+    "fullScreen": "Mushaf em tela cheia sem a barra do relógio",
+    "spoken": "Athkar em voz alta: o telefone diz um dhikr de tempos em tempos e a oração pelo Profeta ﷺ na sexta-feira",
+    "tap": "Toque na borda de uma página do mushaf para virá-la e veja se é a direita ou a esquerda",
+    "home": "Novo início: todo o aplicativo em um só lugar, seus atalhos e suas orações do dia",
+    "search": "Uma só busca para todo o aplicativo e outra para todo o áudio",
+    "calendar": "Calendário de orações: o mês inteiro, e as perdidas vão para reposição com um toque",
+    "family": "Minha família: acompanhe as orações e a memorização dos seus filhos",
+    "drive": "Cópia automática no Google Drive e mudança fácil para um telefone novo",
+    "watch": "O aplicativo no seu relógio (Wear OS): próxima oração, horários e tasbih",
+    "wird": "Seu wird dividido entre as orações, um registro de jejum e dias a repor, e um teste do adhan"
   },
   "groupKhatmah": {
     "title": "Khatma em grupo",
@@ -2051,5 +2122,78 @@
     "short": "Semelhantes",
     "hint": "As palavras diferentes do versículo escolhido estão coloridas. Toque em um versículo para abri-lo em seu lugar.",
     "none": "Nenhum versículo tem palavras parecidas com este."
+  },
+  "spoken": {
+    "title": "Athkar em voz alta",
+    "intro": "O telefone diz um dhikr curto de tempos em tempos, mesmo com o aplicativo fechado e a tela apagada.",
+    "enable": "Dizer os athkar em voz alta",
+    "every": "A cada",
+    "minutes": "{{n}} minutos",
+    "hour": "Hora",
+    "twoHours": "2 horas",
+    "friday": "Na sexta-feira: a oração pelo Profeta ﷺ todas as vezes",
+    "volume": "Volume",
+    "inexact": "Permita alarmes exatos para o telefone dizer o dhikr na hora com o aplicativo fechado. Sem eles, pode atrasar ou não tocar.",
+    "which": "Athkar",
+    "listen": "Ouvir",
+    "fridayList": "Athkar de sexta-feira",
+    "silentWhen": "Também fica em silêncio quando o telefone está no silencioso, vibrar ou não perturbe, durante chamadas e enquanto outro áudio toca.",
+    "noVoice": "Seu telefone não tem uma voz em árabe. Instale uma nas configurações de conversão de texto em voz e volte aqui.",
+    "voiceSettings": "Abrir configurações de voz"
+  },
+  "find": {
+    "pages": "Páginas do aplicativo",
+    "more": "Buscar mais",
+    "inQuran": "“{{q}}” no Alcorão",
+    "inHadith": "“{{q}}” nos hadiths",
+    "inAudio": "“{{q}}” em todo o áudio"
+  },
+  "prayerLog": {
+    "title": "Calendário de orações",
+    "excused": "Nenhuma oração devida neste dia",
+    "excusedHint": "O dia não conta como perdido nem interrompe seus dias seguidos",
+    "kept": "Cumpridas neste mês",
+    "hint": "Marque as orações feitas, aqui ou no início, para ver seu mês.",
+    "owe": "Adicionar as não marcadas às orações perdidas: {{n}}",
+    "owed": "Adicionadas às suas orações perdidas"
+  },
+  "family": {
+    "title": "Minha família",
+    "intro": "Acompanhe as orações e a memorização dos seus filhos: marque aqui para quem não tem telefone, ou abra o link que ele enviar do dele.",
+    "name": "Nome do filho ou filha",
+    "add": "Adicionar",
+    "send": "Enviar meu progresso",
+    "sendHint": "Para quem é acompanhado pelos pais: um link com suas orações e memorização das últimas duas semanas. Só vê quem o receber de você.",
+    "yourName": "Seu nome",
+    "paste": "Abrir um link recebido",
+    "pasteHint": "Copie a mensagem recebida e cole aqui.",
+    "badLink": "O link está incompleto. Peça novamente.",
+    "ownLink": "Este é o seu próprio link: envie-o aos seus pais.",
+    "linked": "Do telefone dele(a): {{date}}",
+    "remove": "Remover {{name}}",
+    "weekOf": "A semana de {{name}}",
+    "weekPrayers": "Orações: {{n}} de 35",
+    "weekAyat": "Versículos memorizados: {{n}}",
+    "openLink": "Para acompanhar no aplicativo:",
+    "memorized": "Total memorizado: {{n}} versículos",
+    "hifz": "Memorização",
+    "new": "Novo",
+    "review": "Revisão",
+    "ayat": "{{n}} versículos",
+    "from": "Do versículo",
+    "to": "Até o versículo",
+    "accept": "Adicionar à sua família o que este link diz sobre {{name}}? Aceite apenas se souber quem o enviou."
+  },
+  "fasting": {
+    "title": "Meu jejum",
+    "owed": "Dias de Ramadã a repor",
+    "less": "Um dia a menos",
+    "more": "Um dia a mais",
+    "ramadan": "Jejuei (Ramadã)",
+    "voluntary": "Jejum voluntário",
+    "makeup": "Jejum de reposição",
+    "missed": "Não jejuei (a repor)",
+    "year": "Jejuns voluntários neste ano hegírico: {{n}}",
+    "hint": "Escolha um dia e registre o jejum. Um dia de Ramadã não jejuado entra nos dias a repor, e um jejum de reposição tira um."
   }
 }

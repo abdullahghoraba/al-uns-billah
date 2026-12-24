@@ -1,0 +1,1 @@
+function a(t=new Date){return`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,`0`)}-${String(t.getDate()).padStart(2,`0`)}`}function o(t){let e=new Intl.Locale(t);return(e.getWeekInfo?.()??e.weekInfo)?.firstDay??(t.startsWith(`ar`)?6:1)}function s(t,e){let n=new Date(t);return n.setDate(n.getDate()+e),n}export{o as n,s as r,a as t};

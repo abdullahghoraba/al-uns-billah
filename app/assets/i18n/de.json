@@ -59,7 +59,16 @@
     "readKahf": "Sure al-Kahf lesen",
     "sinceAthan": "Seit dem Adhan zum {{prayer}}",
     "sinceSunrise": "Seit Sonnenaufgang",
-    "continueReading": "Weiterlesen"
+    "continueReading": "Weiterlesen",
+    "searchHint": "Sure, Dhikr, Rezitator oder anderes suchen",
+    "quick": "Schnellzugriff",
+    "myDay": "Mein Tag",
+    "prayedOf": "{{n}} von 5 Gebeten verrichtet",
+    "allFeatures": "Alles in der App",
+    "editShortcuts": "Schnellzugriff wählen",
+    "shortcutsHint": "Tippe an, was oben auf der Startseite stehen soll: {{n}} von {{max}}",
+    "fullDays": "Volle Tage in Folge: {{n}}",
+    "lastWeek": "Gebete der letzten sieben Tage"
   },
   "category": {
     "start": "Lesen beginnen",
@@ -145,7 +154,8 @@
       "large": "Groß",
       "show": "Schwebenden Zähler anzeigen",
       "hide": "Schwebenden Zähler ausblenden"
-    }
+    },
+    "undo": "Letztes Zählen rückgängig"
   },
   "myAthkar": {
     "title": "Meine Adhkar",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Bildschirm beim Lesen des Korans anlassen",
     "continuous": "Durchgehende Rezitation",
     "continuousHint": "Der Mushaf spielt jede Sure als eine Aufnahme, so wie der Scheich sie rezitiert hat, nicht Vers für Vers (bei Rezitatoren, für die es eine gibt). Das Wiederholen eines Verses zum Auswendiglernen bleibt Vers für Vers.",
-    "fullScreen": "Mushaf im Vollbild (Uhrleiste ausblenden)"
+    "fullScreen": "Mushaf im Vollbild (Uhrleiste ausblenden)",
+    "tapToTurn": "Zum Blättern tippen",
+    "tapToTurnHint": "Tippe auf den Rand einer Mushaf-Seite: links für die nächste, rechts für die vorige Seite. Die Mitte zeigt die Werkzeuge.",
+    "photosCredit": "Symbole und Bilder: Google Gemini (AI) · Fotos: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Diese Sicherungsversion wird nicht unterstützt.",
       "app": "Diese Sicherung gehört zu einer anderen App.",
       "generic": "Der Vorgang konnte nicht abgeschlossen werden. Bitte versuche es erneut."
-    }
+    },
+    "auto": "Automatisch in Google Drive sichern",
+    "autoHint": "Wähle einmal einen Ort in deinem Konto; danach wird alles an jedem Tag gesichert, an dem du die App öffnest, auch die Stadt oder der ungefähre Standort für die Gebetszeiten",
+    "saveNow": "Jetzt sichern",
+    "saved": "Zuletzt gesichert: {{date}}",
+    "saveFailed": "Die Sicherung ist fehlgeschlagen. Versuche es erneut oder beende sie und wähle einen anderen Ort.",
+    "stop": "Automatische Sicherung beenden",
+    "driveRestore": "Aus Google Drive wiederherstellen",
+    "driveRestoreHint": "Auf dem neuen Handy: Wähle die Datei, die das alte gesichert hat",
+    "restoreWarning": "Der Inhalt der Datei ersetzt den Inhalt auf diesem Handy.",
+    "moving": "Ich habe eine Kopie von einem anderen Handy",
+    "offline": "App für offline vorbereiten",
+    "offlineHint": "Lädt den Quran, die Athkar und die enthaltenen Tafsire, etwa {{mb}} MB",
+    "offlineReady": "Die App ist offline bereit",
+    "keepSaving": "Soll dieses Handy weiter täglich in dieselbe Datei sichern? Die neue Sicherung ersetzt ihren Inhalt."
   },
   "onboarding": {
     "setup": "Erste Schritte",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Berechtigungen",
     "permissionsText": "Internet für Rezitationen und Radio, die du abspielst, Hadithe (der Hadith des Tages und was du öffnest oder suchst) und zusätzliche Mushafs und Tafsire, die du lädst; über anderen Apps anzeigen und Vordergrunddienst (nur wenn du die Karte oder den schwebenden Zähler aktivierst); Benachrichtigungen für Erinnerungen; Start beim Hochfahren, um sie wiederherzustellen; Vibration beim Zählen.",
     "locationTitle": "Standort",
-    "locationText": "Nur wenn du den automatischen Standort für Gebetszeiten wählst: einmal gelesen, auf etwa 1 km gerundet, auf dem Gerät gespeichert und nie geteilt. Du kannst stattdessen eine Stadt wählen.",
+    "locationText": "Nur wenn du den automatischen Standort für Gebetszeiten wählst: einmal gelesen, auf etwa 1 km gerundet, auf dem Gerät gespeichert und nie geteilt. Du kannst stattdessen eine Stadt wählen. Er verlässt das Handy nur in den Sicherungen, die du selbst speicherst oder teilst.",
     "backupTitle": "Sicherungen",
     "backupText": "Der Export erstellt eine Datei und öffnet das Teilen-Menü. Du entscheidest, wohin sie geht; die App lädt nichts hoch. Online-Quellen (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) erhalten nur die Anfrage nach einer Datei oder einem Hadith, nichts über dich.",
     "mediaTitle": "Mikrofon und Kamera",
     "mediaText": "Nur angefragt, wenn du im Studio deine Rezitation aufnimmst oder der App zur Prüfung vorträgst. Rauschentfernung und der intelligente Prüfer laufen auf deinem Telefon und laden nichts hoch. Wählst du für Tasmee' die Erkennung „Telefon“, geht deine Stimme an den Spracherkennungsdienst deines Telefons (meist Google), nach dessen eigener Datenschutzerklärung. Aufnahmen bleiben in der App, bis du sie teilst, speicherst oder löschst.",
     "tajweedTitle": "Tadschwid-Prüfung",
-    "tajweedText": "Nur wenn du im Tasmee die Prüfung von Harakat oder Tadschwid wählst: beim Rezitieren werden der Ton jedes Abschnitts und seine Versnummern an den eigenen Tadschwid-Server der App (bei Hugging Face) gesendet, von einem KI-Modell geprüft und danach gelöscht; nichts wird gespeichert oder weitergegeben."
+    "tajweedText": "Nur wenn du im Tasmee die Prüfung von Harakat oder Tadschwid wählst: beim Rezitieren werden der Ton jedes Abschnitts und seine Versnummern an den eigenen Tadschwid-Server der App (bei Hugging Face) gesendet, von einem KI-Modell geprüft und danach gelöscht; nichts wird gespeichert oder weitergegeben.",
+    "syncTitle": "Automatische Sicherung, Familie und Uhr",
+    "syncText": "Die automatische Sicherung läuft nur, wenn du sie einschaltest, und schreibt nur in die gewählte Datei, etwa in deinem Google Drive; andere Dateien sieht die App dort nicht. Ein Familienlink trägt seine Daten in sich und erreicht nur, wem du ihn schickst. Gebetszeiten gehen nur an die mit deinem Handy gekoppelte Uhr. Die Sicherung enthält alle deine Daten, auch die Stadt oder den ungefähren Standort für die Gebetszeiten."
   },
   "prayer": {
     "fajr": "Fajr",
@@ -493,7 +522,8 @@
     "athanSettings": "Adhan-Einstellungen",
     "notificationsHint": "Diese Erinnerungen kommen zur jeweiligen Zeit als Benachrichtigung. Schalte einen Schalter aus, um diese Benachrichtigung zu beenden.",
     "afterFajr": "Nach Fajr",
-    "fixedTime": "Feste Uhrzeit"
+    "fixedTime": "Feste Uhrzeit",
+    "places": "Frühere Orte"
   },
   "stats": {
     "title": "Statistik",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Was beim Antippen eines Verses zuerst erscheint",
     "orderActionsHint": "Ziehe jede Schaltfläche am Griff in die gewünschte Reihenfolge. Die ersten {{n}} erscheinen sofort beim Antippen eines Verses, die übrigen unter „Mehr“.",
     "orderActionsShownEnd": "Bis hier sofort sichtbar",
-    "orderActionsReset": "Ursprüngliche Reihenfolge wiederherstellen"
+    "orderActionsReset": "Ursprüngliche Reihenfolge wiederherstellen",
+    "rightPage": "Rechte Seite",
+    "leftPage": "Linke Seite",
+    "rightShort": "Rechts",
+    "leftShort": "Links"
   },
   "quran": {
     "title": "Koran",
@@ -689,7 +723,14 @@
     "waiting": "Warte auf den Kompass…",
     "noSensor": "Echtzeit-Kompass nicht verfügbar. Nutze das Diagramm mit Norden als Bezug.",
     "calibrate": "Halte dein Telefon flach, fern von Magneten und Metall. Kalibriere mit einer Achterbewegung.",
-    "loadFailed": "Dein gespeicherter Standort konnte nicht geladen werden."
+    "loadFailed": "Dein gespeicherter Standort konnte nicht geladen werden.",
+    "start": "Kompass einschalten",
+    "turnRight": "Dreh dich {{degrees}}° nach rechts",
+    "turnLeft": "Dreh dich {{degrees}}° nach links",
+    "sun": "Qibla nach der Sonne",
+    "sunRight": "Schau zur Sonne und dreh dich dann {{degrees}}° nach rechts",
+    "sunLeft": "Schau zur Sonne und dreh dich dann {{degrees}}° nach links",
+    "sunFacing": "Die Qibla liegt jetzt in Richtung der Sonne"
   },
   "hijri": {
     "label": "Hidschri- und gregorianisches Datum",
@@ -722,7 +763,9 @@
     "gold": "Gold",
     "red": "Rot",
     "purple": "Lila",
-    "error": "Deine Markierungen konnten nicht gespeichert oder geladen werden. Bitte versuche es erneut."
+    "error": "Deine Markierungen konnten nicht gespeichert oder geladen werden. Bitte versuche es erneut.",
+    "search": "In Markierungen und Notizen suchen",
+    "deleted": "Markierung gelöscht"
   },
   "khatmah": {
     "title": "Khatma",
@@ -752,7 +795,10 @@
     "save": "Speichern",
     "cancel": "Abbrechen",
     "error": "Dein Plan konnte nicht geladen oder gespeichert werden. Bitte versuche es erneut.",
-    "invalid": "Gib eine ganze Seitenzahl (1–604) und eine positive ganze Anzahl von Tagen ein. Beende zuerst einen laufenden Plan."
+    "invalid": "Gib eine ganze Seitenzahl (1–604) und eine positive ganze Anzahl von Tagen ein. Beende zuerst einen laufenden Plan.",
+    "byPrayer": "Auf die fünf Gebete verteilt",
+    "notStarted": "Noch nicht begonnen",
+    "partRead": "Gelesen"
   },
   "tafsirLib": {
     "title": "Tafsir-Bibliothek",
@@ -879,7 +925,15 @@
     "iftarTitle": "Zeit zum Fastenbrechen",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — Der Durst ist vergangen, die Adern sind benetzt und der Lohn ist sicher, so Allah will.",
     "lastThirdTitle": "Das letzte Drittel der Nacht",
-    "lastThirdBody": "Eine Zeit für Bittgebet und Nachtgebet."
+    "lastThirdBody": "Eine Zeit für Bittgebet und Nachtgebet.",
+    "check": "Adhan prüfen",
+    "scheduledUntil": "Der Adhan ist bis {{date}} geplant",
+    "test": "Adhan in 30 Sekunden testen",
+    "testSoon": "Sperre den Bildschirm und warte 30 Sekunden",
+    "testTitle": "Adhan-Test",
+    "testBody": "Der Adhan funktioniert auf deinem Handy.",
+    "renewTitle": "Öffne die App, damit der Adhan weitergeht",
+    "renewBody": "Die geplanten Adhan-Zeiten laufen bald ab. Öffne die App einmal, um sie zu erneuern."
   },
   "athkarPrefs": {
     "title": "Adhkar-Optionen",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Medina-Mushaf",
     "viewShamarly": "Shamarly-Mushaf",
     "viewText": "Text",
-    "pageFailed": "Die Mushaf-Seite konnte nicht geladen werden (beim ersten Mal ist Internet nötig); die Verse werden als Text gezeigt."
+    "pageFailed": "Die Mushaf-Seite konnte nicht geladen werden (beim ersten Mal ist Internet nötig); die Verse werden als Text gezeigt.",
+    "often": "Wiederholte Fehler",
+    "times": "Male: {{n}}",
+    "practise": "Diesen Vers aufsagen"
   },
   "ruqyah": {
     "title": "Ruqya",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Audio",
-    "search": "Ibtihalat, Anaschid und Rezitationen suchen",
+    "search": "Alle Audios durchsuchen: Rezitator, Munschid oder Titel",
     "searchReciters": "Rezitator in der Liste suchen",
     "quran": "Der Koran",
     "qiraat": "Die zehn Lesarten",
@@ -2002,7 +2059,12 @@
       "all": "Alle wiederholen",
       "one": "Einen wiederholen"
     },
-    "savedCount": "Auf diesem Telefon: {{count}} von {{total}}"
+    "savedCount": "Auf diesem Telefon: {{count}} von {{total}}",
+    "showAll": "Alle anzeigen ({{n}})",
+    "artists": "Künstler und Scheichs",
+    "tracks": "Titel",
+    "all": "Alle",
+    "searchAll": "Alle Audios durchsuchen"
   },
   "whatsNew": {
     "title": "Neu in der App",
@@ -2013,7 +2075,16 @@
     "hadith": "Teile einen Hadith allein oder mit Erklärung und Einstufung",
     "group": "Gemeinsame Khatma: Teile per WhatsApp-Link unter Familie und Freunden aufteilen",
     "similar": "Ähnliche Verse: Tippe auf einen Vers und sieh Ähnliche und die Unterschiede",
-    "fullScreen": "Mushaf im Vollbild ohne Uhrleiste"
+    "fullScreen": "Mushaf im Vollbild ohne Uhrleiste",
+    "spoken": "Gesprochene Adhkar: Das Telefon spricht ab und zu einen Dhikr und am Freitag Segenswünsche für den Propheten ﷺ",
+    "tap": "Tippe auf den Rand einer Mushaf-Seite, um zu blättern, und sieh, ob es die rechte oder linke Seite ist",
+    "home": "Neue Startseite: alles in der App an einem Ort, dein Schnellzugriff und deine Gebete des Tages",
+    "search": "Eine Suche für die ganze App und eine für alle Audios",
+    "calendar": "Gebetskalender: dein ganzer Monat, Versäumtes mit einem Tipp zum Nachholen",
+    "family": "Meine Familie: Gebete und Auswendiglernen deiner Kinder verfolgen",
+    "drive": "Automatische Sicherung in Google Drive und einfacher Umzug auf ein neues Handy",
+    "watch": "Die App auf deiner Uhr (Wear OS): nächstes Gebet, Gebetszeiten und Tasbih",
+    "wird": "Dein Wird auf die Gebete verteilt, ein Verzeichnis für Fasten und Nachholtage und ein Adhan-Test"
   },
   "groupKhatmah": {
     "title": "Gemeinsame Khatma",
@@ -2051,5 +2122,78 @@
     "short": "Ähnliche",
     "hint": "Wörter, die vom gewählten Vers abweichen, sind farbig. Tippe auf einen Vers, um ihn an seiner Stelle zu öffnen.",
     "none": "Kein Vers hat einen ähnlichen Wortlaut."
+  },
+  "spoken": {
+    "title": "Gesprochene Adhkar",
+    "intro": "Das Telefon spricht ab und zu einen kurzen Dhikr laut, auch bei geschlossener App und ausgeschaltetem Bildschirm.",
+    "enable": "Adhkar laut sprechen",
+    "every": "Alle",
+    "minutes": "{{n}} Minuten",
+    "hour": "Stunde",
+    "twoHours": "2 Stunden",
+    "friday": "Am Freitag: jedes Mal Segenswünsche für den Propheten ﷺ",
+    "volume": "Lautstärke",
+    "inexact": "Erlaube genaue Alarme, damit das Telefon den Dhikr auch bei geschlossener App pünktlich spricht. Ohne sie kann er sich verspäten oder ausfallen.",
+    "which": "Adhkar",
+    "listen": "Anhören",
+    "fridayList": "Adhkar am Freitag",
+    "silentWhen": "Es bleibt auch still, wenn das Telefon auf lautlos, Vibration oder „Bitte nicht stören“ steht, bei Anrufen und während anderer Ton läuft.",
+    "noVoice": "Dein Telefon hat keine arabische Stimme. Installiere eine in den Sprachausgabe-Einstellungen und komm dann hierher zurück.",
+    "voiceSettings": "Stimmeinstellungen öffnen"
+  },
+  "find": {
+    "pages": "Seiten der App",
+    "more": "Weitersuchen",
+    "inQuran": "„{{q}}“ im Koran",
+    "inHadith": "„{{q}}“ in den Hadithen",
+    "inAudio": "„{{q}}“ in allen Audios"
+  },
+  "prayerLog": {
+    "title": "Gebetskalender",
+    "excused": "An diesem Tag kein Pflichtgebet",
+    "excusedHint": "Der Tag zählt nicht als versäumt und unterbricht deine Serie nicht",
+    "kept": "Verrichtet in diesem Monat",
+    "hint": "Hake verrichtete Gebete hier oder auf der Startseite ab, um deinen Monat zu sehen.",
+    "owe": "Nicht abgehakte zu den versäumten Gebeten hinzufügen: {{n}}",
+    "owed": "Zu den versäumten Gebeten hinzugefügt"
+  },
+  "family": {
+    "title": "Meine Familie",
+    "intro": "Verfolge Gebete und Auswendiglernen deiner Kinder: Hake sie hier für ein Kind ohne Handy ab oder öffne den Link, den es dir schickt.",
+    "name": "Name des Kindes",
+    "add": "Hinzufügen",
+    "send": "Meinen Fortschritt senden",
+    "sendHint": "Für alle, deren Eltern sie begleiten: ein Link mit deinen Gebeten und deinem Auswendiglernen der letzten zwei Wochen. Nur wer ihn von dir erhält, sieht ihn.",
+    "yourName": "Dein Name",
+    "paste": "Erhaltenen Link öffnen",
+    "pasteHint": "Kopiere die erhaltene Nachricht und füge sie hier ein.",
+    "badLink": "Der Link ist unvollständig. Bitte erneut anfordern.",
+    "ownLink": "Das ist dein eigener Link: Schicke ihn deinen Eltern.",
+    "linked": "Vom eigenen Handy: {{date}}",
+    "remove": "{{name}} entfernen",
+    "weekOf": "Die Woche von {{name}}",
+    "weekPrayers": "Gebete: {{n}} von 35",
+    "weekAyat": "Auswendig gelernte Verse: {{n}}",
+    "openLink": "Zum Verfolgen in der App:",
+    "memorized": "Insgesamt auswendig: {{n}} Verse",
+    "hifz": "Auswendiglernen",
+    "new": "Neu gelernt",
+    "review": "Wiederholung",
+    "ayat": "{{n}} Verse",
+    "from": "Von Vers",
+    "to": "Bis Vers",
+    "accept": "Was dieser Link über {{name}} sagt, zu deiner Familie hinzufügen? Stimme nur zu, wenn du weißt, wer ihn geschickt hat."
+  },
+  "fasting": {
+    "title": "Mein Fasten",
+    "owed": "Nachzuholende Ramadan-Tage",
+    "less": "Ein Tag weniger",
+    "more": "Ein Tag mehr",
+    "ramadan": "Ramadan gefastet",
+    "voluntary": "Freiwilliges Fasten",
+    "makeup": "Nachgeholtes Fasten",
+    "missed": "Nicht gefastet (nachzuholen)",
+    "year": "Freiwillige Fastentage in diesem Hidschra-Jahr: {{n}}",
+    "hint": "Wähle einen Tag und trage sein Fasten ein. Ein nicht gefasteter Ramadan-Tag kommt zu den nachzuholenden hinzu, ein nachgeholter zieht einen ab."
   }
 }

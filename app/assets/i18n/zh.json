@@ -59,7 +59,16 @@
     "readKahf": "诵读《山洞章》",
     "sinceAthan": "{{prayer}}宣礼之后",
     "sinceSunrise": "日出之后",
-    "continueReading": "继续阅读"
+    "continueReading": "继续阅读",
+    "searchHint": "搜索章节、记主词、诵读者或任何内容",
+    "quick": "快捷方式",
+    "myDay": "我的一天",
+    "prayedOf": "已完成 5 次礼拜中的 {{n}} 次",
+    "allFeatures": "应用的全部功能",
+    "editShortcuts": "选择你的快捷方式",
+    "shortcutsHint": "点按想放在主页顶部的功能：{{n}} / {{max}}",
+    "fullDays": "连续完成天数：{{n}}",
+    "lastWeek": "最近七天的礼拜"
   },
   "category": {
     "start": "开始阅读",
@@ -145,7 +154,8 @@
       "large": "大",
       "show": "显示悬浮计数器",
       "hide": "隐藏悬浮计数器"
-    }
+    },
+    "undo": "撤销上一次计数"
   },
   "myAthkar": {
     "title": "我的记主词",
@@ -234,7 +244,10 @@
     "keepScreenOn": "阅读古兰经时保持屏幕常亮",
     "continuous": "连续诵读",
     "continuousHint": "经书页面将每章作为一段完整录音播放，如同谢赫诵读时那样，而不是逐节播放（适用于有此录音的诵读者）。为背诵而重复经节时仍逐节播放。",
-    "fullScreen": "全屏阅读经文（隐藏时钟栏）"
+    "fullScreen": "全屏阅读经文（隐藏时钟栏）",
+    "tapToTurn": "点按翻页",
+    "tapToTurnHint": "点按经文页边缘：左侧为下一页，右侧为上一页。点按中间显示工具。",
+    "photosCredit": "图标与场景: Google Gemini (AI) · 照片: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "不支持此备份版本。",
       "app": "此备份属于其他应用。",
       "generic": "操作未能完成，请重试。"
-    }
+    },
+    "auto": "自动保存到 Google Drive",
+    "autoHint": "只需在你的账号中选择一次位置，之后每天打开应用时都会自动保存全部内容，包括用于礼拜时间的城市或大致位置",
+    "saveNow": "立即保存",
+    "saved": "上次保存：{{date}}",
+    "saveFailed": "保存失败。请重试，或停止后另选位置。",
+    "stop": "停止自动保存",
+    "driveRestore": "从 Google Drive 恢复",
+    "driveRestoreHint": "在新手机上：选择旧手机保存的文件",
+    "restoreWarning": "文件中的内容将替换这部手机上的内容。",
+    "moving": "我有另一部手机的备份",
+    "offline": "让应用可离线使用",
+    "offlineHint": "下载《古兰经》、赞念和内置经注，约 {{mb}} MB",
+    "offlineReady": "应用可离线使用",
+    "keepSaving": "此手机是否每天继续保存到同一文件？新备份会替换其中的内容。"
   },
   "onboarding": {
     "setup": "开始使用",
@@ -387,13 +414,15 @@
     "permissionsTitle": "权限",
     "permissionsText": "网络：用于你播放的诵读和电台、圣训（每日圣训以及你打开或搜索的内容）和你下载的额外经本与经注；在其他应用上方显示和前台服务（仅当你开启卡片或悬浮计数器）；提醒通知；开机启动以恢复提醒；计数振动。",
     "locationTitle": "位置",
-    "locationText": "仅当你为礼拜时间选择自动定位时：读取一次，精确到约 1 公里，保存在设备上，绝不分享。你也可以改为选择城市。",
+    "locationText": "仅当你为礼拜时间选择自动定位时：读取一次，精确到约 1 公里，保存在设备上，绝不分享。你也可以改为选择城市。位置只会随您自己保存或分享的备份离开手机。",
     "backupTitle": "备份",
     "backupText": "导出会生成文件并打开分享菜单，由你决定发送到哪里；应用不会上传任何内容。在线来源（everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org）只收到文件或圣训的请求，不会收到任何关于你的信息。",
     "mediaTitle": "麦克风和相机",
     "mediaText": "仅在您于录音室录制诵读或向应用背诵以便纠正时请求。降噪和智能纠错 在您的手机上运行，不上传任何内容。如果您在背诵检查中选择“手机”引擎，您的声音会按其自身的隐私政策发送到手机的语音识别服务（通常是 Google）。录音保存在应用内，直到您分享、保存或删除。",
     "tajweedTitle": "泰吉威德检查",
-    "tajweedText": "仅当您在背诵检查中选择检查元音符号或诵读规则时：诵读期间，每段的音频及其经节编号会发送到本应用自己的诵读规则服务器（位于 Hugging Face），由 AI 模型检查后删除；不会保存，也不会与任何人共享。"
+    "tajweedText": "仅当您在背诵检查中选择检查元音符号或诵读规则时：诵读期间，每段的音频及其经节编号会发送到本应用自己的诵读规则服务器（位于 Hugging Face），由 AI 模型检查后删除；不会保存，也不会与任何人共享。",
+    "syncTitle": "自动备份、家庭与手表",
+    "syncText": "自动备份仅在你开启后运行，且只写入你选择的文件，例如你自己的 Google Drive；应用看不到其中的其他文件。家庭链接自带数据，只有你发送的对象才能看到。礼拜时间只会发送到与你手机配对的手表。备份包含您的全部数据，包括用于礼拜时间的城市或大致位置。"
   },
   "prayer": {
     "fajr": "晨礼",
@@ -493,7 +522,8 @@
     "athanSettings": "宣礼设置",
     "notificationsHint": "这些提醒会按时以手机通知送达。关闭任一开关即可停止该通知。",
     "afterFajr": "晨礼之后",
-    "fixedTime": "固定时间"
+    "fixedTime": "固定时间",
+    "places": "以前的地点"
   },
   "stats": {
     "title": "统计",
@@ -614,7 +644,11 @@
     "orderActionsSub": "点按经文时先显示的按钮",
     "orderActionsHint": "按住每个按钮的拖动柄即可按您的习惯排序。前 {{n}} 个在点按经文时直接显示，其余在“更多”中。",
     "orderActionsShownEnd": "到此为止直接显示",
-    "orderActionsReset": "恢复默认顺序"
+    "orderActionsReset": "恢复默认顺序",
+    "rightPage": "右页",
+    "leftPage": "左页",
+    "rightShort": "右",
+    "leftShort": "左"
   },
   "quran": {
     "title": "古兰经",
@@ -689,7 +723,14 @@
     "waiting": "正在等待指南针…",
     "noSensor": "实时指南针不可用。请以北方为参照使用示意图。",
     "calibrate": "将手机放平，远离磁铁和金属。以“8”字形移动进行校准。",
-    "loadFailed": "无法加载你保存的位置。"
+    "loadFailed": "无法加载你保存的位置。",
+    "start": "开启指南针",
+    "turnRight": "向右转 {{degrees}}°",
+    "turnLeft": "向左转 {{degrees}}°",
+    "sun": "用太阳确定朝向",
+    "sunRight": "面向太阳，然后向右转 {{degrees}}°",
+    "sunLeft": "面向太阳，然后向左转 {{degrees}}°",
+    "sunFacing": "朝向现在就在太阳的方向"
   },
   "hijri": {
     "label": "伊斯兰历与公历日期",
@@ -722,7 +763,9 @@
     "gold": "金色",
     "red": "红色",
     "purple": "紫色",
-    "error": "无法保存或加载你的标记，请重试。"
+    "error": "无法保存或加载你的标记，请重试。",
+    "search": "搜索书签和笔记",
+    "deleted": "标记已删除"
   },
   "khatmah": {
     "title": "通读",
@@ -752,7 +795,10 @@
     "save": "保存",
     "cancel": "取消",
     "error": "无法加载或保存你的计划，请重试。",
-    "invalid": "请输入整数页码（1–604）和正整数天数。请先结束正在进行的计划。"
+    "invalid": "请输入整数页码（1–604）和正整数天数。请先结束正在进行的计划。",
+    "byPrayer": "分配到五次礼拜",
+    "notStarted": "尚未开始诵读",
+    "partRead": "已读"
   },
   "tafsirLib": {
     "title": "经注库",
@@ -879,7 +925,15 @@
     "iftarTitle": "开斋时间到了",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — 干渴已去，血脉已润，若安拉意欲，回赐已定。",
     "lastThirdTitle": "夜晚最后三分之一",
-    "lastThirdBody": "祈祷和夜间礼拜的时间。"
+    "lastThirdBody": "祈祷和夜间礼拜的时间。",
+    "check": "检查宣礼",
+    "scheduledUntil": "宣礼已安排至 {{date}}",
+    "test": "30 秒后试听宣礼",
+    "testSoon": "锁定屏幕并等待 30 秒",
+    "testTitle": "宣礼测试",
+    "testBody": "宣礼在您的手机上可正常工作。",
+    "renewTitle": "打开应用以继续宣礼",
+    "renewBody": "已安排的宣礼时间即将用完。打开一次应用即可更新。"
   },
   "athkarPrefs": {
     "title": "记主词选项",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "麦地那版古兰经",
     "viewShamarly": "沙麦尔里版古兰经",
     "viewText": "文本",
-    "pageFailed": "无法加载古兰经页面（首次需要联网），已改为以文本显示经文。"
+    "pageFailed": "无法加载古兰经页面（首次需要联网），已改为以文本显示经文。",
+    "often": "重复出现的错误",
+    "times": "次数：{{n}}",
+    "practise": "背诵这节经文"
   },
   "ruqyah": {
     "title": "合法的鲁格耶（诵经祈护）",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "音频",
-    "search": "搜索赞颂、纳希德和诵读",
+    "search": "搜索全部音频：诵读者、演唱者或曲目",
     "searchReciters": "在诵读者列表中查找",
     "quran": "古兰经",
     "qiraat": "十种读法",
@@ -2002,7 +2059,12 @@
       "all": "列表循环",
       "one": "单曲循环"
     },
-    "savedCount": "本机已存：{{count}}/{{total}}"
+    "savedCount": "本机已存：{{count}}/{{total}}",
+    "showAll": "显示全部（{{n}}）",
+    "artists": "演唱者与谢赫",
+    "tracks": "曲目",
+    "all": "全部",
+    "searchAll": "搜索全部音频"
   },
   "whatsNew": {
     "title": "新功能",
@@ -2013,7 +2075,16 @@
     "hadith": "可单独分享圣训，或连同讲解与等级一起分享",
     "group": "集体通读：用 WhatsApp 链接把各卷分给家人和朋友",
     "similar": "相似经文：点按一节，查看相近经文及其差异",
-    "fullScreen": "全屏阅读经文，不显示时钟栏"
+    "fullScreen": "全屏阅读经文，不显示时钟栏",
+    "spoken": "语音记主词：手机每隔一段时间朗读记主词，主麻日则赞圣 ﷺ",
+    "tap": "点按经文页边缘即可翻页，并可看出是右页还是左页",
+    "home": "全新主页：整个应用一目了然，自选快捷方式，并记录当天的礼拜",
+    "search": "一次搜索整个应用，一次搜索全部音频",
+    "calendar": "礼拜日历：整月一目了然，缺拜一键计入补拜",
+    "family": "我的家庭：关注孩子的礼拜与背诵",
+    "drive": "自动备份到 Google Drive，轻松换新手机",
+    "watch": "手表应用（Wear OS）：下一次礼拜、礼拜时间与赞念计数",
+    "wird": "每日诵读分配到各次礼拜、斋戒与补斋记录，以及宣礼测试"
   },
   "groupKhatmah": {
     "title": "集体通读",
@@ -2051,5 +2122,78 @@
     "short": "相似",
     "hint": "与所选经文不同的词以颜色标出。点按经文可打开其所在位置。",
     "none": "没有措辞相近的经文。"
+  },
+  "spoken": {
+    "title": "语音记主词",
+    "intro": "手机会每隔一段时间朗读一句简短的记主词，即使应用已关闭、屏幕已熄灭。",
+    "enable": "朗读记主词",
+    "every": "每隔",
+    "minutes": "{{n}} 分钟",
+    "hour": "1 小时",
+    "twoHours": "2 小时",
+    "friday": "主麻日：每次都赞圣 ﷺ",
+    "volume": "音量",
+    "inexact": "请允许精确闹钟，这样即使应用已关闭，手机也能准时朗读记主词。否则可能会延迟或不朗读。",
+    "which": "记主词",
+    "listen": "试听",
+    "fridayList": "主麻日记主词",
+    "silentWhen": "手机处于静音、振动或勿扰模式，通话中，或正在播放其他声音时，也会保持安静。",
+    "noVoice": "你的手机没有阿拉伯语语音。请在文字转语音设置中安装，然后返回此处。",
+    "voiceSettings": "打开语音设置"
+  },
+  "find": {
+    "pages": "应用页面",
+    "more": "继续搜索",
+    "inQuran": "在《古兰经》中搜索“{{q}}”",
+    "inHadith": "在圣训中搜索“{{q}}”",
+    "inAudio": "在全部音频中搜索“{{q}}”"
+  },
+  "prayerLog": {
+    "title": "礼拜日历",
+    "excused": "这一天我无须礼拜",
+    "excusedHint": "这一天不算缺拜，也不会中断连续天数",
+    "kept": "本月完成情况",
+    "hint": "在此处或主页勾选已完成的礼拜，即可查看本月情况。",
+    "owe": "将未勾选的礼拜计入缺拜：{{n}}",
+    "owed": "已计入缺拜"
+  },
+  "family": {
+    "title": "我的家庭",
+    "intro": "关注孩子的礼拜与背诵：没有手机的孩子可在此勾选，或打开孩子从自己手机发来的链接。",
+    "name": "孩子的名字",
+    "add": "添加",
+    "send": "发送我的进度",
+    "sendHint": "适合由父母关注的人：包含你最近两周礼拜与背诵的链接，只有收到的人能看到。",
+    "yourName": "你的名字",
+    "paste": "打开收到的链接",
+    "pasteHint": "复制收到的消息并粘贴到这里。",
+    "badLink": "链接不完整，请对方重新发送。",
+    "ownLink": "这是你自己的链接：请发送给父母。",
+    "linked": "来自孩子的手机：{{date}}",
+    "remove": "移除 {{name}}",
+    "weekOf": "{{name}} 的一周",
+    "weekPrayers": "礼拜：{{n}} / 35",
+    "weekAyat": "已背经文：{{n}} 节",
+    "openLink": "在应用中查看：",
+    "memorized": "累计背诵：{{n}} 节",
+    "hifz": "背诵",
+    "new": "新背",
+    "review": "复习",
+    "ayat": "{{n}} 节",
+    "from": "从第几节",
+    "to": "到第几节",
+    "accept": "将此链接中关于 {{name}} 的内容加入您的家庭？仅在您知道发送者时才同意。"
+  },
+  "fasting": {
+    "title": "我的斋戒",
+    "owed": "需要补的斋月天数",
+    "less": "减少一天",
+    "more": "增加一天",
+    "ramadan": "封了斋月的斋",
+    "voluntary": "副功斋",
+    "makeup": "补斋",
+    "missed": "未封斋（需补）",
+    "year": "本回历年的副功斋：{{n}}",
+    "hint": "选择一天并记录斋戒。斋月未封斋的日子会加入需补天数，补一天则减少一天。"
   }
 }

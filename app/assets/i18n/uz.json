@@ -59,7 +59,16 @@
     "readKahf": "Kahf surasini o'qing",
     "sinceAthan": "{{prayer}} azonidan beri",
     "sinceSunrise": "Quyosh chiqqanidan beri",
-    "continueReading": "O'qishni davom ettirish"
+    "continueReading": "O'qishni davom ettirish",
+    "searchHint": "Sura, zikr, qori yoki istalgan narsani qidiring",
+    "quick": "Tezkor havolalar",
+    "myDay": "Mening kunim",
+    "prayedOf": "5 namozdan {{n}} tasi o‘qildi",
+    "allFeatures": "Ilovadagi hamma narsa",
+    "editShortcuts": "Tezkor havolalarni tanlang",
+    "shortcutsHint": "Bosh sahifa tepasida turadiganini bosing: {{max}} tadan {{n}} ta",
+    "fullDays": "Ketma-ket to‘liq kunlar: {{n}}",
+    "lastWeek": "So‘nggi yetti kun namozlari"
   },
   "category": {
     "start": "O'qishni boshlash",
@@ -145,7 +154,8 @@
       "large": "Katta",
       "show": "Suzuvchi hisoblagichni ko'rsatish",
       "hide": "Suzuvchi hisoblagichni yashirish"
-    }
+    },
+    "undo": "Oxirgi sanoqni qaytarish"
   },
   "myAthkar": {
     "title": "Zikrlarim",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Qur’on o‘qiyotganda ekranni yoniq qoldirish",
     "continuous": "Uzluksiz tilovat",
     "continuousHint": "Mushaf har bir surani shayx qanday o‘qigan bo‘lsa, bitta yozuv sifatida ijro etadi, oyatma-oyat emas (shunday yozuvi bor qorilar uchun). Yodlash uchun oyatni takrorlash oyatma-oyat qoladi.",
-    "fullScreen": "To‘liq ekranli mushaf (soat qatorini yashirish)"
+    "fullScreen": "To‘liq ekranli mushaf (soat qatorini yashirish)",
+    "tapToTurn": "Bosib varaqlash",
+    "tapToTurnHint": "Mushaf sahifasining chetini bosing: chap chet — keyingi, o‘ng chet — oldingi sahifa. O‘rtasi vositalarni ko‘rsatadi.",
+    "photosCredit": "Belgilar va manzaralar: Google Gemini (AI) · Suratlar: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Bu zaxira versiyasi qo'llab-quvvatlanmaydi.",
       "app": "Bu zaxira boshqa ilovaga tegishli.",
       "generic": "Amalni bajarib bo'lmadi. Qaytadan urinib ko'ring."
-    }
+    },
+    "auto": "Google Drive’ga avtomatik saqlash",
+    "autoHint": "Hisobingizda bir marta joy tanlang; keyin ilovani ochgan har kuni hammasi saqlanadi, jumladan namoz vaqtlari uchun shahar yoki taxminiy joylashuv",
+    "saveNow": "Hozir saqlash",
+    "saved": "Oxirgi saqlash: {{date}}",
+    "saveFailed": "Saqlanmadi. Qayta urinib ko‘ring yoki to‘xtatib, boshqa joy tanlang.",
+    "stop": "Avtomatik saqlashni to‘xtatish",
+    "driveRestore": "Google Drive’dan tiklash",
+    "driveRestoreHint": "Yangi telefonda: eski telefon saqlagan faylni tanlang",
+    "restoreWarning": "Fayldagi ma’lumotlar shu telefondagilar o‘rnini egallaydi.",
+    "moving": "Menda boshqa telefondan nusxa bor",
+    "offline": "Ilovani oflayn ishlashga tayyorlash",
+    "offlineHint": "Qur’on, zikrlar va ichidagi tafsirlarni yuklaydi, taxminan {{mb}} MB",
+    "offlineReady": "Ilova oflayn ishlashga tayyor",
+    "keepSaving": "Bu telefon har kuni shu faylga saqlashda davom etsinmi? Yangi nusxa undagi ma’lumot o‘rnini egallaydi."
   },
   "onboarding": {
     "setup": "Boshlash",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Ruxsatlar",
     "permissionsText": "Internet siz ijro etgan qiroat va radio, hadislar (kun hadisi va siz ochgan yoki qidirganlaringiz) hamda yuklab olgan qo'shimcha mushaf va tafsirlar uchun; boshqa ilovalar ustida ko'rsatish va oldingi plan xizmati (faqat kartani yoki suzuvchi hisoblagichni yoqsangiz); eslatmalar uchun bildirishnomalar; ularni tiklash uchun yoqilganda ishga tushish; sanash uchun tebranish.",
     "locationTitle": "Joylashuv",
-    "locationText": "Faqat namoz vaqtlari uchun avtomatik joylashuvni tanlasangiz: bir marta o'qiladi, taxminan 1 km gacha yaxlitlanadi, qurilmada saqlanadi va hech kimga berilmaydi. O'rniga shahar tanlashingiz mumkin.",
+    "locationText": "Faqat namoz vaqtlari uchun avtomatik joylashuvni tanlasangiz: bir marta o'qiladi, taxminan 1 km gacha yaxlitlanadi, qurilmada saqlanadi va hech kimga berilmaydi. O'rniga shahar tanlashingiz mumkin. U telefondan faqat o‘zingiz saqlagan yoki ulashgan nusxalarda chiqadi.",
     "backupTitle": "Zaxira nusxalar",
     "backupText": "Eksport fayl yaratadi va ulashish oynasini ochadi. Qayerga borishini siz hal qilasiz; ilova hech narsa yuklamaydi. Onlayn manbalar (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) faqat fayl yoki hadis so'rovini oladi, siz haqingizda hech narsa emas.",
     "mediaTitle": "Mikrofon va kamera",
     "mediaText": "Faqat studiyada tilovatingizni yozganda yoki tekshirish uchun ilovaga o‘qib berganda so‘raladi. Shovqinni tozalash va aqlli tekshiruvchi telefoningizda ishlaydi va hech narsa yuklamaydi. Tasmi’ uchun “Telefon” dvigatelini tanlasangiz, ovozingiz telefonning nutqni aniqlash xizmatiga (odatda Google) uning o‘z maxfiylik siyosati asosida yuboriladi. Yozuvlar siz ulashmaguningizcha, saqlamaguningizcha yoki o‘chirmaguningizcha ilovada qoladi.",
     "tajweedTitle": "Tajvidni tekshirish",
-    "tajweedText": "Faqat tasmi‘da harakat yoki tajvid tekshiruvini tanlasangiz: o‘qish paytida har bir bo‘lakning ovozi va oyat raqamlari ilovaning o‘z tajvid serveriga (Hugging Face’da) sun’iy intellekt modeli tekshirishi uchun yuboriladi, so‘ng o‘chiriladi; saqlanmaydi va hech kimga berilmaydi."
+    "tajweedText": "Faqat tasmi‘da harakat yoki tajvid tekshiruvini tanlasangiz: o‘qish paytida har bir bo‘lakning ovozi va oyat raqamlari ilovaning o‘z tajvid serveriga (Hugging Face’da) sun’iy intellekt modeli tekshirishi uchun yuboriladi, so‘ng o‘chiriladi; saqlanmaydi va hech kimga berilmaydi.",
+    "syncTitle": "Avtomatik nusxa, oila va soat",
+    "syncText": "Avtomatik nusxa faqat siz yoqsangiz ishlaydi va faqat siz tanlagan faylga, masalan o‘z Google Drive’ingizga yoziladi; ilova u yerdagi boshqa fayllarni ko‘rmaydi. Oila havolasi ma’lumotni o‘z ichida olib yuradi va faqat siz yuborgan kishiga yetadi. Namoz vaqtlari faqat telefoningizga ulangan soatga yuboriladi. Nusxada barcha ma’lumotlaringiz bor, jumladan namoz vaqtlari uchun shahar yoki taxminiy joylashuv."
   },
   "prayer": {
     "fajr": "Bomdod",
@@ -493,7 +522,8 @@
     "athanSettings": "Azon sozlamalari",
     "notificationsHint": "Bu eslatmalar o'z vaqtida telefon bildirishnomasi sifatida keladi. Bildirishnomani to'xtatish uchun uning kalitini o'chiring.",
     "afterFajr": "Bomdoddan keyin",
-    "fixedTime": "Belgilangan vaqt"
+    "fixedTime": "Belgilangan vaqt",
+    "places": "Oldingi joylar"
   },
   "stats": {
     "title": "Statistika",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Oyatga tegilganda avval chiqadiganlar",
     "orderActionsHint": "Har bir tugmani dastagidan sudrab, o‘zingizga qulay tartibga qo‘ying. Dastlabki {{n}} tasi oyatga tegishingiz bilan chiqadi, qolganlari «Yana» ichida.",
     "orderActionsShownEnd": "Shu yergacha darhol chiqadi",
-    "orderActionsReset": "Asl tartibni tiklash"
+    "orderActionsReset": "Asl tartibni tiklash",
+    "rightPage": "O‘ng sahifa",
+    "leftPage": "Chap sahifa",
+    "rightShort": "O‘ng",
+    "leftShort": "Chap"
   },
   "quran": {
     "title": "Qur'on",
@@ -689,7 +723,14 @@
     "waiting": "Kompas kutilmoqda…",
     "noSensor": "Real vaqtdagi kompas mavjud emas. Shimolni mo'ljal qilib, chizmadan foydalaning.",
     "calibrate": "Telefonni magnit va metalldan uzoqda tekis tuting. 8 shaklida harakatlantirib kalibrlang.",
-    "loadFailed": "Saqlangan joylashuvingizni yuklab bo'lmadi."
+    "loadFailed": "Saqlangan joylashuvingizni yuklab bo'lmadi.",
+    "start": "Kompasni yoqish",
+    "turnRight": "{{degrees}}° o‘ngga buriling",
+    "turnLeft": "{{degrees}}° chapga buriling",
+    "sun": "Quyosh bo‘yicha qibla",
+    "sunRight": "Quyoshga yuzlaning, so‘ng {{degrees}}° o‘ngga buriling",
+    "sunLeft": "Quyoshga yuzlaning, so‘ng {{degrees}}° chapga buriling",
+    "sunFacing": "Qibla hozir quyosh tomonda"
   },
   "hijri": {
     "label": "Hijriy va milodiy sana",
@@ -722,7 +763,9 @@
     "gold": "Oltin",
     "red": "Qizil",
     "purple": "Binafsha",
-    "error": "Belgilaringizni saqlab yoki yuklab bo'lmadi. Qaytadan urinib ko'ring."
+    "error": "Belgilaringizni saqlab yoki yuklab bo'lmadi. Qaytadan urinib ko'ring.",
+    "search": "Belgi va qaydlaringizdan qidiring",
+    "deleted": "Belgi o‘chirildi"
   },
   "khatmah": {
     "title": "Xatm",
@@ -752,7 +795,10 @@
     "save": "Saqlash",
     "cancel": "Bekor qilish",
     "error": "Rejangizni yuklab yoki saqlab bo'lmadi. Qaytadan urinib ko'ring.",
-    "invalid": "Butun sahifa raqami (1–604) va musbat butun kunlar sonini kiriting. Avval faol rejani tugating."
+    "invalid": "Butun sahifa raqami (1–604) va musbat butun kunlar sonini kiriting. Avval faol rejani tugating.",
+    "byPrayer": "Besh namozga bo‘lingan",
+    "notStarted": "O‘qish hali boshlanmagan",
+    "partRead": "O‘qildi"
   },
   "tafsirLib": {
     "title": "Tafsir kutubxonasi",
@@ -879,7 +925,15 @@
     "iftarTitle": "Iftor vaqti",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — Chanqoq ketdi, tomirlar namlandi va inshaalloh ajr sobit bo'ldi.",
     "lastThirdTitle": "Kechaning oxirgi uchdan biri",
-    "lastThirdBody": "Duo va tahajjud vaqti."
+    "lastThirdBody": "Duo va tahajjud vaqti.",
+    "check": "Azonni tekshirish",
+    "scheduledUntil": "Azon {{date}} gacha rejalashtirilgan",
+    "test": "Azonni 30 soniyadan keyin sinash",
+    "testSoon": "Ekranni qulflang va 30 soniya kuting",
+    "testTitle": "Azon sinovi",
+    "testBody": "Azon telefoningizda ishlayapti.",
+    "renewTitle": "Azon davom etishi uchun ilovani oching",
+    "renewBody": "Rejalashtirilgan azon vaqtlari tugamoqda. Yangilash uchun ilovani bir marta oching."
   },
   "athkarPrefs": {
     "title": "Zikr sozlamalari",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Madina mushafi",
     "viewShamarly": "Shamarli mushafi",
     "viewText": "Matn",
-    "pageFailed": "Mushaf sahifasini yuklab bo‘lmadi (birinchi marta internet kerak), shuning uchun oyatlar matn sifatida ko‘rsatildi."
+    "pageFailed": "Mushaf sahifasini yuklab bo‘lmadi (birinchi marta internet kerak), shuning uchun oyatlar matn sifatida ko‘rsatildi.",
+    "often": "Takrorlanadigan xatolar",
+    "times": "Marta: {{n}}",
+    "practise": "Shu oyatni o‘qish"
   },
   "ruqyah": {
     "title": "Shar'iy ruqya",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Audio",
-    "search": "Ibtihol, nashida va tilovat qidirish",
+    "search": "Barcha audioda qidirish: qori, munshid yoki yozuv",
     "searchReciters": "Qorilar roʻyxatidan qidirish",
     "quran": "Qurʼon",
     "qiraat": "Oʻn qiroat",
@@ -2002,7 +2059,12 @@
       "all": "Hammasini takrorlash",
       "one": "Bittasini takrorlash"
     },
-    "savedCount": "Bu telefonda: {{total}} tadan {{count}} ta"
+    "savedCount": "Bu telefonda: {{total}} tadan {{count}} ta",
+    "showAll": "Hammasini ko‘rsatish ({{n}})",
+    "artists": "Munshidlar va shayxlar",
+    "tracks": "Yozuvlar",
+    "all": "Hammasi",
+    "searchAll": "Barcha audioda qidirish"
   },
   "whatsNew": {
     "title": "Yangiliklar",
@@ -2013,7 +2075,16 @@
     "hadith": "Hadisni yolg‘iz yoki sharhi va darajasi bilan ulashing",
     "group": "Jamoaviy xatm: poralarni WhatsApp havolasi bilan oila va do‘stlarga taqsimlang",
     "similar": "O‘xshash oyatlar: oyatni bosib, o‘xshashlari va farqini ko‘ring",
-    "fullScreen": "Soat qatorisiz to‘liq ekranli mushaf"
+    "fullScreen": "Soat qatorisiz to‘liq ekranli mushaf",
+    "spoken": "Ovozli zikrlar: telefon vaqti-vaqti bilan zikr, juma kuni esa Payg‘ambarga ﷺ salavot aytadi",
+    "tap": "Varaqlash uchun mushaf sahifasining chetini bosing va u o‘ng yoki chap sahifa ekanini ko‘ring",
+    "home": "Yangi bosh sahifa: butun ilova bir joyda, siz tanlagan havolalar va kun namozlari",
+    "search": "Butun ilova uchun bitta, barcha audio uchun bitta qidiruv",
+    "calendar": "Namoz taqvimi: butun oyingiz, qoldirilganlari bir bosishda qazoga",
+    "family": "Oilam: farzandlaringizning namozi va yodlashini kuzating",
+    "drive": "Google Drive’ga avtomatik nusxa va yangi telefonga oson o‘tish",
+    "watch": "Ilova soatingizda (Wear OS): keyingi namoz, vaqtlar va tasbeh",
+    "wird": "Virdingiz namozlarga bo‘lingan, ro‘za va qazo hisobi hamda azon sinovi"
   },
   "groupKhatmah": {
     "title": "Jamoaviy xatm",
@@ -2051,5 +2122,78 @@
     "short": "O‘xshash",
     "hint": "Tanlangan oyatdan farqli so‘zlar rangli. Oyatni o‘z joyida ochish uchun bosing.",
     "none": "Bu oyatga lafzi yaqin oyat yo‘q."
+  },
+  "spoken": {
+    "title": "Ovozli zikrlar",
+    "intro": "Telefon ilova yopiq va ekran o‘chiq bo‘lsa ham vaqti-vaqti bilan qisqa zikrni ovoz chiqarib aytadi.",
+    "enable": "Zikrlarni ovozli aytish",
+    "every": "Har",
+    "minutes": "{{n}} daqiqa",
+    "hour": "Soat",
+    "twoHours": "2 soat",
+    "friday": "Juma kuni: har safar Payg‘ambarga ﷺ salavot",
+    "volume": "Ovoz balandligi",
+    "inexact": "Ilova yopiq bo‘lsa ham telefon zikrni o‘z vaqtida aytishi uchun aniq budilniklarga ruxsat bering. Aks holda u kechikishi yoki aytilmasligi mumkin.",
+    "which": "Zikrlar",
+    "listen": "Tinglash",
+    "fridayList": "Juma zikrlari",
+    "silentWhen": "Telefon ovozsiz, tebranish yoki bezovta qilmang rejimida, qo‘ng‘iroq paytida va boshqa ovoz ijro etilayotganda ham jim turadi.",
+    "noVoice": "Telefoningizda arabcha ovoz yo‘q. Uni matnni o‘qish sozlamalaridan o‘rnatib, shu yerga qayting.",
+    "voiceSettings": "Ovoz sozlamalarini ochish"
+  },
+  "find": {
+    "pages": "Ilova sahifalari",
+    "more": "Yana qidirish",
+    "inQuran": "Qur’onda “{{q}}”",
+    "inHadith": "Hadislarda “{{q}}”",
+    "inAudio": "Barcha audioda “{{q}}”"
+  },
+  "prayerLog": {
+    "title": "Namoz taqvimi",
+    "excused": "Bu kuni menga namoz farz emas",
+    "excusedHint": "Bu kun qoldirilgan hisoblanmaydi va ketma-ket kunlarni uzmaydi",
+    "kept": "Shu oyda o‘qilgan",
+    "hint": "Oyingizni ko‘rish uchun o‘qigan namozlaringizni shu yerda yoki bosh sahifada belgilang.",
+    "owe": "Belgilanmaganlarni qazo namozlarga qo‘shish: {{n}}",
+    "owed": "Qazo namozlarga qo‘shildi"
+  },
+  "family": {
+    "title": "Oilam",
+    "intro": "Farzandlaringizning namozi va yodlashini kuzating: telefoni yo‘q bola uchun shu yerda belgilang yoki u o‘z telefonidan yuborgan havolani oching.",
+    "name": "Farzand ismi",
+    "add": "Qo‘shish",
+    "send": "Natijamni yuborish",
+    "sendHint": "Ota-onasi kuzatadiganlar uchun: so‘nggi ikki haftadagi namoz va yodlashingiz havolasi. Uni faqat siz yuborgan kishi ko‘radi.",
+    "yourName": "Ismingiz",
+    "paste": "Kelgan havolani ochish",
+    "pasteHint": "Kelgan xabarni nusxalab, shu yerga joylang.",
+    "badLink": "Havola to‘liq emas. Qayta yuborishni so‘rang.",
+    "ownLink": "Bu sizning havolangiz: uni ota-onangizga yuboring.",
+    "linked": "O‘z telefonidan: {{date}}",
+    "remove": "{{name}}ni o‘chirish",
+    "weekOf": "{{name}}ning haftasi",
+    "weekPrayers": "Namozlar: 35 tadan {{n}} ta",
+    "weekAyat": "Yodlangan oyatlar: {{n}}",
+    "openLink": "Ilovada kuzatish uchun:",
+    "memorized": "Jami yodlangan: {{n}} oyat",
+    "hifz": "Yodlash",
+    "new": "Yangi yodlangan",
+    "review": "Takrorlash",
+    "ayat": "{{n}} oyat",
+    "from": "Oyatdan",
+    "to": "Oyatgacha",
+    "accept": "Bu havoladagi {{name}} haqidagi ma’lumot oilangizga qo‘shilsinmi? Faqat kim yuborganini bilsangiz rozi bo‘ling."
+  },
+  "fasting": {
+    "title": "Ro‘zam",
+    "owed": "Qazo qilinadigan Ramazon kunlari",
+    "less": "Bir kun kamaytirish",
+    "more": "Bir kun qo‘shish",
+    "ramadan": "Ramazon ro‘zasini tutdim",
+    "voluntary": "Nafl ro‘za",
+    "makeup": "Qazo ro‘za",
+    "missed": "Tutmadim (qazosi bor)",
+    "year": "Bu hijriy yildagi nafl ro‘zalar: {{n}}",
+    "hint": "Kunni tanlang va ro‘zasini belgilang. Ramazonda tutilmagan kun qazoga qo‘shiladi, qazo ro‘za esa bittasini kamaytiradi."
   }
 }

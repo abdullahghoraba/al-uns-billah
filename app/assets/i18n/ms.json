@@ -59,7 +59,16 @@
     "readKahf": "Baca Surah al-Kahfi",
     "sinceAthan": "Sejak azan {{prayer}}",
     "sinceSunrise": "Sejak syuruk",
-    "continueReading": "Sambung membaca"
+    "continueReading": "Sambung membaca",
+    "searchHint": "Cari surah, zikir, qari atau apa sahaja",
+    "quick": "Pintasan",
+    "myDay": "Hari saya",
+    "prayedOf": "{{n}} daripada 5 solat ditunaikan",
+    "allFeatures": "Semua dalam aplikasi",
+    "editShortcuts": "Pilih pintasan anda",
+    "shortcutsHint": "Ketik apa yang anda mahu di atas halaman utama: {{n}} daripada {{max}}",
+    "fullDays": "Hari penuh berturut-turut: {{n}}",
+    "lastWeek": "Solat tujuh hari lepas"
   },
   "category": {
     "start": "Mula membaca",
@@ -145,7 +154,8 @@
       "large": "Besar",
       "show": "Tunjukkan pembilang terapung",
       "hide": "Sembunyikan pembilang terapung"
-    }
+    },
+    "undo": "Buat asal kiraan terakhir"
   },
   "myAthkar": {
     "title": "Zikir Saya",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Kekalkan skrin menyala semasa membaca al-Quran",
     "continuous": "Bacaan berterusan",
     "continuousHint": "Mushaf memainkan setiap surah sebagai satu rakaman, seperti yang dibaca oleh syeikh, bukan ayat demi ayat (bagi qari yang mempunyainya). Mengulang ayat untuk hafazan kekal ayat demi ayat.",
-    "fullScreen": "Mushaf skrin penuh (sembunyikan bar jam)"
+    "fullScreen": "Mushaf skrin penuh (sembunyikan bar jam)",
+    "tapToTurn": "Ketik untuk menyelak halaman",
+    "tapToTurnHint": "Ketik tepi halaman mushaf: kiri untuk halaman seterusnya, kanan untuk sebelumnya. Bahagian tengah memaparkan alat.",
+    "photosCredit": "Ikon dan pemandangan: Google Gemini (AI) · Foto: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Versi sandaran ini tidak disokong.",
       "app": "Sandaran ini milik aplikasi lain.",
       "generic": "Operasi tidak dapat diselesaikan. Sila cuba lagi."
-    }
+    },
+    "auto": "Simpan automatik ke Google Drive",
+    "autoHint": "Pilih tempat dalam akaun anda sekali; kemudian semuanya disimpan setiap hari anda membuka aplikasi, termasuk bandar atau lokasi anggaran untuk waktu solat",
+    "saveNow": "Simpan sekarang",
+    "saved": "Terakhir disimpan: {{date}}",
+    "saveFailed": "Gagal menyimpan. Cuba lagi, atau hentikan dan pilih tempat lain.",
+    "stop": "Hentikan simpanan automatik",
+    "driveRestore": "Pulihkan dari Google Drive",
+    "driveRestoreHint": "Pada telefon baharu: pilih fail yang disimpan telefon lama",
+    "restoreWarning": "Kandungan fail akan menggantikan kandungan telefon ini.",
+    "moving": "Saya ada salinan dari telefon lain",
+    "offline": "Sediakan aplikasi untuk luar talian",
+    "offlineHint": "Memuat turun al-Quran, zikir dan tafsir yang disertakan, kira-kira {{mb}} MB",
+    "offlineReady": "Aplikasi sedia di luar talian",
+    "keepSaving": "Teruskan menyimpan setiap hari ke fail yang sama? Salinan baharu menggantikan kandungannya."
   },
   "onboarding": {
     "setup": "Bermula",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Kebenaran",
     "permissionsText": "Internet untuk bacaan dan radio yang anda mainkan, hadis (hadis hari ini dan yang anda buka atau cari) serta mushaf dan tafsir tambahan yang anda muat turun; paparan di atas aplikasi lain dan perkhidmatan latar depan (hanya jika anda mengaktifkan tindanan atau pembilang terapung); pemberitahuan untuk peringatan; mula semasa but untuk memulihkannya; getaran untuk mengira.",
     "locationTitle": "Lokasi",
-    "locationText": "Hanya jika anda memilih lokasi automatik untuk waktu solat: dibaca sekali, dibundarkan kepada kira-kira 1 km, disimpan pada peranti dan tidak pernah dikongsi. Anda boleh memilih bandar sebaliknya.",
+    "locationText": "Hanya jika anda memilih lokasi automatik untuk waktu solat: dibaca sekali, dibundarkan kepada kira-kira 1 km, disimpan pada peranti dan tidak pernah dikongsi. Anda boleh memilih bandar sebaliknya. Lokasi hanya keluar dari telefon dalam salinan yang anda simpan atau kongsi sendiri.",
     "backupTitle": "Sandaran",
     "backupText": "Eksport mencipta fail dan membuka helaian kongsi. Anda menentukan destinasinya; aplikasi tidak memuat naik apa-apa. Sumber dalam talian (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) hanya menerima permintaan fail atau hadis, tiada apa-apa tentang anda.",
     "mediaTitle": "Mikrofon dan kamera",
     "mediaText": "Hanya diminta apabila anda merakam tilawah di studio atau membaca kepada aplikasi untuk disemak. Penghapus hingar dan penyemak pintar berjalan pada telefon anda dan tidak memuat naik apa-apa. Jika anda memilih enjin \"Telefon\" untuk tasmik, suara anda dihantar ke perkhidmatan pengecaman pertuturan telefon (biasanya Google) mengikut dasar privasinya sendiri. Rakaman kekal dalam aplikasi sehingga anda kongsi, simpan atau padam.",
     "tajweedTitle": "Semakan tajwid",
-    "tajweedText": "Hanya jika anda memilih semakan baris atau tajwid dalam semakan hafazan: semasa anda membaca, audio setiap bahagian dan nombor ayatnya dihantar ke pelayan tajwid aplikasi sendiri (di Hugging Face) untuk disemak oleh model AI, kemudian dipadam; tidak disimpan dan tidak dikongsi dengan sesiapa."
+    "tajweedText": "Hanya jika anda memilih semakan baris atau tajwid dalam semakan hafazan: semasa anda membaca, audio setiap bahagian dan nombor ayatnya dihantar ke pelayan tajwid aplikasi sendiri (di Hugging Face) untuk disemak oleh model AI, kemudian dipadam; tidak disimpan dan tidak dikongsi dengan sesiapa.",
+    "syncTitle": "Salinan automatik, keluarga dan jam",
+    "syncText": "Salinan automatik hanya berfungsi jika anda menghidupkannya dan hanya ditulis ke fail yang dipilih, contohnya dalam Google Drive anda; aplikasi tidak melihat fail lain di situ. Pautan keluarga membawa datanya sendiri dan hanya sampai kepada orang yang anda hantar. Waktu solat hanya dihantar ke jam yang dipasangkan dengan telefon anda. Salinan mengandungi semua data anda, termasuk bandar atau lokasi anggaran untuk waktu solat."
   },
   "prayer": {
     "fajr": "Subuh",
@@ -493,7 +522,8 @@
     "athanSettings": "Tetapan azan",
     "notificationsHint": "Peringatan ini tiba sebagai pemberitahuan telefon pada waktunya. Matikan mana-mana suis untuk menghentikan pemberitahuan itu.",
     "afterFajr": "Selepas Subuh",
-    "fixedTime": "Masa tetap"
+    "fixedTime": "Masa tetap",
+    "places": "Tempat terdahulu"
   },
   "stats": {
     "title": "Statistik",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Yang dipaparkan dahulu apabila ayat disentuh",
     "orderActionsHint": "Seret setiap butang melalui pemegangnya untuk menyusunnya mengikut kehendak anda. {{n}} butang pertama terus dipaparkan apabila ayat disentuh; selebihnya dalam “Lagi”.",
     "orderActionsShownEnd": "Sehingga sini terus dipaparkan",
-    "orderActionsReset": "Pulihkan susunan asal"
+    "orderActionsReset": "Pulihkan susunan asal",
+    "rightPage": "Halaman kanan",
+    "leftPage": "Halaman kiri",
+    "rightShort": "Kanan",
+    "leftShort": "Kiri"
   },
   "quran": {
     "title": "Al-Quran",
@@ -689,7 +723,14 @@
     "waiting": "Menunggu kompas…",
     "noSensor": "Kompas masa nyata tidak tersedia. Gunakan rajah dengan Utara sebagai rujukan.",
     "calibrate": "Pegang telefon rata, jauh daripada magnet dan logam. Tentukur dengan gerakan angka 8.",
-    "loadFailed": "Lokasi simpanan anda tidak dapat dimuatkan."
+    "loadFailed": "Lokasi simpanan anda tidak dapat dimuatkan.",
+    "start": "Hidupkan kompas",
+    "turnRight": "Pusing {{degrees}}° ke kanan",
+    "turnLeft": "Pusing {{degrees}}° ke kiri",
+    "sun": "Kiblat dengan matahari",
+    "sunRight": "Hadap matahari, kemudian pusing {{degrees}}° ke kanan",
+    "sunLeft": "Hadap matahari, kemudian pusing {{degrees}}° ke kiri",
+    "sunFacing": "Kiblat kini searah matahari"
   },
   "hijri": {
     "label": "Tarikh Hijrah dan Masihi",
@@ -722,7 +763,9 @@
     "gold": "Emas",
     "red": "Merah",
     "purple": "Ungu",
-    "error": "Tanda anda tidak dapat disimpan atau dimuatkan. Sila cuba lagi."
+    "error": "Tanda anda tidak dapat disimpan atau dimuatkan. Sila cuba lagi.",
+    "search": "Cari dalam tanda dan nota anda",
+    "deleted": "Tanda dipadam"
   },
   "khatmah": {
     "title": "Khatam",
@@ -752,7 +795,10 @@
     "save": "Simpan",
     "cancel": "Batal",
     "error": "Pelan anda tidak dapat dimuatkan atau disimpan. Sila cuba lagi.",
-    "invalid": "Masukkan nombor halaman bulat (1–604) dan bilangan hari bulat positif. Tamatkan dahulu pelan yang aktif."
+    "invalid": "Masukkan nombor halaman bulat (1–604) dan bilangan hari bulat positif. Tamatkan dahulu pelan yang aktif.",
+    "byPrayer": "Dibahagi kepada lima solat",
+    "notStarted": "Bacaan belum dimulakan",
+    "partRead": "Sudah dibaca"
   },
   "tafsirLib": {
     "title": "Perpustakaan tafsir",
@@ -879,7 +925,15 @@
     "iftarTitle": "Waktu berbuka",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — Telah hilang dahaga, urat-urat telah basah dan pahala telah tetap, insya-Allah.",
     "lastThirdTitle": "Sepertiga malam terakhir",
-    "lastThirdBody": "Waktu untuk berdoa dan qiamullail."
+    "lastThirdBody": "Waktu untuk berdoa dan qiamullail.",
+    "check": "Semak azan",
+    "scheduledUntil": "Azan dijadualkan hingga {{date}}",
+    "test": "Cuba azan dalam 30 saat",
+    "testSoon": "Kunci skrin dan tunggu 30 saat",
+    "testTitle": "Ujian azan",
+    "testBody": "Azan berfungsi pada telefon anda.",
+    "renewTitle": "Buka aplikasi supaya azan berterusan",
+    "renewBody": "Jadual azan hampir tamat. Buka aplikasi sekali untuk memperbaharuinya."
   },
   "athkarPrefs": {
     "title": "Pilihan zikir",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Mushaf Madinah",
     "viewShamarly": "Mushaf Syamarli",
     "viewText": "Teks",
-    "pageFailed": "Halaman mushaf tidak dapat dimuatkan (perlukan internet kali pertama), jadi ayat dipaparkan sebagai teks."
+    "pageFailed": "Halaman mushaf tidak dapat dimuatkan (perlukan internet kali pertama), jadi ayat dipaparkan sebagai teks.",
+    "often": "Kesilapan berulang",
+    "times": "Kali: {{n}}",
+    "practise": "Baca ayat ini"
   },
   "ruqyah": {
     "title": "Ruqyah",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Audio",
-    "search": "Cari ibtihal, nasyid dan tilawah",
+    "search": "Cari dalam semua audio: qari, munsyid atau trek",
     "searchReciters": "Cari qari dalam senarai",
     "quran": "Al-Quran",
     "qiraat": "Qiraat sepuluh",
@@ -2002,7 +2059,12 @@
       "all": "Ulang semua",
       "one": "Ulang satu"
     },
-    "savedCount": "Pada telefon ini: {{count}} daripada {{total}}"
+    "savedCount": "Pada telefon ini: {{count}} daripada {{total}}",
+    "showAll": "Papar semua ({{n}})",
+    "artists": "Munsyid dan syeikh",
+    "tracks": "Trek",
+    "all": "Semua",
+    "searchAll": "Cari dalam semua audio"
   },
   "whatsNew": {
     "title": "Apa yang baharu",
@@ -2013,7 +2075,16 @@
     "hadith": "Kongsi hadis sahaja, atau dengan huraian dan darjatnya",
     "group": "Khatam berkumpulan: bahagikan juzuk kepada keluarga dan rakan melalui pautan WhatsApp",
     "similar": "Ayat serupa: ketik ayat untuk melihat yang serupa dan perbezaannya",
-    "fullScreen": "Mushaf skrin penuh tanpa bar jam"
+    "fullScreen": "Mushaf skrin penuh tanpa bar jam",
+    "spoken": "Zikir bersuara: telefon menyebut zikir dari semasa ke semasa, dan selawat ke atas Nabi ﷺ pada hari Jumaat",
+    "tap": "Ketik tepi halaman mushaf untuk menyelaknya, dan lihat sama ada halaman kanan atau kiri",
+    "home": "Halaman utama baharu: semua isi aplikasi di satu tempat, pintasan pilihan anda dan solat hari ini",
+    "search": "Satu carian untuk seluruh aplikasi, dan satu untuk semua audio",
+    "calendar": "Kalendar solat: sebulan penuh, dan yang tertinggal masuk qada dengan satu ketikan",
+    "family": "Keluarga saya: ikuti solat dan hafazan anak-anak",
+    "drive": "Salinan automatik ke Google Drive dan mudah berpindah telefon",
+    "watch": "Aplikasi pada jam anda (Wear OS): solat seterusnya, waktu solat dan tasbih",
+    "wird": "Wirid anda dibahagi kepada solat, rekod puasa dan qada, serta ujian azan"
   },
   "groupKhatmah": {
     "title": "Khatam berkumpulan",
@@ -2051,5 +2122,78 @@
     "short": "Serupa",
     "hint": "Perkataan yang berbeza daripada ayat pilihan diwarnakan. Ketik ayat untuk membukanya di tempatnya.",
     "none": "Tiada ayat yang hampir sama lafaznya."
+  },
+  "spoken": {
+    "title": "Zikir bersuara",
+    "intro": "Telefon menyebut zikir pendek dari semasa ke semasa, walaupun aplikasi ditutup dan skrin padam.",
+    "enable": "Sebut zikir dengan suara",
+    "every": "Setiap",
+    "minutes": "{{n}} minit",
+    "hour": "Jam",
+    "twoHours": "2 jam",
+    "friday": "Hari Jumaat: selawat ke atas Nabi ﷺ setiap kali",
+    "volume": "Kelantangan",
+    "inexact": "Benarkan penggera tepat supaya telefon menyebut zikir pada waktunya ketika aplikasi ditutup. Tanpanya, zikir mungkin lewat atau tidak kedengaran.",
+    "which": "Zikir",
+    "listen": "Dengar",
+    "fridayList": "Zikir hari Jumaat",
+    "silentWhen": "Ia juga senyap apabila telefon dalam mod senyap, getar atau jangan ganggu, semasa panggilan, dan semasa audio lain dimainkan.",
+    "noVoice": "Telefon anda tiada suara bahasa Arab. Pasang dalam tetapan teks ke pertuturan, kemudian kembali ke sini.",
+    "voiceSettings": "Buka tetapan suara"
+  },
+  "find": {
+    "pages": "Halaman aplikasi",
+    "more": "Cari lagi",
+    "inQuran": "“{{q}}” dalam al-Quran",
+    "inHadith": "“{{q}}” dalam hadis",
+    "inAudio": "“{{q}}” dalam semua audio"
+  },
+  "prayerLog": {
+    "title": "Kalendar solat",
+    "excused": "Tiada solat wajib bagi saya hari ini",
+    "excusedHint": "Hari ini tidak dikira tertinggal dan tidak memutuskan hari berturut-turut",
+    "kept": "Dijaga bulan ini",
+    "hint": "Tandakan solat yang ditunaikan, di sini atau di halaman utama, untuk melihat bulan anda.",
+    "owe": "Tambah yang tidak ditandakan ke solat tertinggal: {{n}}",
+    "owed": "Ditambah ke solat tertinggal"
+  },
+  "family": {
+    "title": "Keluarga saya",
+    "intro": "Ikuti solat dan hafazan anak-anak: tandakan di sini bagi anak tanpa telefon, atau buka pautan yang dihantar dari telefonnya.",
+    "name": "Nama anak",
+    "add": "Tambah",
+    "send": "Hantar perkembangan saya",
+    "sendHint": "Bagi yang diikuti ibu bapanya: pautan dengan solat dan hafazan anda dua minggu lepas. Hanya penerima yang anda hantar dapat melihatnya.",
+    "yourName": "Nama anda",
+    "paste": "Buka pautan yang diterima",
+    "pasteHint": "Salin mesej yang diterima dan tampal di sini.",
+    "badLink": "Pautan tidak lengkap. Minta dihantar semula.",
+    "ownLink": "Ini pautan anda sendiri: hantarkan kepada ibu bapa anda.",
+    "linked": "Dari telefonnya: {{date}}",
+    "remove": "Buang {{name}}",
+    "weekOf": "Minggu {{name}}",
+    "weekPrayers": "Solat: {{n}} daripada 35",
+    "weekAyat": "Ayat dihafaz: {{n}}",
+    "openLink": "Untuk mengikuti dalam aplikasi:",
+    "memorized": "Jumlah hafazan: {{n}} ayat",
+    "hifz": "Hafazan",
+    "new": "Hafazan baharu",
+    "review": "Ulang kaji",
+    "ayat": "{{n}} ayat",
+    "from": "Dari ayat",
+    "to": "Hingga ayat",
+    "accept": "Tambah kandungan pautan ini tentang {{name}} ke keluarga anda? Setuju hanya jika anda tahu siapa penghantarnya."
+  },
+  "fasting": {
+    "title": "Puasa saya",
+    "owed": "Hari Ramadan yang perlu diqada",
+    "less": "Kurang satu hari",
+    "more": "Tambah satu hari",
+    "ramadan": "Puasa Ramadan",
+    "voluntary": "Puasa sunat",
+    "makeup": "Puasa qada",
+    "missed": "Tidak berpuasa (perlu diqada)",
+    "year": "Puasa sunat tahun Hijrah ini: {{n}}",
+    "hint": "Pilih hari dan catat puasanya. Hari Ramadan yang tidak dipuasai ditambah kepada qada, dan puasa qada menguranginya."
   }
 }

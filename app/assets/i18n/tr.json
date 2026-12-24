@@ -59,7 +59,16 @@
     "readKahf": "Kehf suresini oku",
     "sinceAthan": "{{prayer}} ezanından beri",
     "sinceSunrise": "Güneş doğuşundan beri",
-    "continueReading": "Okumaya devam et"
+    "continueReading": "Okumaya devam et",
+    "searchHint": "Sure, zikir, kâri veya herhangi bir şey ara",
+    "quick": "Kısayollar",
+    "myDay": "Günüm",
+    "prayedOf": "5 namazdan {{n}} kılındı",
+    "allFeatures": "Uygulamadaki her şey",
+    "editShortcuts": "Kısayollarını seç",
+    "shortcutsHint": "Ana sayfanın üstünde istediklerine dokun: {{n}} / {{max}}",
+    "fullDays": "Üst üste tam gün: {{n}}",
+    "lastWeek": "Son yedi günün namazları"
   },
   "category": {
     "start": "Okumaya başla",
@@ -145,7 +154,8 @@
       "large": "Büyük",
       "show": "Yüzen sayacı göster",
       "hide": "Yüzen sayacı gizle"
-    }
+    },
+    "undo": "Son sayımı geri al"
   },
   "myAthkar": {
     "title": "Zikirlerim",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Kur’an okurken ekranı açık tut",
     "continuous": "Kesintisiz tilavet",
     "continuousHint": "Mushaf her sureyi, hocanın okuduğu gibi tek bir kayıt olarak çalar, ayet ayet değil (böyle kaydı olan kâriler için). Ezber için ayet tekrarı ayet ayet kalır.",
-    "fullScreen": "Tam ekran mushaf (saat çubuğunu gizle)"
+    "fullScreen": "Tam ekran mushaf (saat çubuğunu gizle)",
+    "tapToTurn": "Dokunarak sayfa çevirme",
+    "tapToTurnHint": "Mushaf sayfasının kenarına dokunun: sol kenar sonraki, sağ kenar önceki sayfa. Orta kısım araçları gösterir.",
+    "photosCredit": "Simgeler ve manzaralar: Google Gemini (AI) · Fotoğraflar: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Bu yedek sürümü desteklenmiyor.",
       "app": "Bu yedek başka bir uygulamaya ait.",
       "generic": "İşlem tamamlanamadı. Lütfen tekrar deneyin."
-    }
+    },
+    "auto": "Google Drive’a otomatik kaydet",
+    "autoHint": "Hesabında bir kez yer seç; sonra uygulamayı açtığın her gün her şey kaydedilir, namaz vakitleri için şehir veya yaklaşık konum dahil",
+    "saveNow": "Şimdi kaydet",
+    "saved": "Son kayıt: {{date}}",
+    "saveFailed": "Kaydedilemedi. Tekrar dene ya da durdurup başka bir yer seç.",
+    "stop": "Otomatik kaydı durdur",
+    "driveRestore": "Google Drive’dan geri yükle",
+    "driveRestoreHint": "Yeni telefonunda: eski telefonunun kaydettiği dosyayı seç",
+    "restoreWarning": "Dosyadakiler bu telefondakilerin yerini alacak.",
+    "moving": "Başka telefondan bir kopyam var",
+    "offline": "Uygulamayı çevrimdışı kullanıma hazırla",
+    "offlineHint": "Kur’an’ı, zikirleri ve içindeki tefsirleri indirir, yaklaşık {{mb}} MB",
+    "offlineReady": "Uygulama çevrimdışı hazır",
+    "keepSaving": "Bu telefon her gün aynı dosyaya kaydetmeyi sürdürsün mü? Yeni kopya içindekilerin yerini alır."
   },
   "onboarding": {
     "setup": "Başlarken",
@@ -387,13 +414,15 @@
     "permissionsTitle": "İzinler",
     "permissionsText": "İnternet: çaldığın tilavet ve radyo, hadisler (günün hadisi ve açtığın veya aradığın) ve indirdiğin ek mushaf ve tefsirler için; diğer uygulamaların üzerinde gösterme ve ön plan hizmeti (yalnızca kaplamayı veya yüzen sayacı açarsan); hatırlatmalar için bildirimler; bunları geri yüklemek için açılışta başlatma; sayma için titreşim.",
     "locationTitle": "Konum",
-    "locationText": "Yalnızca namaz vakitleri için otomatik konumu seçerseniz: bir kez okunur, yaklaşık 1 km'ye yuvarlanır, cihazda saklanır ve asla paylaşılmaz. Bunun yerine bir şehir seçebilirsiniz.",
+    "locationText": "Yalnızca namaz vakitleri için otomatik konumu seçerseniz: bir kez okunur, yaklaşık 1 km'ye yuvarlanır, cihazda saklanır ve asla paylaşılmaz. Bunun yerine bir şehir seçebilirsiniz. Telefondan yalnızca senin kaydettiğin veya paylaştığın kopyalarla çıkar.",
     "backupTitle": "Yedekler",
     "backupText": "Dışa aktarma bir dosya oluşturur ve paylaşım ekranını açar. Nereye gideceğine sen karar verirsin; uygulama hiçbir şey yüklemez. Çevrimiçi kaynaklar (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) yalnızca dosya veya hadis isteğini alır, senin hakkında hiçbir şey almaz.",
     "mediaTitle": "Mikrofon ve kamera",
     "mediaText": "Yalnızca stüdyoda tilavetinizi kaydederken veya kontrol için uygulamaya okurken istenir. Gürültü giderme ve akıllı düzeltici telefonunuzda çalışır ve hiçbir şey yüklemez. Tesmî için \"Telefon\" motorunu seçerseniz sesiniz, kendi gizlilik politikasına göre telefonunuzun konuşma tanıma hizmetine (genellikle Google) gider. Kayıtlar siz paylaşana, kaydedene veya silene kadar uygulamada kalır.",
     "tajweedTitle": "Tecvid kontrolü",
-    "tajweedText": "Yalnızca ezber kontrolünde hareke veya tecvid kontrolünü seçerseniz: okurken her bölümün sesi ve ayet numaraları, bir yapay zekâ modeli kontrol etsin diye uygulamanın kendi tecvid sunucusuna (Hugging Face üzerinde) gönderilir, sonra silinir; saklanmaz, kimseyle paylaşılmaz."
+    "tajweedText": "Yalnızca ezber kontrolünde hareke veya tecvid kontrolünü seçerseniz: okurken her bölümün sesi ve ayet numaraları, bir yapay zekâ modeli kontrol etsin diye uygulamanın kendi tecvid sunucusuna (Hugging Face üzerinde) gönderilir, sonra silinir; saklanmaz, kimseyle paylaşılmaz.",
+    "syncTitle": "Otomatik kayıt, aile ve saat",
+    "syncText": "Otomatik kayıt yalnızca sen açarsan çalışır ve yalnızca seçtiğin dosyaya yazar, örneğin kendi Google Drive’ında; uygulama oradaki başka dosyaları görmez. Aile bağlantısı verisini içinde taşır ve yalnızca gönderdiğin kişilere ulaşır. Namaz vakitleri yalnızca telefonuna bağlı saate gönderilir. Kopyada, namaz vakitleri için kullanılan şehir veya yaklaşık konum dahil bütün verilerin bulunur."
   },
   "prayer": {
     "fajr": "Sabah",
@@ -493,7 +522,8 @@
     "athanSettings": "Ezan ayarları",
     "notificationsHint": "Bu hatırlatıcılar vakitlerinde telefon bildirimi olarak gelir. O bildirimi durdurmak için anahtarı kapatın.",
     "afterFajr": "Sabah namazından sonra",
-    "fixedTime": "Sabit saat"
+    "fixedTime": "Sabit saat",
+    "places": "Önceki yerler"
   },
   "stats": {
     "title": "İstatistikler",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Ayete dokununca önce görünenler",
     "orderActionsHint": "Her düğmeyi tutamağından sürükleyerek istediğiniz sıraya koyun. İlk {{n}} düğme ayete dokununca hemen görünür, diğerleri “Daha fazla” altındadır.",
     "orderActionsShownEnd": "Buraya kadar hemen görünür",
-    "orderActionsReset": "Varsayılan sırayı geri yükle"
+    "orderActionsReset": "Varsayılan sırayı geri yükle",
+    "rightPage": "Sağ sayfa",
+    "leftPage": "Sol sayfa",
+    "rightShort": "Sağ",
+    "leftShort": "Sol"
   },
   "quran": {
     "title": "Kuran",
@@ -689,7 +723,14 @@
     "waiting": "Pusula bekleniyor…",
     "noSensor": "Anlık pusula kullanılamıyor. kuzeyi referans alarak şemayı kullanın.",
     "calibrate": "Telefonunuzu mıknatıs ve metalden uzakta düz tutun. 8 çizerek kalibre edin.",
-    "loadFailed": "Kayıtlı konumunuz yüklenemedi."
+    "loadFailed": "Kayıtlı konumunuz yüklenemedi.",
+    "start": "Pusulayı aç",
+    "turnRight": "{{degrees}}° sağa dön",
+    "turnLeft": "{{degrees}}° sola dön",
+    "sun": "Güneşe göre kıble",
+    "sunRight": "Güneşe dön, sonra {{degrees}}° sağa dön",
+    "sunLeft": "Güneşe dön, sonra {{degrees}}° sola dön",
+    "sunFacing": "Kıble şu an güneş yönünde"
   },
   "hijri": {
     "label": "Hicri ve miladi tarih",
@@ -722,7 +763,9 @@
     "gold": "Altın",
     "red": "Kırmızı",
     "purple": "Mor",
-    "error": "İşaretleriniz kaydedilemedi veya yüklenemedi. Lütfen tekrar deneyin."
+    "error": "İşaretleriniz kaydedilemedi veya yüklenemedi. Lütfen tekrar deneyin.",
+    "search": "İşaret ve notlarında ara",
+    "deleted": "İşaret silindi"
   },
   "khatmah": {
     "title": "Hatim",
@@ -752,7 +795,10 @@
     "save": "Kaydet",
     "cancel": "İptal",
     "error": "Planınız yüklenemedi veya kaydedilemedi. Lütfen tekrar deneyin.",
-    "invalid": "Tam sayı bir sayfa numarası (1–604) ve pozitif tam sayı bir gün sayısı girin. Önce etkin planı bitirin."
+    "invalid": "Tam sayı bir sayfa numarası (1–604) ve pozitif tam sayı bir gün sayısı girin. Önce etkin planı bitirin.",
+    "byPrayer": "Beş vakte bölünmüş",
+    "notStarted": "Okumaya henüz başlanmadı",
+    "partRead": "Okundu"
   },
   "tafsirLib": {
     "title": "Tefsir kütüphanesi",
@@ -879,7 +925,15 @@
     "iftarTitle": "İftar vakti",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — Susuzluk gitti, damarlar ıslandı ve inşallah ecir sabit oldu.",
     "lastThirdTitle": "Gecenin son üçte biri",
-    "lastThirdBody": "Dua ve gece namazı vakti."
+    "lastThirdBody": "Dua ve gece namazı vakti.",
+    "check": "Ezanı kontrol et",
+    "scheduledUntil": "Ezan {{date}} tarihine kadar kurulu",
+    "test": "Ezanı 30 saniye sonra dene",
+    "testSoon": "Ekranı kilitle ve 30 saniye bekle",
+    "testTitle": "Ezan denemesi",
+    "testBody": "Ezan telefonunda çalışıyor.",
+    "renewTitle": "Ezanın sürmesi için uygulamayı aç",
+    "renewBody": "Kurulu ezan vakitleri bitmek üzere. Yenilemek için uygulamayı bir kez aç."
   },
   "athkarPrefs": {
     "title": "Zikir seçenekleri",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Medine Mushafı",
     "viewShamarly": "Şemerli Mushafı",
     "viewText": "Metin",
-    "pageFailed": "Mushaf sayfası yüklenemedi (ilk seferde internet gerekir); âyetler metin olarak gösteriliyor."
+    "pageFailed": "Mushaf sayfası yüklenemedi (ilk seferde internet gerekir); âyetler metin olarak gösteriliyor.",
+    "often": "Tekrarlanan hatalar",
+    "times": "Kez: {{n}}",
+    "practise": "Bu ayeti oku"
   },
   "ruqyah": {
     "title": "Rukye",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Sesli",
-    "search": "İbtihal, ilahi ve tilavet ara",
+    "search": "Tüm seslerde ara: kâri, münşid veya parça",
     "searchReciters": "Kâri listesinde ara",
     "quran": "Kur’an-ı Kerim",
     "qiraat": "On kıraat",
@@ -2002,7 +2059,12 @@
       "all": "Tümünü tekrarla",
       "one": "Birini tekrarla"
     },
-    "savedCount": "Bu telefonda: {{count}} / {{total}}"
+    "savedCount": "Bu telefonda: {{count}} / {{total}}",
+    "showAll": "Tümünü göster ({{n}})",
+    "artists": "Sanatçılar ve şeyhler",
+    "tracks": "Parçalar",
+    "all": "Tümü",
+    "searchAll": "Tüm seslerde ara"
   },
   "whatsNew": {
     "title": "Yenilikler",
@@ -2013,7 +2075,16 @@
     "hadith": "Hadisi tek başına ya da şerhi ve derecesiyle paylaşın",
     "group": "Toplu hatim: cüzleri aile ve arkadaşlarla WhatsApp bağlantısıyla paylaşın",
     "similar": "Benzer ayetler: bir ayete dokunup benzerlerini ve farklarını görün",
-    "fullScreen": "Saat çubuğu olmadan tam ekran mushaf"
+    "fullScreen": "Saat çubuğu olmadan tam ekran mushaf",
+    "spoken": "Sesli zikirler: telefon belirli aralıklarla zikir, cuma günü de Peygamber’e ﷺ salavat söyler",
+    "tap": "Mushaf sayfasını çevirmek için kenarına dokunun ve sağ mı sol sayfa mı olduğunu görün",
+    "home": "Yeni ana sayfa: uygulamadaki her şey bir arada, seçtiğin kısayollar ve günün namazları",
+    "search": "Tüm uygulama için tek arama, tüm sesler için tek arama",
+    "calendar": "Namaz takvimi: bütün ayın, kaçırdıkların tek dokunuşla kazaya",
+    "family": "Ailem: çocuklarının namazını ve ezberini takip et",
+    "drive": "Google Drive’a otomatik kayıt ve yeni telefona kolay geçiş",
+    "watch": "Uygulama saatinde (Wear OS): sıradaki namaz, vakitler ve tesbih",
+    "wird": "Virdin vakitlere bölünmüş, oruç ve kaza kaydı, ezan denemesi"
   },
   "groupKhatmah": {
     "title": "Toplu hatim",
@@ -2051,5 +2122,78 @@
     "short": "Benzerler",
     "hint": "Seçtiğiniz ayetten farklı kelimeler renklidir. Bir ayeti yerinde açmak için dokunun.",
     "none": "Bu ayete yakın lafızda ayet yok."
+  },
+  "spoken": {
+    "title": "Sesli zikirler",
+    "intro": "Telefon, uygulama kapalı ve ekran sönük olsa bile belirli aralıklarla kısa bir zikri sesli söyler.",
+    "enable": "Zikirleri sesli söyle",
+    "every": "Her",
+    "minutes": "{{n}} dakika",
+    "hour": "Saat",
+    "twoHours": "2 saat",
+    "friday": "Cuma günü: her seferinde Peygamber’e ﷺ salavat",
+    "volume": "Ses düzeyi",
+    "inexact": "Uygulama kapalıyken zikrin zamanında söylenmesi için kesin alarmlara izin verin. İzin olmazsa gecikebilir veya hiç söylenmeyebilir.",
+    "which": "Zikirler",
+    "listen": "Dinle",
+    "fridayList": "Cuma zikirleri",
+    "silentWhen": "Telefon sessizde, titreşimde veya rahatsız etme modundayken, görüşme sırasında ve başka ses çalarken de susar.",
+    "noVoice": "Telefonunuzda Arapça ses yok. Metin okuma ayarlarından yükleyip buraya dönün.",
+    "voiceSettings": "Ses ayarlarını aç"
+  },
+  "find": {
+    "pages": "Uygulama sayfaları",
+    "more": "Daha fazla ara",
+    "inQuran": "Kur’an’da “{{q}}”",
+    "inHadith": "Hadislerde “{{q}}”",
+    "inAudio": "Tüm seslerde “{{q}}”"
+  },
+  "prayerLog": {
+    "title": "Namaz takvimi",
+    "excused": "Bu gün bana namaz farz değil",
+    "excusedHint": "Gün kaçırılmış sayılmaz ve üst üste günlerini bozmaz",
+    "kept": "Bu ay kıldıkların",
+    "hint": "Ayını görmek için kıldığın namazları burada veya ana sayfada işaretle.",
+    "owe": "İşaretlenmeyenleri kaza namazlarına ekle: {{n}}",
+    "owed": "Kaza namazlarına eklendi"
+  },
+  "family": {
+    "title": "Ailem",
+    "intro": "Çocuklarının namazını ve ezberini takip et: telefonu olmayan için burada işaretle ya da kendi telefonundan gönderdiği bağlantıyı aç.",
+    "name": "Çocuğun adı",
+    "add": "Ekle",
+    "send": "Durumumu gönder",
+    "sendHint": "Anne babası takip edenler için: son iki haftanın namaz ve ezberini içeren bir bağlantı. Yalnızca gönderdiğin kişiler görür.",
+    "yourName": "Adın",
+    "paste": "Gelen bağlantıyı aç",
+    "pasteHint": "Gelen mesajı kopyalayıp buraya yapıştır.",
+    "badLink": "Bağlantı eksik. Tekrar gönderilmesini iste.",
+    "ownLink": "Bu senin kendi bağlantın: anne babana gönder.",
+    "linked": "Kendi telefonundan: {{date}}",
+    "remove": "Kaldır: {{name}}",
+    "weekOf": "{{name}} – haftalık durum",
+    "weekPrayers": "Namaz: 35 üzerinden {{n}}",
+    "weekAyat": "Ezberlenen ayet: {{n}}",
+    "openLink": "Uygulamada takip etmek için:",
+    "memorized": "Toplam ezber: {{n}} ayet",
+    "hifz": "Ezber",
+    "new": "Yeni ezber",
+    "review": "Tekrar",
+    "ayat": "{{n}} ayet",
+    "from": "Başlangıç ayeti",
+    "to": "Bitiş ayeti",
+    "accept": "Bu bağlantının {{name}} hakkında söyledikleri ailene eklensin mi? Yalnızca kimin gönderdiğini biliyorsan kabul et."
+  },
+  "fasting": {
+    "title": "Orucum",
+    "owed": "Kaza edilecek Ramazan günleri",
+    "less": "Bir gün azalt",
+    "more": "Bir gün ekle",
+    "ramadan": "Ramazan orucu tuttum",
+    "voluntary": "Nafile oruç",
+    "makeup": "Kaza orucu",
+    "missed": "Tutmadım (kaza edilecek)",
+    "year": "Bu hicri yıldaki nafile oruçlar: {{n}}",
+    "hint": "Bir gün seç ve orucunu kaydet. Ramazan’da tutmadığın gün kazaya eklenir, kaza orucu bir gün düşürür."
   }
 }

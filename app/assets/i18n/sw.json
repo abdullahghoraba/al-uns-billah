@@ -59,7 +59,16 @@
     "readKahf": "Soma Surat al-Kahf",
     "sinceAthan": "Tangu adhana ya {{prayer}}",
     "sinceSunrise": "Tangu macheo",
-    "continueReading": "Endelea kusoma"
+    "continueReading": "Endelea kusoma",
+    "searchHint": "Tafuta sura, dhikri, msomaji au chochote",
+    "quick": "Njia za mkato",
+    "myDay": "Siku yangu",
+    "prayedOf": "Sala {{n}} kati ya 5 zimeswaliwa",
+    "allFeatures": "Kila kitu katika programu",
+    "editShortcuts": "Chagua njia zako za mkato",
+    "shortcutsHint": "Gusa unachotaka juu ya ukurasa wa nyumbani: {{n}} kati ya {{max}}",
+    "fullDays": "Siku kamili mfululizo: {{n}}",
+    "lastWeek": "Sala za siku saba zilizopita"
   },
   "category": {
     "start": "Anza kusoma",
@@ -145,7 +154,8 @@
       "large": "Kikubwa",
       "show": "Onyesha kihesabu kinachoelea",
       "hide": "Ficha kihesabu kinachoelea"
-    }
+    },
+    "undo": "Tengua hesabu ya mwisho"
   },
   "myAthkar": {
     "title": "Adhkari zangu",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Weka skrini iwake unaposoma Qur’ani",
     "continuous": "Kisomo mfululizo",
     "continuousHint": "Msahafu hucheza kila sura kama rekodi moja, kama sheikh alivyoisoma, si aya baada ya aya (kwa wasomaji walio nayo). Kurudia aya ili kuhifadhi hubaki aya kwa aya.",
-    "fullScreen": "Msahafu skrini nzima (ficha upau wa saa)"
+    "fullScreen": "Msahafu skrini nzima (ficha upau wa saa)",
+    "tapToTurn": "Gusa kugeuza ukurasa",
+    "tapToTurnHint": "Gusa ukingo wa ukurasa wa msahafu: kushoto kwa ukurasa unaofuata, kulia kwa uliotangulia. Katikati huonyesha zana.",
+    "photosCredit": "Aikoni na mandhari: Google Gemini (AI) · Picha: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Toleo hili la nakala rudufu halitumiki.",
       "app": "Nakala rudufu hii ni ya programu nyingine.",
       "generic": "Kitendo hakikuweza kukamilika. Tafadhali jaribu tena."
-    }
+    },
+    "auto": "Hifadhi kiotomatiki kwenye Google Drive",
+    "autoHint": "Chagua mahali katika akaunti yako mara moja; kisha kila kitu huhifadhiwa kila siku unapofungua programu, pamoja na mji au eneo la makadirio la nyakati za sala",
+    "saveNow": "Hifadhi sasa",
+    "saved": "Ilihifadhiwa mwisho: {{date}}",
+    "saveFailed": "Haikuhifadhiwa. Jaribu tena, au isimamishe na uchague mahali pengine.",
+    "stop": "Simamisha kuhifadhi kiotomatiki",
+    "driveRestore": "Rejesha kutoka Google Drive",
+    "driveRestoreHint": "Kwenye simu mpya: chagua faili iliyohifadhiwa na simu ya zamani",
+    "restoreWarning": "Yaliyomo kwenye faili yatachukua nafasi ya yaliyo kwenye simu hii.",
+    "moving": "Nina nakala kutoka simu nyingine",
+    "offline": "Andaa programu bila intaneti",
+    "offlineHint": "Hupakua Qurani, adhkari na tafsiri zilizomo, takriban MB {{mb}}",
+    "offlineReady": "Programu iko tayari bila intaneti",
+    "keepSaving": "Simu hii iendelee kuhifadhi kila siku kwenye faili hiyo hiyo? Nakala mpya itachukua nafasi ya yaliyomo."
   },
   "onboarding": {
     "setup": "Kuanza",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Ruhusa",
     "permissionsText": "Mtandao kwa visomo na redio unazocheza, hadithi (hadithi ya leo na unazofungua au kutafuta) na misahafu na tafsiri za ziada unazopakua; kuonyesha juu ya programu nyingine na huduma ya mbele (ukiwasha kadi au kihesabu kinachoelea tu); arifa za vikumbusho; kuanza wakati wa kuwasha ili kuvirejesha; mtetemo wa kuhesabu.",
     "locationTitle": "Eneo",
-    "locationText": "Ukichagua eneo la kiotomatiki kwa nyakati za swala tu: husomwa mara moja, hukadiriwa hadi takriban kilomita 1, huhifadhiwa kwenye kifaa na haishirikiwi kamwe. Unaweza kuchagua mji badala yake.",
+    "locationText": "Ukichagua eneo la kiotomatiki kwa nyakati za swala tu: husomwa mara moja, hukadiriwa hadi takriban kilomita 1, huhifadhiwa kwenye kifaa na haishirikiwi kamwe. Unaweza kuchagua mji badala yake. Hutoka kwenye simu tu ndani ya nakala unazohifadhi au kushiriki mwenyewe.",
     "backupTitle": "Nakala rudufu",
     "backupText": "Kuhamisha huunda faili na kufungua menyu ya kushiriki. Wewe unaamua inakokwenda; programu haipakii chochote. Vyanzo vya mtandaoni (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) hupokea ombi la faili au hadithi tu, si chochote kukuhusu.",
     "mediaTitle": "Maikrofoni na kamera",
     "mediaText": "Huombwa tu unaporekodi kisomo chako studioni au unaposomea programu ikusahihishe. Kuondoa kelele na kisahihishaji mahiri hufanyika kwenye simu yako na havipakii chochote. Ukichagua injini ya \"Simu\" kwa tasmii, sauti yako huenda kwenye huduma ya kutambua usemi ya simu (kwa kawaida Google) chini ya sera yake ya faragha. Rekodi hubaki kwenye programu hadi uzishiriki, uzihifadhi au uzifute.",
     "tajweedTitle": "Kukagua tajwidi",
-    "tajweedText": "Ikiwa tu utachagua kukagua harakati au tajwidi kwenye tasmi‘: unaposoma, sauti ya kila sehemu na nambari za aya zake hutumwa kwa seva ya tajwidi ya programu yenyewe (kwenye Hugging Face) ili mfumo wa AI uikague, kisha hufutwa; haihifadhiwi wala kushirikiwa na mtu yeyote."
+    "tajweedText": "Ikiwa tu utachagua kukagua harakati au tajwidi kwenye tasmi‘: unaposoma, sauti ya kila sehemu na nambari za aya zake hutumwa kwa seva ya tajwidi ya programu yenyewe (kwenye Hugging Face) ili mfumo wa AI uikague, kisha hufutwa; haihifadhiwi wala kushirikiwa na mtu yeyote.",
+    "syncTitle": "Nakala ya kiotomatiki, familia na saa",
+    "syncText": "Nakala ya kiotomatiki hufanya kazi ukiiwasha tu, na huandikwa tu kwenye faili uliyochagua, kwa mfano katika Google Drive yako; programu haioni faili nyingine huko. Kiungo cha familia hubeba data yake ndani na hufika tu kwa unayemtumia. Nyakati za sala hutumwa tu kwa saa iliyounganishwa na simu yako. Nakala ina data yako yote, pamoja na mji au eneo la makadirio la nyakati za sala."
   },
   "prayer": {
     "fajr": "Alfajiri",
@@ -493,7 +522,8 @@
     "athanSettings": "Mipangilio ya adhana",
     "notificationsHint": "Vikumbusho hivi huja kama arifa za simu kwa wakati wake. Zima swichi yoyote ili kusimamisha arifa hiyo.",
     "afterFajr": "Baada ya Alfajiri",
-    "fixedTime": "Wakati maalum"
+    "fixedTime": "Wakati maalum",
+    "places": "Maeneo ya awali"
   },
   "stats": {
     "title": "Takwimu",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Kinachoonekana kwanza unapogusa aya",
     "orderActionsHint": "Buruta kila kitufe kwa mshiko wake kuvipanga upendavyo. Vitufe {{n}} vya kwanza vinaonekana mara moja ukigusa aya; vingine viko kwenye «Zaidi».",
     "orderActionsShownEnd": "Hadi hapa vinaonekana mara moja",
-    "orderActionsReset": "Rejesha mpangilio wa awali"
+    "orderActionsReset": "Rejesha mpangilio wa awali",
+    "rightPage": "Ukurasa wa kulia",
+    "leftPage": "Ukurasa wa kushoto",
+    "rightShort": "Kulia",
+    "leftShort": "Kushoto"
   },
   "quran": {
     "title": "Kurani",
@@ -689,7 +723,14 @@
     "waiting": "Inasubiri dira…",
     "noSensor": "Dira ya wakati halisi haipatikani. Tumia mchoro ukitumia Kaskazini kama rejea.",
     "calibrate": "Shikilia simu sawasawa, mbali na sumaku na chuma. Rekebisha kwa kuizungusha kama namba 8.",
-    "loadFailed": "Eneo lako lililohifadhiwa halikuweza kupakiwa."
+    "loadFailed": "Eneo lako lililohifadhiwa halikuweza kupakiwa.",
+    "start": "Washa dira",
+    "turnRight": "Geuka kulia {{degrees}}°",
+    "turnLeft": "Geuka kushoto {{degrees}}°",
+    "sun": "Kibla kwa jua",
+    "sunRight": "Lielekee jua, kisha geuka {{degrees}}° kulia",
+    "sunLeft": "Lielekee jua, kisha geuka {{degrees}}° kushoto",
+    "sunFacing": "Kibla sasa iko upande wa jua"
   },
   "hijri": {
     "label": "Tarehe ya Hijria na ya Kizungu",
@@ -722,7 +763,9 @@
     "gold": "Dhahabu",
     "red": "Nyekundu",
     "purple": "Zambarau",
-    "error": "Alama zako hazikuweza kuhifadhiwa au kupakiwa. Tafadhali jaribu tena."
+    "error": "Alama zako hazikuweza kuhifadhiwa au kupakiwa. Tafadhali jaribu tena.",
+    "search": "Tafuta kwenye alama na maelezo yako",
+    "deleted": "Alama imefutwa"
   },
   "khatmah": {
     "title": "Khitma",
@@ -752,7 +795,10 @@
     "save": "Hifadhi",
     "cancel": "Ghairi",
     "error": "Mpango wako haukuweza kupakiwa au kuhifadhiwa. Tafadhali jaribu tena.",
-    "invalid": "Andika namba kamili ya ukurasa (1–604) na idadi kamili chanya ya siku. Maliza kwanza mpango unaoendelea."
+    "invalid": "Andika namba kamili ya ukurasa (1–604) na idadi kamili chanya ya siku. Maliza kwanza mpango unaoendelea.",
+    "byPrayer": "Imegawanywa kwa sala tano",
+    "notStarted": "Usomaji haujaanza",
+    "partRead": "Imesomwa"
   },
   "tafsirLib": {
     "title": "Maktaba ya tafsiri",
@@ -879,7 +925,15 @@
     "iftarTitle": "Wakati wa kufuturu",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — Kiu imeondoka, mishipa imelowa na ujira umethibiti, Allah akipenda.",
     "lastThirdTitle": "Theluthi ya mwisho ya usiku",
-    "lastThirdBody": "Wakati wa dua na swala ya usiku."
+    "lastThirdBody": "Wakati wa dua na swala ya usiku.",
+    "check": "Kagua adhana",
+    "scheduledUntil": "Adhana imepangwa hadi {{date}}",
+    "test": "Jaribu adhana baada ya sekunde 30",
+    "testSoon": "Funga skrini na usubiri sekunde 30",
+    "testTitle": "Jaribio la adhana",
+    "testBody": "Adhana inafanya kazi kwenye simu yako.",
+    "renewTitle": "Fungua programu ili adhana iendelee",
+    "renewBody": "Nyakati za adhana zilizopangwa zinakaribia kuisha. Fungua programu mara moja kuzisasisha."
   },
   "athkarPrefs": {
     "title": "Chaguo za adhkari",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Msahafu wa Madina",
     "viewShamarly": "Msahafu wa Shamarly",
     "viewText": "Maandishi",
-    "pageFailed": "Ukurasa wa msahafu haukuweza kupakiwa (unahitaji intaneti mara ya kwanza), kwa hiyo aya zinaonyeshwa kama maandishi."
+    "pageFailed": "Ukurasa wa msahafu haukuweza kupakiwa (unahitaji intaneti mara ya kwanza), kwa hiyo aya zinaonyeshwa kama maandishi.",
+    "often": "Makosa yanayojirudia",
+    "times": "Mara: {{n}}",
+    "practise": "Soma aya hii"
   },
   "ruqyah": {
     "title": "Ruqya ya kisheria",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Sauti",
-    "search": "Tafuta ibtihal, nashidi na qiraa",
+    "search": "Tafuta katika sauti zote: msomaji, munshid au wimbo",
     "searchReciters": "Tafuta msomaji kwenye orodha",
     "quran": "Qur’ani",
     "qiraat": "Qiraa kumi",
@@ -2002,7 +2059,12 @@
       "all": "Rudia zote",
       "one": "Rudia moja"
     },
-    "savedCount": "Kwenye simu hii: {{count}} kati ya {{total}}"
+    "savedCount": "Kwenye simu hii: {{count}} kati ya {{total}}",
+    "showAll": "Onyesha zote ({{n}})",
+    "artists": "Wasanii na masheikh",
+    "tracks": "Sauti",
+    "all": "Zote",
+    "searchAll": "Tafuta katika sauti zote"
   },
   "whatsNew": {
     "title": "Mambo mapya",
@@ -2013,7 +2075,16 @@
     "hadith": "Shiriki hadithi pekee, au pamoja na maelezo na daraja lake",
     "group": "Khatma ya kikundi: gawa juzuu kwa familia na marafiki kwa kiungo cha WhatsApp",
     "similar": "Aya zinazofanana: gusa aya uone zinazofanana nayo na tofauti zake",
-    "fullScreen": "Msahafu skrini nzima bila upau wa saa"
+    "fullScreen": "Msahafu skrini nzima bila upau wa saa",
+    "spoken": "Adhkari kwa sauti: simu husema dhikri mara kwa mara, na kumswalia Mtume ﷺ siku ya Ijumaa",
+    "tap": "Gusa ukingo wa ukurasa wa msahafu kuugeuza, na uone kama ni wa kulia au wa kushoto",
+    "home": "Ukurasa mpya wa nyumbani: programu nzima mahali pamoja, njia zako za mkato na sala za leo",
+    "search": "Utafutaji mmoja kwa programu nzima, na mmoja kwa sauti zote",
+    "calendar": "Kalenda ya sala: mwezi wako mzima, na ulizokosa huongezwa kwenye kulipa kwa mguso mmoja",
+    "family": "Familia yangu: fuatilia sala na hifdhi ya watoto wako",
+    "drive": "Nakala ya kiotomatiki kwenye Google Drive na kuhamia simu mpya kwa urahisi",
+    "watch": "Programu kwenye saa yako (Wear OS): sala ijayo, nyakati na tasbihi",
+    "wird": "Wirdi yako imegawanywa kwa sala, kumbukumbu ya funga na za kulipa, na jaribio la adhana"
   },
   "groupKhatmah": {
     "title": "Khatma ya kikundi",
@@ -2051,5 +2122,78 @@
     "short": "Zinazofanana",
     "hint": "Maneno yanayotofautiana na aya uliyochagua yana rangi. Gusa aya ili kuifungua mahali pake.",
     "none": "Hakuna aya yenye maneno yanayokaribiana na hii."
+  },
+  "spoken": {
+    "title": "Adhkari kwa sauti",
+    "intro": "Simu husema dhikri fupi kwa sauti mara kwa mara, hata programu ikiwa imefungwa na skrini imezimwa.",
+    "enable": "Sema adhkari kwa sauti",
+    "every": "Kila",
+    "minutes": "Dakika {{n}}",
+    "hour": "Saa",
+    "twoHours": "Saa 2",
+    "friday": "Siku ya Ijumaa: kumswalia Mtume ﷺ kila mara",
+    "volume": "Sauti",
+    "inexact": "Ruhusu kengele za wakati kamili ili simu iseme dhikri kwa wakati programu ikiwa imefungwa. Bila hizo inaweza kuchelewa au isisikike.",
+    "which": "Adhkari",
+    "listen": "Sikiliza",
+    "fridayList": "Adhkari za Ijumaa",
+    "silentWhen": "Pia hunyamaza simu ikiwa kimya, mtetemo au usinisumbue, wakati wa simu, na sauti nyingine inapocheza.",
+    "noVoice": "Simu yako haina sauti ya Kiarabu. Isakinishe katika mipangilio ya maandishi kuwa usemi, kisha urudi hapa.",
+    "voiceSettings": "Fungua mipangilio ya sauti"
+  },
+  "find": {
+    "pages": "Kurasa za programu",
+    "more": "Tafuta zaidi",
+    "inQuran": "“{{q}}” katika Qurani",
+    "inHadith": "“{{q}}” katika hadithi",
+    "inAudio": "“{{q}}” katika sauti zote"
+  },
+  "prayerLog": {
+    "title": "Kalenda ya sala",
+    "excused": "Hakuna sala inayonilazimu siku hii",
+    "excusedHint": "Siku haihesabiwi kuwa imekosekana wala haikatizi siku zako mfululizo",
+    "kept": "Ulizotimiza mwezi huu",
+    "hint": "Weka alama kwenye sala ulizoswali, hapa au ukurasa wa nyumbani, uone mwezi wako.",
+    "owe": "Ongeza zisizo na alama kwenye sala za kulipa: {{n}}",
+    "owed": "Zimeongezwa kwenye sala za kulipa"
+  },
+  "family": {
+    "title": "Familia yangu",
+    "intro": "Fuatilia sala na hifdhi ya watoto wako: weka alama hapa kwa asiye na simu, au fungua kiungo anachotuma kutoka simu yake.",
+    "name": "Jina la mtoto",
+    "add": "Ongeza",
+    "send": "Tuma maendeleo yangu",
+    "sendHint": "Kwa wanaofuatiliwa na wazazi wao: kiungo chenye sala na hifdhi yako ya wiki mbili zilizopita. Ni unayemtumia tu ndiye atakayekiona.",
+    "yourName": "Jina lako",
+    "paste": "Fungua kiungo nilichopokea",
+    "pasteHint": "Nakili ujumbe uliopokea na uubandike hapa.",
+    "badLink": "Kiungo hakijakamilika. Omba kitumwe tena.",
+    "ownLink": "Hiki ni kiungo chako mwenyewe: watumie wazazi wako.",
+    "linked": "Kutoka simu yake: {{date}}",
+    "remove": "Ondoa {{name}}",
+    "weekOf": "Wiki ya {{name}}",
+    "weekPrayers": "Sala: {{n}} kati ya 35",
+    "weekAyat": "Aya zilizohifadhiwa: {{n}}",
+    "openLink": "Kufuatilia katika programu:",
+    "memorized": "Jumla ya hifdhi: aya {{n}}",
+    "hifz": "Hifdhi",
+    "new": "Hifdhi mpya",
+    "review": "Marudio",
+    "ayat": "Aya {{n}}",
+    "from": "Kuanzia aya",
+    "to": "Hadi aya",
+    "accept": "Uongeze yaliyomo kwenye kiungo hiki kuhusu {{name}} kwa familia yako? Kubali tu ikiwa unamjua aliyekituma."
+  },
+  "fasting": {
+    "title": "Funga yangu",
+    "owed": "Siku za Ramadhani za kulipa",
+    "less": "Punguza siku moja",
+    "more": "Ongeza siku moja",
+    "ramadan": "Nilifunga Ramadhani",
+    "voluntary": "Funga ya sunna",
+    "makeup": "Funga ya kulipa",
+    "missed": "Sikufunga (ya kulipa)",
+    "year": "Funga za sunna mwaka huu wa Hijria: {{n}}",
+    "hint": "Chagua siku na uandike funga yake. Siku ya Ramadhani ambayo hukufunga huongezwa kwenye za kulipa, na funga ya kulipa hupunguza moja."
   }
 }

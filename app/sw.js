@@ -18,6 +18,8 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin || req.headers.has('range')) return;
+  // Asked for as it is now (offline.json and the files it lists): never a saved one.
+  if (req.cache === 'no-cache' || req.cache === 'reload' || req.cache === 'no-store') return;
   if (req.mode === 'navigate') {
     e.respondWith(
       fetch(req).then((res) => {

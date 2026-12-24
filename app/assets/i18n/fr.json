@@ -59,7 +59,16 @@
     "readKahf": "Lire la sourate al-Kahf",
     "sinceAthan": "Depuis l'adhan de {{prayer}}",
     "sinceSunrise": "Depuis le lever du soleil",
-    "continueReading": "Continuer la lecture"
+    "continueReading": "Continuer la lecture",
+    "searchHint": "Chercher une sourate, un dhikr, un récitateur…",
+    "quick": "Raccourcis",
+    "myDay": "Ma journée",
+    "prayedOf": "{{n}} prières sur 5 accomplies",
+    "allFeatures": "Toute l’application",
+    "editShortcuts": "Choisir vos raccourcis",
+    "shortcutsHint": "Touchez ce que vous voulez en haut de l’accueil : {{n}} sur {{max}}",
+    "fullDays": "Jours complets d’affilée : {{n}}",
+    "lastWeek": "Prières des sept derniers jours"
   },
   "category": {
     "start": "Commencer la lecture",
@@ -145,7 +154,8 @@
       "large": "Grande",
       "show": "Afficher le compteur flottant",
       "hide": "Masquer le compteur flottant"
-    }
+    },
+    "undo": "Annuler le dernier compte"
   },
   "myAthkar": {
     "title": "Mes adhkar",
@@ -234,7 +244,10 @@
     "keepScreenOn": "Garder l’écran allumé pendant la lecture du Coran",
     "continuous": "Récitation continue",
     "continuousHint": "Le mushaf joue chaque sourate comme un seul enregistrement, tel que le cheikh l’a récitée, et non verset après verset (pour les récitateurs qui en ont un). La répétition d’un verset pour la mémorisation reste verset par verset.",
-    "fullScreen": "Mushaf plein écran (masquer la barre de l’heure)"
+    "fullScreen": "Mushaf plein écran (masquer la barre de l’heure)",
+    "tapToTurn": "Toucher pour tourner la page",
+    "tapToTurnHint": "Touchez le bord d’une page du mushaf : à gauche pour la page suivante, à droite pour la précédente. Le milieu affiche les outils.",
+    "photosCredit": "Icônes et paysages: Google Gemini (AI) · Photos: rawpixel.com · TheHadiRahim · Habib M'henni (Wikimedia Commons), CC0 / Public Domain"
   },
   "language": {
     "ar": "العربية",
@@ -254,7 +267,21 @@
       "version": "Cette version de sauvegarde n'est pas prise en charge.",
       "app": "Cette sauvegarde appartient à une autre appli.",
       "generic": "L'opération n'a pas pu aboutir. Veuillez réessayer."
-    }
+    },
+    "auto": "Sauvegarde automatique dans Google Drive",
+    "autoHint": "Choisissez une fois un emplacement dans votre compte ; tout est ensuite sauvegardé chaque jour où vous ouvrez l’application, y compris la ville ou la position approximative pour les heures de prière",
+    "saveNow": "Sauvegarder maintenant",
+    "saved": "Dernière sauvegarde : {{date}}",
+    "saveFailed": "La sauvegarde a échoué. Réessayez, ou arrêtez-la et choisissez un autre emplacement.",
+    "stop": "Arrêter la sauvegarde automatique",
+    "driveRestore": "Restaurer depuis Google Drive",
+    "driveRestoreHint": "Sur votre nouveau téléphone : choisissez le fichier sauvegardé par l’ancien",
+    "restoreWarning": "Le contenu du fichier remplacera celui de ce téléphone.",
+    "moving": "J’ai une copie d’un autre téléphone",
+    "offline": "Préparer l’application hors ligne",
+    "offlineHint": "Télécharge le Coran, les athkar et les tafsirs inclus, environ {{mb}} Mo",
+    "offlineReady": "L’application est prête hors ligne",
+    "keepSaving": "Ce téléphone doit-il continuer à sauvegarder chaque jour dans le même fichier ? La nouvelle copie remplace son contenu."
   },
   "onboarding": {
     "setup": "Premiers pas",
@@ -387,13 +414,15 @@
     "permissionsTitle": "Autorisations",
     "permissionsText": "Internet pour les récitations et la radio que vous lancez, les hadiths (le hadith du jour et ce que vous ouvrez ou cherchez) et les mushafs et tafsirs que vous téléchargez ; affichage par-dessus d'autres applis et service au premier plan (seulement si vous activez la carte ou le compteur flottant) ; notifications pour les rappels ; démarrage au boot pour les rétablir ; vibration pour compter.",
     "locationTitle": "Position",
-    "locationText": "Seulement si vous choisissez la position automatique pour les horaires de prière : lue une fois, arrondie à environ 1 km, enregistrée sur l'appareil et jamais partagée. Vous pouvez choisir une ville à la place.",
+    "locationText": "Seulement si vous choisissez la position automatique pour les horaires de prière : lue une fois, arrondie à environ 1 km, enregistrée sur l'appareil et jamais partagée. Vous pouvez choisir une ville à la place. Elle ne quitte le téléphone que dans les copies que vous enregistrez ou partagez vous-même.",
     "backupTitle": "Sauvegardes",
     "backupText": "L'export crée un fichier et ouvre le menu de partage. Vous décidez où il va ; l'application n'envoie rien. Les sources en ligne (everyayah.com, mp3quran.net, hadeethenc.com, dorar.net, jsDelivr, quran.com, archive.org) ne reçoivent que la demande du fichier ou du hadith, rien sur vous.",
     "mediaTitle": "Micro et caméra",
     "mediaText": "Demandés seulement quand vous enregistrez votre récitation dans le studio ou récitez à l’app pour qu’elle vous corrige. La suppression du bruit et le correcteur intelligent fonctionnent sur votre téléphone et n’envoient rien. Si vous choisissez le moteur « Téléphone » pour le tasmee', votre voix est envoyée au service de reconnaissance vocale du téléphone (généralement Google), selon sa propre politique de confidentialité. Les enregistrements restent dans l’app jusqu’à ce que vous les partagiez, sauvegardiez ou supprimiez.",
     "tajweedTitle": "Vérification du tajwid",
-    "tajweedText": "Seulement si vous choisissez de vérifier les voyelles ou le tajwid dans le tasmî‘ : pendant la récitation, l’audio de chaque passage et les numéros de ses versets sont envoyés au serveur de tajwid de l’appli (sur Hugging Face) pour être vérifiés par un modèle d’IA, puis supprimés ; rien n’est conservé ni partagé."
+    "tajweedText": "Seulement si vous choisissez de vérifier les voyelles ou le tajwid dans le tasmî‘ : pendant la récitation, l’audio de chaque passage et les numéros de ses versets sont envoyés au serveur de tajwid de l’appli (sur Hugging Face) pour être vérifiés par un modèle d’IA, puis supprimés ; rien n’est conservé ni partagé.",
+    "syncTitle": "Sauvegarde automatique, famille et montre",
+    "syncText": "La sauvegarde automatique ne fonctionne que si vous l’activez et n’écrit que dans le fichier choisi, par exemple dans votre Google Drive ; l’application n’y voit aucun autre fichier. Un lien familial contient ses données et n’atteint que ceux à qui vous l’envoyez. Les horaires de prière ne sont envoyés qu’à la montre associée à votre téléphone. La copie contient toutes vos données, y compris la ville ou la position approximative utilisée pour les heures de prière."
   },
   "prayer": {
     "fajr": "Fajr",
@@ -493,7 +522,8 @@
     "athanSettings": "Réglages de l'adhan",
     "notificationsHint": "Ces rappels arrivent en notifications sur le téléphone à leur heure. Désactivez un interrupteur pour arrêter cette notification.",
     "afterFajr": "Après le Fajr",
-    "fixedTime": "Heure fixe"
+    "fixedTime": "Heure fixe",
+    "places": "Lieux précédents"
   },
   "stats": {
     "title": "Statistiques",
@@ -614,7 +644,11 @@
     "orderActionsSub": "Ce qui s’affiche d’abord en touchant un verset",
     "orderActionsHint": "Faites glisser chaque bouton par sa poignée pour les ranger à votre goût. Les {{n}} premiers s’affichent aussitôt en touchant un verset ; les autres sont dans « Plus ».",
     "orderActionsShownEnd": "Affichés aussitôt jusqu’ici",
-    "orderActionsReset": "Rétablir l’ordre d’origine"
+    "orderActionsReset": "Rétablir l’ordre d’origine",
+    "rightPage": "Page de droite",
+    "leftPage": "Page de gauche",
+    "rightShort": "Droite",
+    "leftShort": "Gauche"
   },
   "quran": {
     "title": "Coran",
@@ -689,7 +723,14 @@
     "waiting": "En attente de la boussole…",
     "noSensor": "Boussole en temps réel indisponible. Utilisez le schéma avec le Nord comme repère.",
     "calibrate": "Gardez votre téléphone à plat, loin des aimants et du métal. Calibrez en dessinant un 8.",
-    "loadFailed": "Votre position enregistrée n'a pas pu être chargée."
+    "loadFailed": "Votre position enregistrée n'a pas pu être chargée.",
+    "start": "Activer la boussole",
+    "turnRight": "Tournez à droite de {{degrees}}°",
+    "turnLeft": "Tournez à gauche de {{degrees}}°",
+    "sun": "La Qibla par le soleil",
+    "sunRight": "Faites face au soleil, puis tournez de {{degrees}}° vers la droite",
+    "sunLeft": "Faites face au soleil, puis tournez de {{degrees}}° vers la gauche",
+    "sunFacing": "La Qibla est maintenant dans la direction du soleil"
   },
   "hijri": {
     "label": "Date hégirienne et grégorienne",
@@ -722,7 +763,9 @@
     "gold": "Or",
     "red": "Rouge",
     "purple": "Violet",
-    "error": "Impossible d'enregistrer ou de charger vos marques. Veuillez réessayer."
+    "error": "Impossible d'enregistrer ou de charger vos marques. Veuillez réessayer.",
+    "search": "Chercher dans vos marques et notes",
+    "deleted": "Marque supprimée"
   },
   "khatmah": {
     "title": "Khatma",
@@ -752,7 +795,10 @@
     "save": "Enregistrer",
     "cancel": "Annuler",
     "error": "Impossible de charger ou d'enregistrer votre plan. Veuillez réessayer.",
-    "invalid": "Entrez un numéro de page entier (1–604) et un nombre entier positif de jours. Terminez d'abord tout plan en cours."
+    "invalid": "Entrez un numéro de page entier (1–604) et un nombre entier positif de jours. Terminez d'abord tout plan en cours.",
+    "byPrayer": "Réparti entre les cinq prières",
+    "notStarted": "Lecture pas encore commencée",
+    "partRead": "Lu"
   },
   "tafsirLib": {
     "title": "Bibliothèque de tafsir",
@@ -879,7 +925,15 @@
     "iftarTitle": "C'est l'heure de rompre le jeûne",
     "iftarBody": "ذهب الظمأ وابتلّت العروق وثبت الأجر إن شاء الله — La soif est partie, les veines sont humectées et la récompense est acquise, si Allah le veut.",
     "lastThirdTitle": "Le dernier tiers de la nuit",
-    "lastThirdBody": "Un moment pour l'invocation et la prière de nuit."
+    "lastThirdBody": "Un moment pour l'invocation et la prière de nuit.",
+    "check": "Vérifier l’adhan",
+    "scheduledUntil": "L’adhan est programmé jusqu’au {{date}}",
+    "test": "Essayer l’adhan dans 30 secondes",
+    "testSoon": "Verrouillez l’écran et attendez 30 secondes",
+    "testTitle": "Essai de l’adhan",
+    "testBody": "L’adhan fonctionne sur votre téléphone.",
+    "renewTitle": "Ouvrez l’application pour garder l’adhan",
+    "renewBody": "Les horaires d’adhan programmés touchent à leur fin. Ouvrez l’application une fois pour les renouveler."
   },
   "athkarPrefs": {
     "title": "Options des adhkar",
@@ -1616,7 +1670,10 @@
     "viewMadinah": "Mushaf de Médine",
     "viewShamarly": "Mushaf Shamarly",
     "viewText": "Texte",
-    "pageFailed": "La page du mushaf n’a pas pu être chargée (Internet est nécessaire la première fois) : les versets sont affichés en texte."
+    "pageFailed": "La page du mushaf n’a pas pu être chargée (Internet est nécessaire la première fois) : les versets sont affichés en texte.",
+    "often": "Erreurs répétées",
+    "times": "Fois : {{n}}",
+    "practise": "Réciter ce verset"
   },
   "ruqyah": {
     "title": "Roqya",
@@ -1923,7 +1980,7 @@
   },
   "audio": {
     "title": "Audio",
-    "search": "Rechercher ibtihalat, anachids et récitations",
+    "search": "Chercher dans tout l’audio : récitateur, munshid ou piste",
     "searchReciters": "Trouver un récitateur dans la liste",
     "quran": "Le Coran",
     "qiraat": "Les dix lectures",
@@ -2002,7 +2059,12 @@
       "all": "Répéter tout",
       "one": "Répéter un"
     },
-    "savedCount": "Sur ce téléphone : {{count}} sur {{total}}"
+    "savedCount": "Sur ce téléphone : {{count}} sur {{total}}",
+    "showAll": "Tout afficher ({{n}})",
+    "artists": "Artistes et cheikhs",
+    "tracks": "Pistes",
+    "all": "Tout",
+    "searchAll": "Chercher dans tout l’audio"
   },
   "whatsNew": {
     "title": "Nouveautés",
@@ -2013,7 +2075,16 @@
     "hadith": "Partagez un hadith seul, ou avec son explication et son degré",
     "group": "Khatma en groupe : répartissez les parties entre famille et amis par un lien WhatsApp",
     "similar": "Versets similaires : touchez un verset pour voir ceux qui lui ressemblent et leurs différences",
-    "fullScreen": "Mushaf plein écran sans la barre de l’heure"
+    "fullScreen": "Mushaf plein écran sans la barre de l’heure",
+    "spoken": "Athkar à voix haute : le téléphone dit un dhikr de temps en temps, et la prière sur le Prophète ﷺ le vendredi",
+    "tap": "Touchez le bord d’une page du mushaf pour la tourner, et voyez si c’est la page de droite ou de gauche",
+    "home": "Nouvel accueil : toute l’application au même endroit, vos raccourcis et vos prières du jour",
+    "search": "Une seule recherche pour toute l’application, et une pour tout l’audio",
+    "calendar": "Calendrier des prières : tout votre mois, et les prières manquées ajoutées au rattrapage d’un geste",
+    "family": "Ma famille : suivez les prières et la mémorisation de vos enfants",
+    "drive": "Sauvegarde automatique dans Google Drive et passage facile à un nouveau téléphone",
+    "watch": "L’application sur votre montre (Wear OS) : prochaine prière, horaires et tasbih",
+    "wird": "Votre wird réparti entre les prières, un journal du jeûne et des rattrapages, et un essai de l’adhan"
   },
   "groupKhatmah": {
     "title": "Khatma en groupe",
@@ -2051,5 +2122,78 @@
     "short": "Similaires",
     "hint": "Les mots différents du verset choisi sont en couleur. Touchez un verset pour l’ouvrir à sa place.",
     "none": "Aucun verset n’a une formulation proche."
+  },
+  "spoken": {
+    "title": "Athkar à voix haute",
+    "intro": "Le téléphone prononce un court dhikr de temps en temps, même application fermée et écran éteint.",
+    "enable": "Dire les athkar à voix haute",
+    "every": "Toutes les",
+    "minutes": "{{n}} minutes",
+    "hour": "Heure",
+    "twoHours": "2 heures",
+    "friday": "Le vendredi : la prière sur le Prophète ﷺ à chaque fois",
+    "volume": "Volume",
+    "inexact": "Autorisez les alarmes exactes pour que le téléphone dise le dhikr à l’heure, application fermée. Sans elles, il peut être en retard ou ne pas être dit.",
+    "which": "Athkar",
+    "listen": "Écouter",
+    "fridayList": "Athkar du vendredi",
+    "silentWhen": "Il se tait aussi quand le téléphone est en silencieux, en vibreur ou en « Ne pas déranger », pendant les appels et quand un autre son est en cours.",
+    "noVoice": "Votre téléphone n’a pas de voix arabe. Installez-en une dans les paramètres de synthèse vocale, puis revenez ici.",
+    "voiceSettings": "Ouvrir les paramètres de voix"
+  },
+  "find": {
+    "pages": "Pages de l’application",
+    "more": "Chercher plus loin",
+    "inQuran": "« {{q}} » dans le Coran",
+    "inHadith": "« {{q}} » dans les hadiths",
+    "inAudio": "« {{q}} » dans tout l’audio"
+  },
+  "prayerLog": {
+    "title": "Calendrier des prières",
+    "excused": "Aucune prière due ce jour",
+    "excusedHint": "Ce jour ne compte pas comme manqué et n’interrompt pas vos jours consécutifs",
+    "kept": "Votre assiduité ce mois-ci",
+    "hint": "Cochez les prières accomplies, ici ou sur l’accueil, pour voir votre mois.",
+    "owe": "Ajouter les prières non cochées aux prières manquées : {{n}}",
+    "owed": "Ajoutées à vos prières manquées"
+  },
+  "family": {
+    "title": "Ma famille",
+    "intro": "Suivez les prières et la mémorisation de vos enfants : cochez-les ici pour un enfant sans téléphone, ou ouvrez le lien qu’il vous envoie du sien.",
+    "name": "Nom de l’enfant",
+    "add": "Ajouter",
+    "send": "Envoyer mon suivi",
+    "sendHint": "Pour ceux que leurs parents suivent : un lien avec vos prières et votre mémorisation des deux dernières semaines. Seules les personnes à qui vous l’envoyez le voient.",
+    "yourName": "Votre nom",
+    "paste": "Ouvrir un lien reçu",
+    "pasteHint": "Copiez le message reçu et collez-le ici.",
+    "badLink": "Le lien est incomplet. Redemandez-le.",
+    "ownLink": "C’est votre propre lien : envoyez-le à vos parents.",
+    "linked": "Depuis son téléphone : {{date}}",
+    "remove": "Supprimer {{name}}",
+    "weekOf": "La semaine de {{name}}",
+    "weekPrayers": "Prières : {{n}} sur 35",
+    "weekAyat": "Versets mémorisés : {{n}}",
+    "openLink": "Pour suivre dans l’application :",
+    "memorized": "Total mémorisé : {{n}} versets",
+    "hifz": "Mémorisation",
+    "new": "Nouveau",
+    "review": "Révision",
+    "ayat": "{{n}} versets",
+    "from": "Du verset",
+    "to": "Au verset",
+    "accept": "Ajouter à votre famille ce que ce lien dit de {{name}} ? Acceptez seulement si vous savez qui l’a envoyé."
+  },
+  "fasting": {
+    "title": "Mon jeûne",
+    "owed": "Jours de Ramadan à rattraper",
+    "less": "Un jour de moins",
+    "more": "Un jour de plus",
+    "ramadan": "Jeûné (Ramadan)",
+    "voluntary": "Jeûne volontaire",
+    "makeup": "Jeûne de rattrapage",
+    "missed": "Non jeûné (à rattraper)",
+    "year": "Jeûnes volontaires cette année hégirienne : {{n}}",
+    "hint": "Choisissez un jour et notez son jeûne. Un jour de Ramadan non jeûné s’ajoute aux jours à rattraper, et un jeûne de rattrapage en retire un."
   }
 }

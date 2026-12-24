@@ -1,0 +1,1 @@
+async function a(o,e){let t=await o.create({header:e.instant(`backup.auto`),message:e.instant(`backup.keepSaving`),backdropDismiss:!1,buttons:[{text:e.instant(`backup.cancel`),role:`cancel`},{text:e.instant(`common.ok`),role:`confirm`}]});return await t.present(),(await t.onDidDismiss()).role===`confirm`}export{a as t};
