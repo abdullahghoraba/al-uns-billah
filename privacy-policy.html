@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al-Uns Billah — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1c1f1e; --bg: #f7f5f0; --muted: #5b6360; --accent: #0f6b5c; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e8ecea; --bg: #101413; --muted: #a9b3af; --accent: #5cc2ae; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1, h2 { color: var(--accent); line-height: 1.3; }
+    .muted { color: var(--muted); }
+    section[lang="ar"] { direction: rtl; font-family: system-ui, "Noto Sans Arabic", sans-serif; border-top: 1px solid var(--muted); margin-top: 48px; padding-top: 16px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <section lang="en">
+    <h1>Al-Uns Billah — Privacy Policy</h1>
+    <p class="muted">Effective date: 24 December 2026</p>
+
+    <p>Al-Uns Billah ("the app") is a Quran and athkar (remembrance of Allah) app for Android. It has
+      <strong>no ads, no analytics, no tracking and no accounts</strong>. Our only server is the optional tajweed checker
+      described below, which keeps nothing.</p>
+
+    <h2>Data we collect</h2>
+    <p>None. We do not collect, receive, store, sell or share any personal or usage data.</p>
+
+    <h2>Internet use</h2>
+    <p>The Quran, athkar, tasbih, prayer times, the athan and reminders work offline. The app connects to the internet only
+      to fetch content from these public sources:</p>
+    <ul>
+      <li>Quran recitation audio, whole suras and Quran radio streams when you play or download them:
+        <a href="https://everyayah.com">everyayah.com</a>, <a href="https://mp3quran.net">mp3quran.net</a> and <a href="https://archive.org">archive.org</a>
+        (the Listen page also refreshes reciter names in your language about once a week).</li>
+      <li>Hadith: the hadith of the day on the Home screen (about once a day), and the hadith, topics, rulings and search
+        results you open, from <a href="https://hadeethenc.com">hadeethenc.com</a>, <a href="https://dorar.net">dorar.net</a>
+        and the open hadith collections on jsDelivr / GitHub (<a href="https://github.com/fawazahmed0/hadith-api">hadith-api</a>).
+        When you tap “Search all hadith books (online)”, the words you searched for are sent to dorar.net to get the results;
+        searches in your saved hadith and in the books on your phone never leave the device.</li>
+      <li>Extra tafsir books and translations from the public <a href="https://quran.com">quran.com</a> library, the open
+        tafsir dataset on jsDelivr / GitHub, and public-domain books on the <a href="https://archive.org">Internet Archive</a>; the colour-tajweed rules and the word-by-word meanings from quran.com (the request
+        names only the sura and language), with each word's recitation from audio.qurancdn.com when you tap it; the riwayat mushafs (King Fahd Complex
+        data on jsDelivr) and the Shamarly mushaf pages from the <a href="https://archive.org">Internet Archive</a>, when you choose them;
+        and, in the «printed page» view of the Madinah mushaf, the King Fahd Complex page fonts from static.qurancdn.com (the request
+        names only the page number), each saved on the device after the first time.</li>
+      <li>Today's gold and silver prices for the zakat calculator, from the open exchange-rate dataset on jsDelivr
+        (currency-api.pages.dev as a backup). The request names only the metal; the properties and amounts you enter stay on
+        your phone.</li>
+      <li>Athan recordings from <a href="https://commons.wikimedia.org">Wikimedia Commons</a> and the Internet Archive (the
+        Madinah athan downloads by itself once, when you turn the athan on).</li>
+    </ul>
+    <p>Like any web request, those servers can see your IP address and which file or hadith was requested; the app sends
+      nothing else (no identifiers, no account, no usage data, no location). What you download is stored privately on your
+      phone and works offline afterwards.</p>
+
+    <h2>Tajweed check (optional)</h2>
+    <p>Only when you choose to have harakat or tajweed checked in tasmee' (reciting to the app), or tap “Check my
+      tajweed” after it: as you recite, the audio of each phrase you recited and the numbers of its ayat are sent over HTTPS to the app's own tajweed server, hosted on <a href="https://huggingface.co">Hugging
+      Face</a> Spaces, where an AI model (the open-source Quran Muaalem model) checks the harakat and tajweed and returns the mistakes.
+      The audio is processed in memory and deleted at once: it is not stored, logged, used for training or shared with
+      anyone. No name, account or device identifier is sent. Before the first check the app tells you that it is AI and
+      can be wrong.</p>
+
+    <h2>Data stored on your device</h2>
+    <ul>
+      <li>Your settings (language, theme, text size, overlay, reminder and reading preferences).</li>
+      <li>Athkar you add yourself, list order, daily counts, tasbih counters and statistics.</li>
+      <li>Quran bookmarks, starred and highlighted ayat, notes, khatmah plans and reading log.</li>
+      <li>Saved hadith and your notes on them, favourite reciters and radio stations, and the suras, mushafs, tafsirs and hadith books you download.</li>
+      <li>The prayers you tick, missed prayers and fasting; and, if you use “My family”, what you write down about your children.</li>
+      <li>If you choose it, an approximate location (rounded to about 1&nbsp;km) or a city you pick, used only on the
+        device to compute prayer times and the Qibla direction.</li>
+    </ul>
+    <p>This data never leaves your device unless you save or share it yourself: a backup file, the automatic copy or a
+      family link (see below); prayer times are also sent to a watch paired with your phone, if the app is on it. Uninstalling the app deletes it.
+      Android cloud backup is disabled for this app.</p>
+
+    <h2>Permissions and why they are needed</h2>
+    <ul>
+      <li><strong>Internet</strong> — for recitations and radio, hadith, and the extra mushafs and tafsirs listed above,
+        and, only if you download it, the offline recitation-checking model (a Quran recitation model, quran-asr-small, from Hugging
+        Face; it runs on your phone). After that one download, recitation checking with it works offline and your voice
+        never leaves the phone. If you choose
+        the phone's own speech recognition instead, the sound goes to your phone's speech service (usually Google)
+        under its own policy.</li>
+      <li><strong>Display over other apps</strong> — to show a short dhikr card or the floating tasbih counter over other
+        apps, only if you turn these on.</li>
+      <li><strong>Foreground service (special use)</strong> — keeps those features running; it shows a notification you can
+        use to pause or stop them.</li>
+      <li><strong>Notifications</strong> — for athkar, Quran wird, sleep and Friday reminders and the overlay notification.</li>
+      <li><strong>Alarms &amp; reminders (exact alarms)</strong> — so the athan plays at the exact prayer time; you grant it
+        in Android settings and can revoke it any time.</li>
+      <li><strong>Foreground service (media playback)</strong> — plays the athan sound you chose, with a Stop button.</li>
+      <li><strong>Do Not Disturb access</strong> — optional, only if you enable "silent during prayer"; the app sets the
+        phone to silent for the minutes you choose after the athan and then restores it.</li>
+      <li><strong>Run at startup</strong> — to restore the overlay, reminders and athan schedule after the phone restarts.</li>
+      <li><strong>Vibration</strong> — haptic feedback when counting.</li>
+      <li><strong>Location (approximate or precise, your choice)</strong> — requested only if you choose automatic location for prayer times. It is
+        read once on your request and never shared.</li>
+      <li><strong>Microphone</strong> — requested only when you record your own recitation in the recitation studio or
+        recite to the app to have it checked (tasmee'). Noise removal and the smart corrector run on your phone and
+        upload nothing. If you choose the Phone engine for tasmee', your voice goes to your phone's speech service
+        (usually Google) under its own privacy policy. Recordings stay in the app until you share, save or delete
+        them.</li>
+      <li><strong>Camera</strong> — requested only when you record a video of your recitation. The video stays on your
+        phone unless you share it or save it to your gallery.</li>
+    </ul>
+
+    <h2>Backups</h2>
+    <p>"Export backup" creates a JSON file and opens the Android share sheet. Where that file goes is your choice; the app
+      does not upload it anywhere.</p>
+    <p>The automatic copy is off until you turn it on. It is written once a day to the one file you chose in Android's own
+      file picker, in your Google Drive for instance; the app does not sign in to your account and sees no other file there.
+      A copy holds all your data in the app, including the city or approximate location used for prayer times. We receive
+      nothing.</p>
+
+    <h2>Family link and watch</h2>
+    <p>If you choose to send your parents or a teacher a link from “My family”, it carries, inside the link itself, the name you typed, the
+      prayers you ticked and the number of ayat you memorized or reviewed in the last two weeks. It goes only to those you send it to, and the page
+      it opens reads it on their device without sending it to us. Prayer times go only to the watch paired with your phone,
+      through Google's Wear OS connection.</p>
+
+    <h2>Children</h2>
+    <p>The app is suitable for all ages and collects no data from anyone, including children.</p>
+
+    <h2>Content sources</h2>
+    <p>Quran text and metadata: Tanzil Project (<a href="https://tanzil.net">tanzil.net</a>), CC BY 3.0, unaltered.
+      Tafsir al-Muyassar, Tafsir al-Jalalayn and the Saheeh International translation via
+      <a href="https://tanzil.net/trans/">tanzil.net/trans</a> (non-commercial use). Recitations: everyayah.com.
+      Fonts: Amiri and Amiri Quran, SIL Open Font License 1.1. Athan recordings (downloaded on request) from
+      Wikimedia Commons: Seyfula Islam and 3omar Faruq (CC BY 3.0); Atcovi and Andrewler (CC BY-SA 4.0); the Madinah athan of Essam Bukhari and the other muezzins from the Internet Archive (published there with the Public Domain Mark). City list: <a href="https://www.geonames.org">GeoNames</a>, CC BY 4.0.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <a href="mailto:a.aymanghoraba@gmail.com">a.aymanghoraba@gmail.com</a></p>
+  </section>
+
+  <section lang="ar">
+    <h1>الأُنس بالله — سياسة الخصوصية</h1>
+    <p class="muted">تاريخ السريان: 24 ديسمبر 2026</p>
+    <p>«الأُنس بالله» تطبيق للقرآن الكريم والأذكار على أندرويد، <strong>بلا إعلانات ولا تحليلات ولا تتبّع ولا حسابات</strong>،
+      وخادمنا الوحيد هو خادم تصحيح التجويد الاختياري المذكور أدناه، ولا يحفظ شيئًا.</p>
+
+    <h2>البيانات التي نجمعها</h2>
+    <p>لا شيء. لا نجمع أي بيانات شخصية أو بيانات استخدام، ولا نستقبلها ولا نخزّنها ولا نبيعها ولا نشاركها.</p>
+
+    <h2>استخدام الإنترنت</h2>
+    <p>القرآن والأذكار والسبحة ومواقيت الصلاة والأذان والتذكيرات تعمل دون إنترنت. ولا يتصل التطبيق بالإنترنت إلا لجلب محتوى من هذه المصادر العامة:</p>
+    <ul>
+      <li>التلاوات والسور كاملة وإذاعات القرآن عند تشغيلها أو تنزيلها: <a href="https://everyayah.com">everyayah.com</a> و<a href="https://mp3quran.net">mp3quran.net</a> و<a href="https://archive.org">archive.org</a>
+        (وتحدّث صفحة الاستماع أسماء القرّاء بلغتك نحو مرة في الأسبوع).</li>
+      <li>الحديث: حديث اليوم في الصفحة الرئيسية (نحو مرة في اليوم)، والأحاديث والمواضيع والأحكام ونتائج البحث التي تفتحها، من
+        <a href="https://hadeethenc.com">hadeethenc.com</a> و<a href="https://dorar.net">dorar.net</a> ومجموعات الحديث المفتوحة على jsDelivr / GitHub.
+        وعند ضغطك «البحث في كل كتب الحديث (عبر الإنترنت)» تُرسَل كلمات بحثك إلى dorar.net لجلب النتائج؛ أما البحث في محفوظاتك
+        وفي الكتب الموجودة على هاتفك فلا يغادر الجهاز.</li>
+      <li>التفاسير والترجمات الإضافية من مكتبة <a href="https://quran.com">quran.com</a> العامة ومن مجموعة التفاسير المفتوحة وكتب التفسير التراثية على <a href="https://archive.org">أرشيف الإنترنت</a>، وألوان التجويد ومعاني الكلمات من quran.com (لا يحمل الطلب إلا رقم السورة واللغة)، ونطق كل كلمة من audio.qurancdn.com عند الضغط عليها،
+        ومصاحف الروايات (بيانات مجمع الملك فهد على jsDelivr) وصفحات مصحف الشمرلي من <a href="https://archive.org">أرشيف الإنترنت</a>، عند اختيارها،
+        وخطوط صفحات مجمع الملك فهد من static.qurancdn.com في عرض «صفحة كالمطبوع» لمصحف المدينة (لا يحمل الطلب إلا رقم الصفحة)، وتُحفظ على الجهاز بعد أول مرة.</li>
+      <li>أسعار الذهب والفضة اليوم لحاسبة الزكاة، من مجموعة أسعار الصرف المفتوحة على jsDelivr (وcurrency-api.pages.dev
+        احتياطًا). لا يحمل الطلب إلا اسم المعدن؛ أما ممتلكاتك ومبالغك فتبقى على هاتفك.</li>
+      <li>تسجيلات الأذان من ويكيميديا كومنز وأرشيف الإنترنت (يُنزَّل أذان المدينة مرة واحدة عند تفعيل الأذان).</li>
+    </ul>
+    <p>وكأي طلب على الويب، يمكن لهذه الخوادم رؤية عنوان IP والملف أو الحديث المطلوب؛ ولا يرسل التطبيق أي شيء آخر (لا معرّفات ولا حساب
+      ولا بيانات استخدام ولا موقع). وكل ما تنزّله يُحفظ على هاتفك ويعمل بعد ذلك دون إنترنت.</p>
+
+    <h2>تصحيح التجويد (اختياري)</h2>
+    <p>فقط عند ضغطك «صحّح تجويدي» بعد التسميع: يُرسَل صوت ما قرأته وأرقام آياته عبر HTTPS إلى خادم التجويد الخاص بالتطبيق
+      على <a href="https://huggingface.co">Hugging Face</a>، حيث يفحص نموذج ذكاء اصطناعي (نموذج «المعلّم القرآني» مفتوح المصدر)
+      التجويد ويعيد الأخطاء. يُعالَج الصوت في الذاكرة ويُحذف فورًا: لا يُحفظ ولا يُسجَّل ولا يُستخدم للتدريب ولا يُشارك مع أحد،
+      ولا يُرسَل اسم ولا حساب ولا معرّف للجهاز. وقبل أول فحص يخبرك التطبيق أنه ذكاء اصطناعي وقد يخطئ.</p>
+
+    <h2>البيانات المحفوظة على جهازك</h2>
+    <ul>
+      <li>إعداداتك (اللغة والسمة وحجم الخط وتفضيلات الظهور فوق التطبيقات والتذكيرات والقراءة).</li>
+      <li>الأذكار التي تضيفها، وترتيب القوائم، والعدّادات اليومية، وعدادات السبحة، والإحصاءات.</li>
+      <li>علامات المصحف، والآيات المميزة والمظللة، والتدبّرات، وخطط الختمة وسجل القراءة.</li>
+      <li>الأحاديث المحفوظة وملاحظاتك عليها، والقرّاء والإذاعات المفضلة، وما تنزّله من سور ومصاحف وتفاسير وكتب حديث.</li>
+      <li>الصلوات التي تعلّمها، والقضاء، والصيام؛ وما تكتبه عن أبنائك إن استخدمت «عائلتي».</li>
+      <li>إن اخترت ذلك: موقع تقريبي (مقرَّب إلى نحو كيلومتر) أو مدينة تختارها، لحساب مواقيت الصلاة واتجاه القبلة على الجهاز فقط.</li>
+    </ul>
+    <p>لا تغادر هذه البيانات جهازك إلا إذا حفظتها أو شاركتها بنفسك: ملف نسخة احتياطية، أو الحفظ التلقائي، أو رابط «عائلتي»
+      (انظر أدناه)؛ وتُرسَل مواقيت الصلاة إلى الساعة المقترنة بهاتفك إن كان التطبيق عليها. وتُحذف بحذف التطبيق. النسخ الاحتياطي السحابي
+      في أندرويد معطّل لهذا التطبيق.</p>
+
+    <h2>الأذونات وسبب الحاجة إليها</h2>
+    <ul>
+      <li><strong>الإنترنت</strong>: للتلاوات والإذاعة، والحديث، والمصاحف والتفاسير الإضافية المذكورة أعلاه.</li>
+      <li><strong>الظهور فوق التطبيقات</strong>: لعرض بطاقة ذكر قصيرة أو عداد التسبيح العائم فوق التطبيقات، فقط إذا فعّلت ذلك.</li>
+      <li><strong>خدمة في المقدمة (استخدام خاص)</strong>: لإبقاء هذه المزايا تعمل، مع إشعار يمكنك منه الإيقاف المؤقت أو الإيقاف.</li>
+      <li><strong>الإشعارات</strong>: لتذكيرات الأذكار والورد القرآني والنوم والجمعة، وإشعار الميزة.</li>
+      <li><strong>المنبّهات والتذكيرات (منبّهات دقيقة)</strong>: ليُرفع الأذان في وقت الصلاة تمامًا؛ تمنحه من إعدادات أندرويد ويمكنك سحبه متى شئت.</li>
+      <li><strong>خدمة في المقدمة (تشغيل الصوت)</strong>: لتشغيل صوت الأذان الذي اخترته، مع زر إيقاف.</li>
+      <li><strong>الوصول إلى «عدم الإزعاج»</strong>: اختياري، فقط إن فعّلت «الصامت أثناء الصلاة»؛ يجعل الهاتف صامتًا للدقائق التي تختارها بعد الأذان ثم يعيده.</li>
+      <li><strong>التشغيل عند بدء الجهاز</strong>: لاستعادة المزايا والتذكيرات وجدول الأذان بعد إعادة التشغيل.</li>
+      <li><strong>الاهتزاز</strong>: للتنبيه اللمسي عند العدّ.</li>
+      <li><strong>الموقع التقريبي</strong>: يُطلب فقط إن اخترت التحديد التلقائي لمواقيت الصلاة، ويُقرأ مرة واحدة بطلبك ولا يُشارك.</li>
+    </ul>
+
+    <h2>النسخ الاحتياطي</h2>
+    <p>«تصدير نسخة احتياطية» ينشئ ملف JSON ويفتح قائمة المشاركة في أندرويد، وأنت من يختار مكان حفظه؛ لا يرفعه التطبيق إلى أي مكان.</p>
+    <p>الحفظ التلقائي متوقف حتى تفعّله. ويُكتب مرة في اليوم في الملف الواحد الذي اخترته من نافذة أندرويد نفسها، في Google Drive مثلًا؛
+      ولا يدخل التطبيق إلى حسابك ولا يرى أي ملف آخر فيه. وفي النسخة كل بياناتك في التطبيق، ومنها المدينة أو الموقع التقريبي لمواقيت الصلاة. ولا يصلنا منها شيء.</p>
+
+    <h2>رابط العائلة والساعة</h2>
+    <p>إن اخترت أن ترسل إلى والديك أو معلّمك رابطًا من «عائلتي»، فإنه يحمل داخله الاسم الذي كتبته، والصلوات التي علّمتها، وعدد الآيات
+      التي حفظتها أو راجعتها في آخر أسبوعين. ولا يصل إلا لمن ترسله إليه، والصفحة التي يفتحها تقرؤه على جهازه دون إرساله إلينا. ومواقيت الصلاة لا تصل إلا
+      إلى الساعة المقترنة بهاتفك، عبر اتصال Wear OS من Google.</p>
+
+    <h2>الأطفال</h2>
+    <p>التطبيق مناسب لجميع الأعمار، ولا يجمع بيانات من أي أحد، بمن فيهم الأطفال.</p>
+
+    <h2>مصادر المحتوى</h2>
+    <p>نص القرآن وبياناته: مشروع تنزيل (<a href="https://tanzil.net">tanzil.net</a>)، رخصة CC BY 3.0، دون تعديل.
+      التفسير الميسر وتفسير الجلالين وترجمة صحيح إنترناشونال عبر tanzil.net/trans (للاستخدام غير التجاري). التلاوات: everyayah.com.
+      الخطوط: أميري وأميري قرآن، رخصة SIL المفتوحة للخطوط 1.1.</p>
+
+    <h2>التواصل</h2>
+    <p>للاستفسار: <a href="mailto:a.aymanghoraba@gmail.com">a.aymanghoraba@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
