@@ -798,7 +798,32 @@
     "invalid": "Andika namba kamili ya ukurasa (1–604) na idadi kamili chanya ya siku. Maliza kwanza mpango unaoendelea.",
     "byPrayer": "Imegawanywa kwa sala tano",
     "notStarted": "Usomaji haujaanza",
-    "partRead": "Imesomwa"
+    "partRead": "Imesomwa",
+    "times": "Nyakati za kusoma",
+    "timesHint": "Chagua nyakati ulizo na nafasi kwa Qurani. Kurasa za siku zinagawanywa kati yake.",
+    "fivePrayers": "Baada ya swala tano",
+    "fajrMaghrib": "Baada ya Alfajiri na kabla ya Magharibi",
+    "time": "Wakati wa kusoma {{n}}",
+    "addTime": "Ongeza wakati",
+    "afterPrayer": "Baada ya {{prayer}}",
+    "beforePrayer": "Kabla ya {{prayer}}",
+    "atTime": "Saa maalum",
+    "atOnce": "Wakati huohuo",
+    "needPlace": "Weka mahali ulipo kwenye nyakati za swala na vikumbusho ili nyakati hizi zihesabiwe.",
+    "remind": "Nikumbushe nyakati hizi",
+    "remindHint": "Hufungua msahafu ulipoishia",
+    "inexact": "Vikumbusho vinaweza kuchelewa hadi uruhusu kengele sahihi.",
+    "again": "Anza khitma nyingine nikimaliza",
+    "againHint": "Ya muda uleule, kwa zaidi ya moja kwa mwezi",
+    "byTimes": "Imegawanywa kati ya nyakati zako za kusoma",
+    "finishOn": "Itamalizika {{date}}",
+    "changeFinish": "Badilisha tarehe ya kumaliza",
+    "monthly": "Khitma kwa mwezi",
+    "finish": "Tarehe ya kumaliza",
+    "pace": "Kila siku: kurasa {{pages}}, karibu juzuu {{juz}}",
+    "remindTitle": "Wakati wa kusoma Qurani",
+    "remindExact": "Kurasa {{from}}–{{to}}. Gusa kuendelea ulipoishia.",
+    "remindLater": "Kurasa {{pages}}. Gusa kuendelea ulipoishia."
   },
   "tafsirLib": {
     "title": "Maktaba ya tafsiri",
@@ -819,7 +844,7 @@
     "imported": "Tafsiri zilizoletwa kutoka faili",
     "import": "Leta tafsiri kutoka faili…",
     "importing": "Inaleta…",
-    "importedFile": "Faili iliyoletwa",
+    "importedFile": "Faili iliyoingizwa",
     "importDone": "\"{{name}}\" imeletwa. Utaipata kwenye orodha ya tafsiri unapogusa aya yoyote.",
     "importBad": "Faili haikuweza kusomwa. Lazima iwe faili ya JSON yenye maandishi kwa kila aya.",
     "importEmpty": "Faili haina maandishi ya tafsiri kwa aya yoyote.",
@@ -933,7 +958,9 @@
     "testTitle": "Jaribio la adhana",
     "testBody": "Adhana inafanya kazi kwenye simu yako.",
     "renewTitle": "Fungua programu ili adhana iendelee",
-    "renewBody": "Nyakati za adhana zilizopangwa zinakaribia kuisha. Fungua programu mara moja kuzisasisha."
+    "renewBody": "Nyakati za adhana zilizopangwa zinakaribia kuisha. Fungua programu mara moja kuzisasisha.",
+    "moreMuezzins": "Waadhini wote ({{n}})",
+    "fewerMuezzins": "Ficha waadhini"
   },
   "athkarPrefs": {
     "title": "Chaguo za adhkari",
@@ -1414,7 +1441,10 @@
     "ready": "Kisomo kiko tayari kushirikiwa",
     "hadithOnly": "hadithi pekee",
     "hadithFull": "pamoja na maelezo na daraja",
-    "separate": "Aya hizi zilirekodiwa kwa miundo tofauti, kwa hiyo kila moja itashirikiwa kama faili yake."
+    "separate": "Aya hizi zilirekodiwa kwa miundo tofauti, kwa hiyo kila moja itashirikiwa kama faili yake.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook haipokei maandishi kutoka programu nyingine, kwa hiyo hadithi hutumwa kama picha na maandishi yake hunakiliwa. Kwenye chapisho lako, bonyeza na ushikilie, kisha chagua Bandika.",
+    "facebookGo": "Nakili na ushiriki"
   },
   "recall": {
     "title": "Jipime",
@@ -1686,7 +1716,7 @@
     "loop": "Anza ruqya upya inapoisha",
     "offline": "Sauti haikucheza. Angalia intaneti kisha ujaribu tena.",
     "length": "Aya {{count}} za Qur'ani",
-    "times": "al-Fatiha mara saba, al-Ikhlas na Mu'awwidhatayn mara tatu kila moja (kama katika fatwa ya Sheikh Ibn Baz)",
+    "times": "al-Fatiha mara saba, al-Ikhlas na Mu'awwidhatayn mara tatu kila moja",
     "timesCount": "mara {{count}}",
     "rep": "{{n}} kati ya {{total}}",
     "verses": "Aya za ruqya",
@@ -2084,7 +2114,13 @@
     "family": "Familia yangu: fuatilia sala na hifdhi ya watoto wako",
     "drive": "Nakala ya kiotomatiki kwenye Google Drive na kuhamia simu mpya kwa urahisi",
     "watch": "Programu kwenye saa yako (Wear OS): sala ijayo, nyakati na tasbihi",
-    "wird": "Wirdi yako imegawanywa kwa sala, kumbukumbu ya funga na za kulipa, na jaribio la adhana"
+    "wird": "Wirdi yako imegawanywa kwa sala, kumbukumbu ya funga na za kulipa, na jaribio la adhana",
+    "reader": "Adhkari kwa sauti ya msomaji Mwarabu, au zikiandikwa kwenye skrini bila sauti",
+    "flip": "Kufungua kurasa za msahafu ni haraka na rahisi zaidi, na mgawanyo mtulivu kati ya kurasa",
+    "khatmahTimes": "Khitma: chagua nyakati za kusoma na tarehe ya kumaliza, na vikumbusho vinavyofungua msahafu ulipoishia",
+    "mosque": "Kadi ya swala upendavyo: fuatilia swala za msikitini, au ifiche",
+    "prayerTimes": "Kalenda ya swala yenye tarehe za Hijria na nyakati za kila siku",
+    "athan": "Mipangilio ya adhana iliyo wazi zaidi: kila swala mstari mmoja"
   },
   "groupKhatmah": {
     "title": "Khatma ya kikundi",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Adhkari kwa sauti",
-    "intro": "Simu husema dhikri fupi kwa sauti mara kwa mara, hata programu ikiwa imefungwa na skrini imezimwa.",
-    "enable": "Sema adhkari kwa sauti",
+    "intro": "Kila baada ya muda simu inakukumbusha dhikri fupi: kwa sauti ya msomaji, au ikiwa imeandikwa kwenye skrini hadi uiguse, hata programu ikiwa imefungwa.",
+    "enable": "Nikumbushe adhkari",
     "every": "Kila",
     "minutes": "Dakika {{n}}",
     "hour": "Saa",
@@ -2138,8 +2174,14 @@
     "listen": "Sikiliza",
     "fridayList": "Adhkari za Ijumaa",
     "silentWhen": "Pia hunyamaza simu ikiwa kimya, mtetemo au usinisumbue, wakati wa simu, na sauti nyingine inapocheza.",
-    "noVoice": "Simu yako haina sauti ya Kiarabu. Isakinishe katika mipangilio ya maandishi kuwa usemi, kisha urudi hapa.",
-    "voiceSettings": "Fungua mipangilio ya sauti"
+    "how": "Namna",
+    "mode": {
+      "voice": "Sauti tu",
+      "show": "Kwenye skrini tu, bila sauti",
+      "both": "Sauti na skrini"
+    },
+    "needOverlay": "Ruhusu programu ionekane juu ya programu nyingine ili dhikri ionekane kwenye skrini. Hadi hapo itakuja kama arifa.",
+    "credit": "Sauti: Sheikh Hamad ad-Duraihim, kutoka rekodi ya Hisn al-Muslim kwenye hisnmuslim.com"
   },
   "find": {
     "pages": "Kurasa za programu",
@@ -2155,7 +2197,8 @@
     "kept": "Ulizotimiza mwezi huu",
     "hint": "Weka alama kwenye sala ulizoswali, hapa au ukurasa wa nyumbani, uone mwezi wako.",
     "owe": "Ongeza zisizo na alama kwenye sala za kulipa: {{n}}",
-    "owed": "Zimeongezwa kwenye sala za kulipa"
+    "owed": "Zimeongezwa kwenye sala za kulipa",
+    "times": "Nyakati za swala za mwezi huu"
   },
   "family": {
     "title": "Familia yangu",
@@ -2195,5 +2238,20 @@
     "missed": "Sikufunga (ya kulipa)",
     "year": "Funga za sunna mwaka huu wa Hijria: {{n}}",
     "hint": "Chagua siku na uandike funga yake. Siku ya Ramadhani ambayo hukufunga huongezwa kwenye za kulipa, na funga ya kulipa hupunguza moja."
+  },
+  "prayerCard": {
+    "title": "Kadi ya swala",
+    "follow": "Kufuatilia nini",
+    "followPrayed": "Swala tano",
+    "followMosque": "Swala msikitini",
+    "mosqueHint": "Gusa mara ya kwanza: umeswali msikitini. Ya pili: umeswali kwingine. Ya tatu: futa.",
+    "mosqueOf": "{{n}} kati ya 5 msikitini",
+    "inMosque": "Msikitini",
+    "shown": "Kadi inaonyesha nini",
+    "show": "Onyesha kadi kwenye ukurasa wa mwanzo",
+    "week": "Siku saba zilizopita",
+    "streak": "Siku kamili mfululizo",
+    "athkar": "Hesabu adhkari za asubuhi na jioni",
+    "hiddenHint": "Unaweza kuirudisha hapa au kwenye Mipangilio."
   }
 }

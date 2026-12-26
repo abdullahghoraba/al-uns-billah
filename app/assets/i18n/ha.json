@@ -798,7 +798,32 @@
     "invalid": "Shigar da cikakkiyar lambar shafi (1–604) da cikakkiyar lambar kwanaki mai kyau. Kammala duk wani shiri mai aiki da farko.",
     "byPrayer": "An raba tsakanin salloli biyar",
     "notStarted": "Ba a fara karatu ba tukuna",
-    "partRead": "An karanta"
+    "partRead": "An karanta",
+    "times": "Lokutan karatu",
+    "timesHint": "Zaɓi lokutan da kake da sarari don Alƙur’ani. Za a raba shafukan rana a tsakaninsu.",
+    "fivePrayers": "Bayan salloli biyar",
+    "fajrMaghrib": "Bayan Asuba da kafin Magariba",
+    "time": "Lokacin karatu {{n}}",
+    "addTime": "Ƙara lokaci",
+    "afterPrayer": "Bayan {{prayer}}",
+    "beforePrayer": "Kafin {{prayer}}",
+    "atTime": "A ƙayyadadden lokaci",
+    "atOnce": "Daidai lokacin",
+    "needPlace": "Saita wurin da kake a lokutan salla da tunatarwa domin a lissafa waɗannan lokuta.",
+    "remind": "Tunatar da ni a waɗannan lokuta",
+    "remindHint": "Yana buɗe mushafi inda ka tsaya",
+    "inexact": "Tunatarwa na iya jinkiri har sai ka ba da izinin ƙararrawa ta daidai lokaci.",
+    "again": "Fara sabuwar sauka idan na gama",
+    "againHint": "Mai tsawon lokaci ɗaya, don fiye da ɗaya a wata",
+    "byTimes": "An raba tsakanin lokutan karatunka",
+    "finishOn": "Za a gama ranar {{date}}",
+    "changeFinish": "Canja ranar gamawa",
+    "monthly": "Sauka nawa a wata?",
+    "finish": "Ranar gamawa",
+    "pace": "Kowace rana: shafuka {{pages}}, kusan juzu’i {{juz}}",
+    "remindTitle": "Lokacin karatun Alƙur’ani ya yi",
+    "remindExact": "Shafuka {{from}}–{{to}}. Taɓa don ci gaba daga inda ka tsaya.",
+    "remindLater": "Shafuka {{pages}}. Taɓa don ci gaba daga inda ka tsaya."
   },
   "tafsirLib": {
     "title": "Ɗakin karatu na tafsiri",
@@ -819,7 +844,7 @@
     "imported": "Tafsirai da aka shigo da su daga fayil",
     "import": "Shigo da tafsiri daga fayil…",
     "importing": "Ana shigowa…",
-    "importedFile": "Fayil ɗin da aka shigo da shi",
+    "importedFile": "Fayil da aka shigo da shi",
     "importDone": "An shigo da \"{{name}}\". Za ka same shi a jerin tafsirai idan ka taɓa kowace aya.",
     "importBad": "Ba a iya karanta fayil ɗin ba. Dole ya zama fayil ɗin JSON mai rubutu ga kowace aya.",
     "importEmpty": "Fayil ɗin ba shi da rubutun tafsiri ga kowace aya.",
@@ -933,7 +958,9 @@
     "testTitle": "Gwajin kiran salla",
     "testBody": "Kiran salla yana aiki a wayarka.",
     "renewTitle": "Buɗe manhajar don kiran salla ya ci gaba",
-    "renewBody": "Lokutan kiran salla da aka tsara sun kusa ƙarewa. Buɗe manhajar sau ɗaya don sabunta su."
+    "renewBody": "Lokutan kiran salla da aka tsara sun kusa ƙarewa. Buɗe manhajar sau ɗaya don sabunta su.",
+    "moreMuezzins": "Duk ladanai ({{n}})",
+    "fewerMuezzins": "Ɓoye ladanai"
   },
   "athkarPrefs": {
     "title": "Zaɓuɓɓukan zikiri",
@@ -1414,7 +1441,10 @@
     "ready": "Karatun ya shirya don rabawa",
     "hadithOnly": "hadisi kaɗai",
     "hadithFull": "tare da bayani da matsayi",
-    "separate": "An naɗi waɗannan ayoyi da tsare-tsare daban-daban, don haka za a raba kowace aya a fayil ɗinta."
+    "separate": "An naɗi waɗannan ayoyi da tsare-tsare daban-daban, don haka za a raba kowace aya a fayil ɗinta.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook ba ya karɓar rubutu daga wasu manhajoji, don haka ana aika hadisin a matsayin hoto kuma ana kwafin rubutunsa. A cikin saƙonka, danna ka riƙe, sannan zaɓi Manna.",
+    "facebookGo": "Kwafi ka raba"
   },
   "recall": {
     "title": "Gwada haddarka",
@@ -1686,7 +1716,7 @@
     "loop": "Fara ruƙiyya daga farko idan ta ƙare",
     "offline": "Ba a iya kunna sautin ba. Duba intanet ka sake gwadawa.",
     "length": "Ayoyi {{count}} na Alƙur'ani",
-    "times": "Fatiha sau bakwai, Ikhlas da Mu'awwizatain sau uku kowanne (kamar yadda yake a fatawar Sheikh Ibn Baz)",
+    "times": "Fatiha sau bakwai, Ikhlas da Mu'awwizatain sau uku kowanne",
     "timesCount": "sau {{count}}",
     "rep": "{{n}} cikin {{total}}",
     "verses": "Ayoyin ruƙiyya",
@@ -2084,7 +2114,13 @@
     "family": "Iyalina: bi sallolin ’ya’yanka da haddarsu",
     "drive": "Ajiya kai tsaye a Google Drive, da sauƙin komawa sabuwar waya",
     "watch": "Manhaja a agogonka (Wear OS): salla ta gaba, lokuta da tasbihi",
-    "wird": "Wuridinka an raba shi tsakanin salloli, rajistar azumi da ramuwa, da gwajin kiran salla"
+    "wird": "Wuridinka an raba shi tsakanin salloli, rajistar azumi da ramuwa, da gwajin kiran salla",
+    "reader": "Azkar da muryar Balarabe mai karatu, ko a rubuce a allo ba sauti",
+    "flip": "Buɗe shafukan mushafi ya fi sauri da sauƙi, da rabuwa mai sanyin ido tsakanin shafuka",
+    "khatmahTimes": "Sauka: zaɓi lokutan karatu da ranar gamawa, da tunatarwa mai buɗe mushafi inda ka tsaya",
+    "mosque": "Katin salloli yadda kake so: bi sallar masallaci, ko ka ɓoye shi",
+    "prayerTimes": "Kalandar salla da kwanan watan Hijira da lokutan kowace rana",
+    "athan": "Saitunan kiran salla sun fi bayyana: kowace salla a layi ɗaya"
   },
   "groupKhatmah": {
     "title": "Saukar rukuni",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Azkar da murya",
-    "intro": "Waya tana faɗin gajeren zikiri da murya lokaci-lokaci, ko da an rufe manhajar kuma allo ya kashe.",
-    "enable": "Faɗi azkar da murya",
+    "intro": "Lokaci zuwa lokaci wayar tana tunatar da kai da gajeren zikiri: da muryar mai karatu, ko a rubuce a allo har sai ka taɓa shi, ko da manhajar a rufe take.",
+    "enable": "Tunatar da ni azkar",
     "every": "Kowane",
     "minutes": "minti {{n}}",
     "hour": "Awa",
@@ -2138,8 +2174,14 @@
     "listen": "Saurara",
     "fridayList": "Azkar na Juma’a",
     "silentWhen": "Yana kuma yin shiru idan waya tana shiru, girgiza ko kar a dame ni, yayin kira, da kuma idan wani sauti yana kunne.",
-    "noVoice": "Wayarka ba ta da muryar Larabci. Saka ta daga saitunan karanta rubutu, sannan ka dawo nan.",
-    "voiceSettings": "Buɗe saitunan murya"
+    "how": "Yadda",
+    "mode": {
+      "voice": "Murya kawai",
+      "show": "A allo kawai, ba sauti",
+      "both": "Murya da allo"
+    },
+    "needOverlay": "Ba da izini manhajar ta bayyana a kan sauran manhajoji domin zikirin ya fito a allo. Kafin nan zai zo a matsayin sanarwa.",
+    "credit": "Murya: Sheikh Hamad ad-Duraihim, daga rikodin Hisn al-Muslim a hisnmuslim.com"
   },
   "find": {
     "pages": "Shafukan manhaja",
@@ -2155,7 +2197,8 @@
     "kept": "Abin da ka kiyaye a wannan wata",
     "hint": "Yi alama ga sallolin da ka yi, a nan ko a shafin farko, don ganin watanka.",
     "owe": "Ƙara waɗanda ba a yi wa alama ba cikin ramuwa: {{n}}",
-    "owed": "An ƙara su cikin sallolin ramuwa"
+    "owed": "An ƙara su cikin sallolin ramuwa",
+    "times": "Lokutan salla na wannan watan"
   },
   "family": {
     "title": "Iyalina",
@@ -2195,5 +2238,20 @@
     "missed": "Ban yi azumi ba (zan rama)",
     "year": "Azumin nafila a wannan shekarar Hijira: {{n}}",
     "hint": "Zaɓi rana ka rubuta azuminta. Ranar Ramadan da ba ka yi azumi ba ana ƙara ta ga ramuwa, azumin ramuwa kuma yana rage ɗaya."
+  },
+  "prayerCard": {
+    "title": "Katin salloli",
+    "follow": "Me za a bi",
+    "followPrayed": "Salloli biyar",
+    "followMosque": "Salla a masallaci",
+    "mosqueHint": "Taɓawa ta farko: an yi a masallaci. Ta biyu: an yi a wani wuri. Ta uku: share.",
+    "mosqueOf": "{{n}} cikin 5 a masallaci",
+    "inMosque": "A masallaci",
+    "shown": "Abin da katin yake nunawa",
+    "show": "Nuna katin a shafin farko",
+    "week": "Kwanaki bakwai da suka wuce",
+    "streak": "Cikakkun kwanaki a jere",
+    "athkar": "Ƙidaya azkar na safe da na yamma",
+    "hiddenHint": "Kana iya dawo da shi daga nan ko daga Saituna."
   }
 }

@@ -798,7 +798,32 @@
     "invalid": "Gib eine ganze Seitenzahl (1–604) und eine positive ganze Anzahl von Tagen ein. Beende zuerst einen laufenden Plan.",
     "byPrayer": "Auf die fünf Gebete verteilt",
     "notStarted": "Noch nicht begonnen",
-    "partRead": "Gelesen"
+    "partRead": "Gelesen",
+    "times": "Lesezeiten",
+    "timesHint": "Wähle, wann du Zeit für den Koran hast. Die Seiten des Tages werden auf diese Zeiten verteilt.",
+    "fivePrayers": "Nach den fünf Gebeten",
+    "fajrMaghrib": "Nach Fajr und vor Maghrib",
+    "time": "Lesezeit {{n}}",
+    "addTime": "Zeit hinzufügen",
+    "afterPrayer": "Nach {{prayer}}",
+    "beforePrayer": "Vor {{prayer}}",
+    "atTime": "Zu fester Uhrzeit",
+    "atOnce": "Genau dann",
+    "needPlace": "Gib deinen Ort bei Gebetszeiten und Erinnerungen an, damit diese Zeiten berechnet werden.",
+    "remind": "Zu diesen Zeiten erinnern",
+    "remindHint": "Öffnet den Mushaf dort, wo du aufgehört hast",
+    "inexact": "Erinnerungen können sich verspäten, bis du exakte Alarme erlaubst.",
+    "again": "Nach dem Abschluss eine neue Khatmah beginnen",
+    "againHint": "Mit gleicher Dauer, für mehr als eine im Monat",
+    "byTimes": "Auf deine Lesezeiten verteilt",
+    "finishOn": "Endet am {{date}}",
+    "changeFinish": "Enddatum ändern",
+    "monthly": "Khatmahs im Monat",
+    "finish": "Enddatum",
+    "pace": "Täglich: {{pages}} Seiten, etwa {{juz}} Juz",
+    "remindTitle": "Zeit für deine Koranlesung",
+    "remindExact": "Seiten {{from}}–{{to}}. Tippe, um dort weiterzulesen, wo du aufgehört hast.",
+    "remindLater": "{{pages}} Seiten. Tippe, um dort weiterzulesen, wo du aufgehört hast."
   },
   "tafsirLib": {
     "title": "Tafsir-Bibliothek",
@@ -933,7 +958,9 @@
     "testTitle": "Adhan-Test",
     "testBody": "Der Adhan funktioniert auf deinem Handy.",
     "renewTitle": "Öffne die App, damit der Adhan weitergeht",
-    "renewBody": "Die geplanten Adhan-Zeiten laufen bald ab. Öffne die App einmal, um sie zu erneuern."
+    "renewBody": "Die geplanten Adhan-Zeiten laufen bald ab. Öffne die App einmal, um sie zu erneuern.",
+    "moreMuezzins": "Alle Muezzins ({{n}})",
+    "fewerMuezzins": "Muezzins ausblenden"
   },
   "athkarPrefs": {
     "title": "Adhkar-Optionen",
@@ -1414,7 +1441,10 @@
     "ready": "Die Rezitation ist bereit zum Teilen",
     "hadithOnly": "nur der Hadith",
     "hadithFull": "mit Erklärung und Einstufung",
-    "separate": "Diese Verse wurden in verschiedenen Formaten aufgenommen, daher wird jeder als eigene Datei geteilt."
+    "separate": "Diese Verse wurden in verschiedenen Formaten aufgenommen, daher wird jeder als eigene Datei geteilt.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook nimmt keinen Text aus anderen Apps an. Der Hadith wird daher als Bild gesendet und sein Text kopiert. Halte im Beitrag das Textfeld gedrückt und wähle „Einfügen“.",
+    "facebookGo": "Kopieren und teilen"
   },
   "recall": {
     "title": "Teste dich",
@@ -1686,7 +1716,7 @@
     "loop": "Ruqya am Ende von vorn beginnen",
     "offline": "Wiedergabe nicht möglich. Prüfe die Internetverbindung und versuche es erneut.",
     "length": "{{count}} Koranverse",
-    "times": "al-Fatiha siebenmal, al-Ichlas und die beiden Mu'awwidhat je dreimal (nach der Fatwa von Scheich Ibn Baz)",
+    "times": "al-Fatiha siebenmal, al-Ichlas und die beiden Mu'awwidhat je dreimal",
     "timesCount": "{{count}}-mal",
     "rep": "{{n}} von {{total}}",
     "verses": "Ruqya-Verse",
@@ -2084,7 +2114,13 @@
     "family": "Meine Familie: Gebete und Auswendiglernen deiner Kinder verfolgen",
     "drive": "Automatische Sicherung in Google Drive und einfacher Umzug auf ein neues Handy",
     "watch": "Die App auf deiner Uhr (Wear OS): nächstes Gebet, Gebetszeiten und Tasbih",
-    "wird": "Dein Wird auf die Gebete verteilt, ein Verzeichnis für Fasten und Nachholtage und ein Adhan-Test"
+    "wird": "Dein Wird auf die Gebete verteilt, ein Verzeichnis für Fasten und Nachholtage und ein Adhan-Test",
+    "reader": "Adhkar mit der Stimme eines arabischen Lesers oder lautlos auf dem Bildschirm",
+    "flip": "Schnelleres, leichteres Blättern im Mushaf und eine ruhigere Trennung der Seiten",
+    "khatmahTimes": "Khatmah: Lesezeiten und Enddatum wählen, mit Erinnerungen, die den Mushaf an deiner Stelle öffnen",
+    "mosque": "Die Gebetskarte nach deinem Wunsch: Gebete in der Moschee verfolgen oder ausblenden",
+    "prayerTimes": "Gebetskalender mit Hidschri-Datum und den Zeiten jedes Tages",
+    "athan": "Klarere Adhan-Einstellungen: jedes Gebet in einer Zeile"
   },
   "groupKhatmah": {
     "title": "Gemeinsame Khatma",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Gesprochene Adhkar",
-    "intro": "Das Telefon spricht ab und zu einen kurzen Dhikr laut, auch bei geschlossener App und ausgeschaltetem Bildschirm.",
-    "enable": "Adhkar laut sprechen",
+    "intro": "Von Zeit zu Zeit erinnert dich das Telefon an einen kurzen Dhikr: mit der Stimme eines Vorlesers oder geschrieben, bis du darauf tippst, auch bei geschlossener App.",
+    "enable": "An Adhkar erinnern",
     "every": "Alle",
     "minutes": "{{n}} Minuten",
     "hour": "Stunde",
@@ -2138,8 +2174,14 @@
     "listen": "Anhören",
     "fridayList": "Adhkar am Freitag",
     "silentWhen": "Es bleibt auch still, wenn das Telefon auf lautlos, Vibration oder „Bitte nicht stören“ steht, bei Anrufen und während anderer Ton läuft.",
-    "noVoice": "Dein Telefon hat keine arabische Stimme. Installiere eine in den Sprachausgabe-Einstellungen und komm dann hierher zurück.",
-    "voiceSettings": "Stimmeinstellungen öffnen"
+    "how": "Art",
+    "mode": {
+      "voice": "Nur Stimme",
+      "show": "Nur auf dem Bildschirm, ohne Ton",
+      "both": "Stimme und Bildschirm"
+    },
+    "needOverlay": "Erlaube der App, über anderen Apps zu erscheinen, damit der Dhikr auf dem Bildschirm steht. Bis dahin kommt er als Benachrichtigung.",
+    "credit": "Stimme: Scheich Hamad ad-Duraihim, Aufnahme von Hisn al-Muslim auf hisnmuslim.com"
   },
   "find": {
     "pages": "Seiten der App",
@@ -2155,7 +2197,8 @@
     "kept": "Verrichtet in diesem Monat",
     "hint": "Hake verrichtete Gebete hier oder auf der Startseite ab, um deinen Monat zu sehen.",
     "owe": "Nicht abgehakte zu den versäumten Gebeten hinzufügen: {{n}}",
-    "owed": "Zu den versäumten Gebeten hinzugefügt"
+    "owed": "Zu den versäumten Gebeten hinzugefügt",
+    "times": "Gebetszeiten dieses Monats"
   },
   "family": {
     "title": "Meine Familie",
@@ -2195,5 +2238,20 @@
     "missed": "Nicht gefastet (nachzuholen)",
     "year": "Freiwillige Fastentage in diesem Hidschra-Jahr: {{n}}",
     "hint": "Wähle einen Tag und trage sein Fasten ein. Ein nicht gefasteter Ramadan-Tag kommt zu den nachzuholenden hinzu, ein nachgeholter zieht einen ab."
+  },
+  "prayerCard": {
+    "title": "Gebetskarte",
+    "follow": "Was verfolgen?",
+    "followPrayed": "Die fünf Gebete",
+    "followMosque": "Gebete in der Moschee",
+    "mosqueHint": "Erstes Tippen: in der Moschee gebetet. Zweites: anderswo gebetet. Drittes: löschen.",
+    "mosqueOf": "{{n}} von 5 in der Moschee",
+    "inMosque": "In der Moschee",
+    "shown": "Inhalt der Karte",
+    "show": "Karte auf der Startseite zeigen",
+    "week": "Die letzten sieben Tage",
+    "streak": "Volle Tage in Folge",
+    "athkar": "Morgen- und Abend-Adhkar mitzählen",
+    "hiddenHint": "Hier oder in den Einstellungen kannst du sie wieder einblenden."
   }
 }

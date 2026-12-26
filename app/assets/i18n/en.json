@@ -798,7 +798,32 @@
     "invalid": "Enter a whole page number (1–604) and a positive whole number of days. End any active plan first.",
     "byPrayer": "Divided among the five prayers",
     "notStarted": "Reading not started yet",
-    "partRead": "Read"
+    "partRead": "Read",
+    "times": "Reading times",
+    "timesHint": "Choose when you have time for the Quran. The day’s pages are divided between these times.",
+    "fivePrayers": "After the five prayers",
+    "fajrMaghrib": "After Fajr and before Maghrib",
+    "time": "Reading time {{n}}",
+    "addTime": "Add a time",
+    "afterPrayer": "After {{prayer}}",
+    "beforePrayer": "Before {{prayer}}",
+    "atTime": "At a set time",
+    "atOnce": "Right at it",
+    "needPlace": "Set your location in “Prayer times & reminders” so these times can be worked out.",
+    "remind": "Remind me at these times",
+    "remindHint": "Opens the mushaf where you stopped",
+    "inexact": "Reminders may come late until you allow exact alarms.",
+    "again": "Start another khatmah when I finish",
+    "againHint": "Of the same length, for more than one a month",
+    "byTimes": "Divided among your reading times",
+    "finishOn": "Finishes on {{date}}",
+    "changeFinish": "Change the finish date",
+    "monthly": "Khatmahs in a month",
+    "finish": "Finish date",
+    "pace": "Each day: {{pages}} pages, about {{juz}} juz",
+    "remindTitle": "Time for your Quran reading",
+    "remindExact": "Pages {{from}}–{{to}}. Tap to read from where you stopped.",
+    "remindLater": "{{pages}} pages. Tap to read from where you stopped."
   },
   "tafsirLib": {
     "title": "Tafsir library",
@@ -933,7 +958,9 @@
     "testTitle": "Athan test",
     "testBody": "The athan works on your phone.",
     "renewTitle": "Open the app to keep the athan going",
-    "renewBody": "The scheduled athan times are about to run out. Open the app once to renew them."
+    "renewBody": "The scheduled athan times are about to run out. Open the app once to renew them.",
+    "moreMuezzins": "All muezzins ({{n}})",
+    "fewerMuezzins": "Hide the muezzins"
   },
   "athkarPrefs": {
     "title": "Athkar options",
@@ -1414,7 +1441,10 @@
     "ready": "The recitation is ready to share",
     "hadithOnly": "hadith only",
     "hadithFull": "with explanation and grade",
-    "separate": "These ayat were recorded in different formats, so each will be shared as its own file."
+    "separate": "These ayat were recorded in different formats, so each will be shared as its own file.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook doesn’t accept text from other apps, so the hadith is sent as a picture and its text is copied. In your post, press and hold, then choose Paste.",
+    "facebookGo": "Copy and share"
   },
   "recall": {
     "title": "Test yourself",
@@ -1686,7 +1716,7 @@
     "loop": "Start the ruqyah again when it ends",
     "offline": "The audio could not play. Check your internet connection and try again.",
     "length": "{{count}} ayat of the Quran",
-    "times": "al-Fatihah seven times, al-Ikhlas and the two Mu'awwidhat three times each (as in Sheikh Ibn Baz's fatwa)",
+    "times": "al-Fatihah seven times, al-Ikhlas and the two Mu'awwidhat three times each",
     "timesCount": "{{count}} times",
     "rep": "{{n}} of {{total}}",
     "verses": "Ruqyah verses",
@@ -2084,7 +2114,13 @@
     "family": "My family: follow your children’s prayers and memorization",
     "drive": "Automatic copy to Google Drive, and an easy move to a new phone",
     "watch": "The app on your watch (Wear OS): next prayer, prayer times and tasbih",
-    "wird": "Your wird divided among the prayers, a log for fasting and make-up days, and an athan test"
+    "wird": "Your wird divided among the prayers, a log for fasting and make-up days, and an athan test",
+    "reader": "Athkar in an Arab reader’s voice, or written on the screen without sound until you tap",
+    "flip": "Faster, easier page turning in the mushaf, and a calmer line between pages",
+    "khatmahTimes": "Khatmah: choose your reading times and finish date, with reminders that open the mushaf where you stopped",
+    "mosque": "The prayer card your way: follow prayers in the mosque, or hide it",
+    "prayerTimes": "The prayer calendar with Hijri dates and each day’s times",
+    "athan": "Clearer athan settings: each prayer on one line"
   },
   "groupKhatmah": {
     "title": "Group khatmah",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Spoken athkar",
-    "intro": "The phone says a short dhikr aloud every so often, even with the app closed and the screen off.",
-    "enable": "Say athkar aloud",
+    "intro": "Every so often the phone reminds you with a short dhikr: in a reader’s voice, or written on the screen until you tap it, even with the app closed.",
+    "enable": "Remind me with athkar",
     "every": "Every",
     "minutes": "{{n}} minutes",
     "hour": "Hour",
@@ -2138,8 +2174,14 @@
     "listen": "Listen",
     "fridayList": "Friday athkar",
     "silentWhen": "It also stays silent when the phone is on silent, vibrate or do not disturb, during calls, and while other audio plays.",
-    "noVoice": "Your phone has no Arabic voice. Install one in the text-to-speech settings, then come back here.",
-    "voiceSettings": "Open voice settings"
+    "how": "How",
+    "mode": {
+      "voice": "Voice only",
+      "show": "On screen only, without sound",
+      "both": "Voice and on screen"
+    },
+    "needOverlay": "Let the app appear over other apps so the dhikr can show on the screen. Until then it comes as a notification.",
+    "credit": "Voice: Sheikh Hamad ad-Duraihim, from the recording of Hisn al-Muslim at hisnmuslim.com"
   },
   "find": {
     "pages": "Pages of the app",
@@ -2155,7 +2197,8 @@
     "kept": "Kept this month",
     "hint": "Tick the prayers you pray, here or on the home page, to see your month.",
     "owe": "Add what is not ticked to missed prayers: {{n}}",
-    "owed": "Added to your missed prayers"
+    "owed": "Added to your missed prayers",
+    "times": "Prayer times this month"
   },
   "family": {
     "title": "My family",
@@ -2195,5 +2238,20 @@
     "missed": "Did not fast (to make up)",
     "year": "Voluntary fasts this Hijri year: {{n}}",
     "hint": "Choose a day and record its fast. A Ramadan day you did not fast is added to those to make up, and a make-up fast takes one off."
+  },
+  "prayerCard": {
+    "title": "Prayer card",
+    "follow": "What to follow",
+    "followPrayed": "The five prayers",
+    "followMosque": "Prayers in the mosque",
+    "mosqueHint": "First tap: prayed in the mosque. Second: prayed elsewhere. Third: clear.",
+    "mosqueOf": "{{n}} of 5 in the mosque",
+    "inMosque": "In the mosque",
+    "shown": "What the card shows",
+    "show": "Show the card on the home page",
+    "week": "The last seven days",
+    "streak": "Full days in a row",
+    "athkar": "Count the morning and evening athkar",
+    "hiddenHint": "You can bring it back here or from Settings."
   }
 }

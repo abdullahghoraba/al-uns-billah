@@ -798,7 +798,32 @@
     "invalid": "Tam sayı bir sayfa numarası (1–604) ve pozitif tam sayı bir gün sayısı girin. Önce etkin planı bitirin.",
     "byPrayer": "Beş vakte bölünmüş",
     "notStarted": "Okumaya henüz başlanmadı",
-    "partRead": "Okundu"
+    "partRead": "Okundu",
+    "times": "Okuma vakitleri",
+    "timesHint": "Kur’an için boş olduğunuz vakitleri seçin. Günün sayfaları bu vakitlere bölünür.",
+    "fivePrayers": "Beş vakit namazdan sonra",
+    "fajrMaghrib": "Sabah namazından sonra, akşamdan önce",
+    "time": "Okuma vakti {{n}}",
+    "addTime": "Vakit ekle",
+    "afterPrayer": "{{prayer}} sonrası",
+    "beforePrayer": "{{prayer}} öncesi",
+    "atTime": "Belirli bir saatte",
+    "atOnce": "Tam vaktinde",
+    "needPlace": "Bu vakitlerin hesaplanması için namaz vakitleri ve hatırlatmalar sayfasında konumunuzu belirleyin.",
+    "remind": "Bu vakitlerde hatırlat",
+    "remindHint": "Mushafı kaldığınız yerden açar",
+    "inexact": "Kesin alarmlara izin verene kadar hatırlatmalar gecikebilir.",
+    "again": "Bitince yeni hatim başlat",
+    "againHint": "Aynı sürede, ayda birden fazla hatim için",
+    "byTimes": "Okuma vakitlerinize bölündü",
+    "finishOn": "Bitiş: {{date}}",
+    "changeFinish": "Bitiş tarihini değiştir",
+    "monthly": "Ayda kaç hatim?",
+    "finish": "Bitiş tarihi",
+    "pace": "Günde {{pages}} sayfa, yaklaşık {{juz}} cüz",
+    "remindTitle": "Kur’an okuma vaktiniz",
+    "remindExact": "Sayfa {{from}}–{{to}}. Kaldığınız yerden okumak için dokunun.",
+    "remindLater": "{{pages}} sayfa. Kaldığınız yerden okumak için dokunun."
   },
   "tafsirLib": {
     "title": "Tefsir kütüphanesi",
@@ -933,7 +958,9 @@
     "testTitle": "Ezan denemesi",
     "testBody": "Ezan telefonunda çalışıyor.",
     "renewTitle": "Ezanın sürmesi için uygulamayı aç",
-    "renewBody": "Kurulu ezan vakitleri bitmek üzere. Yenilemek için uygulamayı bir kez aç."
+    "renewBody": "Kurulu ezan vakitleri bitmek üzere. Yenilemek için uygulamayı bir kez aç.",
+    "moreMuezzins": "Tüm müezzinler ({{n}})",
+    "fewerMuezzins": "Müezzinleri gizle"
   },
   "athkarPrefs": {
     "title": "Zikir seçenekleri",
@@ -1414,7 +1441,10 @@
     "ready": "Tilavet paylaşılmaya hazır",
     "hadithOnly": "yalnız hadis",
     "hadithFull": "şerhi ve derecesiyle",
-    "separate": "Bu ayetler farklı biçimlerde kaydedilmiş, bu yüzden her biri ayrı dosya olarak paylaşılacak."
+    "separate": "Bu ayetler farklı biçimlerde kaydedilmiş, bu yüzden her biri ayrı dosya olarak paylaşılacak.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook diğer uygulamalardan metin kabul etmez; bu yüzden hadis resim olarak gönderilir, metni de kopyalanır. Gönderinizde basılı tutup Yapıştır’ı seçin.",
+    "facebookGo": "Kopyala ve paylaş"
   },
   "recall": {
     "title": "Kendini sına",
@@ -1686,7 +1716,7 @@
     "loop": "Bitince rukyeyi baştan başlat",
     "offline": "Ses çalınamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.",
     "length": "Kur'an'dan {{count}} ayet",
-    "times": "Fâtiha yedi kez, İhlâs ve Muavvizeteyn üçer kez (Şeyh İbn Bâz'ın fetvasındaki gibi)",
+    "times": "Fâtiha yedi kez, İhlâs ve Muavvizeteyn üçer kez",
     "timesCount": "{{count}} kez",
     "rep": "{{n}}/{{total}}",
     "verses": "Rukye ayetleri",
@@ -2084,7 +2114,13 @@
     "family": "Ailem: çocuklarının namazını ve ezberini takip et",
     "drive": "Google Drive’a otomatik kayıt ve yeni telefona kolay geçiş",
     "watch": "Uygulama saatinde (Wear OS): sıradaki namaz, vakitler ve tesbih",
-    "wird": "Virdin vakitlere bölünmüş, oruç ve kaza kaydı, ezan denemesi"
+    "wird": "Virdin vakitlere bölünmüş, oruç ve kaza kaydı, ezan denemesi",
+    "reader": "Zikirler Arap bir okuyucunun sesiyle ya da ekranda sessizce yazılı",
+    "flip": "Mushafta daha hızlı ve kolay sayfa çevirme, sayfalar arasında daha sade ayrım",
+    "khatmahTimes": "Hatim: okuma vakitlerinizi ve bitiş tarihini seçin; hatırlatma mushafı kaldığınız yerden açar",
+    "mosque": "Namaz kartı istediğiniz gibi: camide kılınanları takip edin ya da gizleyin",
+    "prayerTimes": "Hicri tarihler ve her günün vakitleriyle namaz takvimi",
+    "athan": "Daha açık ezan ayarları: her namaz tek satırda"
   },
   "groupKhatmah": {
     "title": "Toplu hatim",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Sesli zikirler",
-    "intro": "Telefon, uygulama kapalı ve ekran sönük olsa bile belirli aralıklarla kısa bir zikri sesli söyler.",
-    "enable": "Zikirleri sesli söyle",
+    "intro": "Telefon belirli aralıklarla kısa bir zikri hatırlatır: bir okuyucunun sesiyle ya da siz dokunana kadar ekranda yazılı olarak, uygulama kapalıyken bile.",
+    "enable": "Zikirleri hatırlat",
     "every": "Her",
     "minutes": "{{n}} dakika",
     "hour": "Saat",
@@ -2138,8 +2174,14 @@
     "listen": "Dinle",
     "fridayList": "Cuma zikirleri",
     "silentWhen": "Telefon sessizde, titreşimde veya rahatsız etme modundayken, görüşme sırasında ve başka ses çalarken de susar.",
-    "noVoice": "Telefonunuzda Arapça ses yok. Metin okuma ayarlarından yükleyip buraya dönün.",
-    "voiceSettings": "Ses ayarlarını aç"
+    "how": "Şekil",
+    "mode": {
+      "voice": "Yalnızca ses",
+      "show": "Yalnızca ekranda, sessiz",
+      "both": "Ses ve ekran"
+    },
+    "needOverlay": "Zikrin ekranda görünmesi için uygulamanın diğer uygulamaların üzerinde görünmesine izin verin. O zamana kadar bildirim olarak gelir.",
+    "credit": "Ses: Şeyh Hamed ed-Düreyhim, hisnmuslim.com’daki Hısnü’l-Müslim kaydından"
   },
   "find": {
     "pages": "Uygulama sayfaları",
@@ -2155,7 +2197,8 @@
     "kept": "Bu ay kıldıkların",
     "hint": "Ayını görmek için kıldığın namazları burada veya ana sayfada işaretle.",
     "owe": "İşaretlenmeyenleri kaza namazlarına ekle: {{n}}",
-    "owed": "Kaza namazlarına eklendi"
+    "owed": "Kaza namazlarına eklendi",
+    "times": "Bu ayın namaz vakitleri"
   },
   "family": {
     "title": "Ailem",
@@ -2195,5 +2238,20 @@
     "missed": "Tutmadım (kaza edilecek)",
     "year": "Bu hicri yıldaki nafile oruçlar: {{n}}",
     "hint": "Bir gün seç ve orucunu kaydet. Ramazan’da tutmadığın gün kazaya eklenir, kaza orucu bir gün düşürür."
+  },
+  "prayerCard": {
+    "title": "Namaz kartı",
+    "follow": "Ne takip edilsin?",
+    "followPrayed": "Beş vakit namaz",
+    "followMosque": "Camide kılınan namazlar",
+    "mosqueHint": "İlk dokunuş: camide kılındı. İkinci: başka yerde kılındı. Üçüncü: sil.",
+    "mosqueOf": "Camide {{n}}/5",
+    "inMosque": "Camide",
+    "shown": "Kartta görünenler",
+    "show": "Kartı ana sayfada göster",
+    "week": "Son yedi gün",
+    "streak": "Üst üste tam günler",
+    "athkar": "Sabah ve akşam zikirlerini say",
+    "hiddenHint": "Buradan veya Ayarlar’dan yeniden gösterebilirsiniz."
   }
 }

@@ -798,7 +798,32 @@
     "invalid": "Butun sahifa raqami (1–604) va musbat butun kunlar sonini kiriting. Avval faol rejani tugating.",
     "byPrayer": "Besh namozga bo‘lingan",
     "notStarted": "O‘qish hali boshlanmagan",
-    "partRead": "O‘qildi"
+    "partRead": "O‘qildi",
+    "times": "Oʻqish vaqtlari",
+    "timesHint": "Qurʼon uchun boʻsh vaqtlaringizni tanlang. Kunlik sahifalar shu vaqtlarga boʻlinadi.",
+    "fivePrayers": "Besh vaqt namozdan keyin",
+    "fajrMaghrib": "Bomdoddan keyin va shomdan oldin",
+    "time": "Oʻqish vaqti {{n}}",
+    "addTime": "Vaqt qoʻshish",
+    "afterPrayer": "{{prayer}}dan keyin",
+    "beforePrayer": "{{prayer}}dan oldin",
+    "atTime": "Belgilangan soatda",
+    "atOnce": "Aynan vaqtida",
+    "needPlace": "Bu vaqtlar hisoblanishi uchun namoz vaqtlari va eslatmalarda joylashuvingizni belgilang.",
+    "remind": "Shu vaqtlarda eslatish",
+    "remindHint": "Mushafni toʻxtagan joyingizdan ochadi",
+    "inexact": "Aniq budilnikka ruxsat bermaguningizcha eslatmalar kechikishi mumkin.",
+    "again": "Tugagach yangi xatm boshlash",
+    "againHint": "Xuddi shu muddatda, oyiga bir nechta xatm uchun",
+    "byTimes": "Oʻqish vaqtlaringizga boʻlingan",
+    "finishOn": "{{date}} kuni tugaydi",
+    "changeFinish": "Tugash sanasini oʻzgartirish",
+    "monthly": "Oyiga nechta xatm?",
+    "finish": "Tugash sanasi",
+    "pace": "Har kuni {{pages}} sahifa, taxminan {{juz}} pora",
+    "remindTitle": "Qurʼon oʻqish vaqti keldi",
+    "remindExact": "{{from}}–{{to}}-sahifalar. Toʻxtagan joydan oʻqish uchun bosing.",
+    "remindLater": "{{pages}} sahifa. Toʻxtagan joydan oʻqish uchun bosing."
   },
   "tafsirLib": {
     "title": "Tafsir kutubxonasi",
@@ -933,7 +958,9 @@
     "testTitle": "Azon sinovi",
     "testBody": "Azon telefoningizda ishlayapti.",
     "renewTitle": "Azon davom etishi uchun ilovani oching",
-    "renewBody": "Rejalashtirilgan azon vaqtlari tugamoqda. Yangilash uchun ilovani bir marta oching."
+    "renewBody": "Rejalashtirilgan azon vaqtlari tugamoqda. Yangilash uchun ilovani bir marta oching.",
+    "moreMuezzins": "Barcha muazzinlar ({{n}})",
+    "fewerMuezzins": "Muazzinlarni yashirish"
   },
   "athkarPrefs": {
     "title": "Zikr sozlamalari",
@@ -1414,7 +1441,10 @@
     "ready": "Tilovat ulashishga tayyor",
     "hadithOnly": "faqat hadis",
     "hadithFull": "sharhi va darajasi bilan",
-    "separate": "Bu oyatlar turli formatlarda yozilgan, shuning uchun har biri alohida fayl sifatida ulashiladi."
+    "separate": "Bu oyatlar turli formatlarda yozilgan, shuning uchun har biri alohida fayl sifatida ulashiladi.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook boshqa ilovalardan matn qabul qilmaydi, shuning uchun hadis rasm sifatida yuboriladi va matni nusxalanadi. Postda bosib turing, so‘ng “Joylash”ni tanlang.",
+    "facebookGo": "Nusxalash va ulashish"
   },
   "recall": {
     "title": "O'zingizni sinang",
@@ -1686,7 +1716,7 @@
     "loop": "Tugagach ruqyani boshidan boshlash",
     "offline": "Ovoz ijro bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.",
     "length": "Qur'ondan {{count}} oyat",
-    "times": "Fotiha yetti marta, Ixlos va Muavvizatayn uch martadan (Shayx Ibn Boz fatvosiga ko'ra)",
+    "times": "Fotiha yetti marta, Ixlos va Muavvizatayn uch martadan",
     "timesCount": "{{count}} marta",
     "rep": "{{n}}/{{total}}",
     "verses": "Ruqya oyatlari",
@@ -2084,7 +2114,13 @@
     "family": "Oilam: farzandlaringizning namozi va yodlashini kuzating",
     "drive": "Google Drive’ga avtomatik nusxa va yangi telefonga oson o‘tish",
     "watch": "Ilova soatingizda (Wear OS): keyingi namoz, vaqtlar va tasbeh",
-    "wird": "Virdingiz namozlarga bo‘lingan, ro‘za va qazo hisobi hamda azon sinovi"
+    "wird": "Virdingiz namozlarga bo‘lingan, ro‘za va qazo hisobi hamda azon sinovi",
+    "reader": "Zikrlar arab qorisi ovozida yoki ekranda ovozsiz yozilgan holda",
+    "flip": "Mushaf sahifalarini varaqlash tezroq va oson, sahifalar orasi osoyishtaroq",
+    "khatmahTimes": "Xatm: oʻqish vaqtlari va tugash sanasini tanlang, eslatma mushafni toʻxtagan joyingizdan ochadi",
+    "mosque": "Namoz kartasi oʻzingizga mos: masjiddagi namozlarni kuzating yoki yashiring",
+    "prayerTimes": "Hijriy sanalar va har kunning vaqtlari bilan namoz taqvimi",
+    "athan": "Azon sozlamalari aniqroq: har bir namoz bitta qatorda"
   },
   "groupKhatmah": {
     "title": "Jamoaviy xatm",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Ovozli zikrlar",
-    "intro": "Telefon ilova yopiq va ekran o‘chiq bo‘lsa ham vaqti-vaqti bilan qisqa zikrni ovoz chiqarib aytadi.",
-    "enable": "Zikrlarni ovozli aytish",
+    "intro": "Telefon vaqti-vaqti bilan qisqa zikrni eslatadi: qori ovozida yoki siz bosguningizcha ekranda yozilgan holda, ilova yopiq boʻlsa ham.",
+    "enable": "Zikrlarni eslatish",
     "every": "Har",
     "minutes": "{{n}} daqiqa",
     "hour": "Soat",
@@ -2138,8 +2174,14 @@
     "listen": "Tinglash",
     "fridayList": "Juma zikrlari",
     "silentWhen": "Telefon ovozsiz, tebranish yoki bezovta qilmang rejimida, qo‘ng‘iroq paytida va boshqa ovoz ijro etilayotganda ham jim turadi.",
-    "noVoice": "Telefoningizda arabcha ovoz yo‘q. Uni matnni o‘qish sozlamalaridan o‘rnatib, shu yerga qayting.",
-    "voiceSettings": "Ovoz sozlamalarini ochish"
+    "how": "Usul",
+    "mode": {
+      "voice": "Faqat ovoz",
+      "show": "Faqat ekranda, ovozsiz",
+      "both": "Ovoz va ekran"
+    },
+    "needOverlay": "Zikr ekranda chiqishi uchun ilovaga boshqa ilovalar ustida koʻrinishga ruxsat bering. Ungacha u bildirishnoma boʻlib keladi.",
+    "credit": "Ovoz: shayx Hamad ad-Duroyhim, hisnmuslim.com saytidagi Hisnul Muslim yozuvidan"
   },
   "find": {
     "pages": "Ilova sahifalari",
@@ -2155,7 +2197,8 @@
     "kept": "Shu oyda o‘qilgan",
     "hint": "Oyingizni ko‘rish uchun o‘qigan namozlaringizni shu yerda yoki bosh sahifada belgilang.",
     "owe": "Belgilanmaganlarni qazo namozlarga qo‘shish: {{n}}",
-    "owed": "Qazo namozlarga qo‘shildi"
+    "owed": "Qazo namozlarga qo‘shildi",
+    "times": "Shu oydagi namoz vaqtlari"
   },
   "family": {
     "title": "Oilam",
@@ -2195,5 +2238,20 @@
     "missed": "Tutmadim (qazosi bor)",
     "year": "Bu hijriy yildagi nafl ro‘zalar: {{n}}",
     "hint": "Kunni tanlang va ro‘zasini belgilang. Ramazonda tutilmagan kun qazoga qo‘shiladi, qazo ro‘za esa bittasini kamaytiradi."
+  },
+  "prayerCard": {
+    "title": "Namoz kartasi",
+    "follow": "Nimani kuzatish",
+    "followPrayed": "Besh vaqt namoz",
+    "followMosque": "Masjiddagi namozlar",
+    "mosqueHint": "Birinchi bosish: masjidda oʻqildi. Ikkinchi: boshqa joyda oʻqildi. Uchinchi: oʻchirish.",
+    "mosqueOf": "5 tadan {{n}} tasi masjidda",
+    "inMosque": "Masjidda",
+    "shown": "Kartada nima koʻrinsin",
+    "show": "Kartani bosh sahifada koʻrsatish",
+    "week": "Oxirgi yetti kun",
+    "streak": "Ketma-ket toʻliq kunlar",
+    "athkar": "Tong va oqshom zikrlarini hisoblash",
+    "hiddenHint": "Uni shu yerdan yoki Sozlamalardan qaytarishingiz mumkin."
   }
 }

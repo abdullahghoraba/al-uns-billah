@@ -798,7 +798,32 @@
     "invalid": "Masukkan nomor halaman bulat (1–604) dan jumlah hari bulat positif. Akhiri dulu rencana yang sedang berjalan.",
     "byPrayer": "Dibagi pada lima salat",
     "notStarted": "Belum mulai membaca",
-    "partRead": "Sudah dibaca"
+    "partRead": "Sudah dibaca",
+    "times": "Waktu membaca",
+    "timesHint": "Pilih waktu luang Anda untuk Al-Qur’an. Halaman hari itu dibagi ke waktu-waktu ini.",
+    "fivePrayers": "Setelah salat lima waktu",
+    "fajrMaghrib": "Setelah Subuh dan sebelum Magrib",
+    "time": "Waktu membaca {{n}}",
+    "addTime": "Tambah waktu",
+    "afterPrayer": "Setelah {{prayer}}",
+    "beforePrayer": "Sebelum {{prayer}}",
+    "atTime": "Pada jam tertentu",
+    "atOnce": "Tepat waktunya",
+    "needPlace": "Atur lokasi Anda di jadwal salat & pengingat agar waktu ini dapat dihitung.",
+    "remind": "Ingatkan pada waktu ini",
+    "remindHint": "Membuka mushaf di tempat Anda berhenti",
+    "inexact": "Pengingat bisa terlambat sampai Anda mengizinkan alarm tepat waktu.",
+    "again": "Mulai khatam baru setelah selesai",
+    "againHint": "Dengan durasi sama, untuk lebih dari sekali sebulan",
+    "byTimes": "Dibagi ke waktu membaca Anda",
+    "finishOn": "Selesai pada {{date}}",
+    "changeFinish": "Ubah tanggal selesai",
+    "monthly": "Khatam dalam sebulan",
+    "finish": "Tanggal selesai",
+    "pace": "Per hari: {{pages}} halaman, sekitar {{juz}} juz",
+    "remindTitle": "Waktunya membaca Al-Qur’an",
+    "remindExact": "Halaman {{from}}–{{to}}. Ketuk untuk melanjutkan dari tempat Anda berhenti.",
+    "remindLater": "{{pages}} halaman. Ketuk untuk melanjutkan dari tempat Anda berhenti."
   },
   "tafsirLib": {
     "title": "Perpustakaan tafsir",
@@ -819,7 +844,7 @@
     "imported": "Tafsir yang diimpor dari file",
     "import": "Impor tafsir dari file…",
     "importing": "Mengimpor…",
-    "importedFile": "File yang diimpor",
+    "importedFile": "Berkas impor",
     "importDone": "\"{{name}}\" diimpor. Anda akan menemukannya di daftar tafsir saat mengetuk ayat mana pun.",
     "importBad": "File tidak dapat dibaca. Harus berupa file JSON dengan teks untuk setiap ayat.",
     "importEmpty": "File tidak berisi teks tafsir untuk ayat mana pun.",
@@ -933,7 +958,9 @@
     "testTitle": "Uji azan",
     "testBody": "Azan berfungsi di ponsel Anda.",
     "renewTitle": "Buka aplikasi agar azan berlanjut",
-    "renewBody": "Jadwal azan hampir habis. Buka aplikasi sekali untuk memperbaruinya."
+    "renewBody": "Jadwal azan hampir habis. Buka aplikasi sekali untuk memperbaruinya.",
+    "moreMuezzins": "Semua muazin ({{n}})",
+    "fewerMuezzins": "Sembunyikan muazin"
   },
   "athkarPrefs": {
     "title": "Opsi zikir",
@@ -1414,7 +1441,10 @@
     "ready": "Tilawah siap dibagikan",
     "hadithOnly": "hadis saja",
     "hadithFull": "dengan penjelasan dan derajat",
-    "separate": "Ayat-ayat ini direkam dalam format berbeda, jadi masing-masing dibagikan sebagai berkas sendiri."
+    "separate": "Ayat-ayat ini direkam dalam format berbeda, jadi masing-masing dibagikan sebagai berkas sendiri.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook tidak menerima teks dari aplikasi lain, jadi hadis dikirim sebagai gambar dan teksnya disalin. Di kiriman Anda, tekan lama lalu pilih Tempel.",
+    "facebookGo": "Salin dan bagikan"
   },
   "recall": {
     "title": "Uji hafalan",
@@ -1686,7 +1716,7 @@
     "loop": "Ulangi ruqyah dari awal setelah selesai",
     "offline": "Audio tidak dapat diputar. Periksa koneksi internet lalu coba lagi.",
     "length": "{{count}} ayat Al-Qur'an",
-    "times": "al-Fatihah tujuh kali, al-Ikhlas dan al-Mu'awwidzatain masing-masing tiga kali (sesuai fatwa Syaikh Ibnu Baz)",
+    "times": "al-Fatihah tujuh kali, al-Ikhlas dan al-Mu'awwidzatain masing-masing tiga kali",
     "timesCount": "{{count}} kali",
     "rep": "{{n}} dari {{total}}",
     "verses": "Ayat-ayat ruqyah",
@@ -2084,7 +2114,13 @@
     "family": "Keluarga saya: pantau salat dan hafalan anak",
     "drive": "Salinan otomatis ke Google Drive dan pindah ponsel dengan mudah",
     "watch": "Aplikasi di jam Anda (Wear OS): salat berikutnya, waktu salat, dan tasbih",
-    "wird": "Wirid Anda dibagi pada salat, catatan puasa dan qada, serta uji azan"
+    "wird": "Wirid Anda dibagi pada salat, catatan puasa dan qada, serta uji azan",
+    "reader": "Zikir dengan suara pembaca Arab, atau tertulis di layar tanpa suara",
+    "flip": "Membalik halaman mushaf lebih cepat dan mudah, dengan pemisah halaman yang lebih tenang",
+    "khatmahTimes": "Khatam: pilih waktu membaca dan tanggal selesai, dengan pengingat yang membuka mushaf di tempat Anda berhenti",
+    "mosque": "Kartu salat sesuai keinginan: ikuti salat di masjid, atau sembunyikan",
+    "prayerTimes": "Kalender salat dengan tanggal Hijriah dan jadwal setiap hari",
+    "athan": "Pengaturan azan lebih jelas: tiap salat dalam satu baris"
   },
   "groupKhatmah": {
     "title": "Khatam bersama",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Zikir bersuara",
-    "intro": "Ponsel mengucapkan zikir pendek secara berkala, bahkan saat aplikasi ditutup dan layar mati.",
-    "enable": "Ucapkan zikir dengan suara",
+    "intro": "Sesekali ponsel mengingatkan Anda dengan zikir pendek: dengan suara pembaca, atau tertulis di layar sampai Anda mengetuknya, meski aplikasi ditutup.",
+    "enable": "Ingatkan zikir",
     "every": "Setiap",
     "minutes": "{{n}} menit",
     "hour": "Jam",
@@ -2138,8 +2174,14 @@
     "listen": "Dengarkan",
     "fridayList": "Zikir hari Jumat",
     "silentWhen": "Juga diam saat ponsel senyap, bergetar, atau jangan ganggu, saat menelepon, dan saat audio lain diputar.",
-    "noVoice": "Ponsel Anda tidak memiliki suara bahasa Arab. Pasang di setelan text-to-speech, lalu kembali ke sini.",
-    "voiceSettings": "Buka setelan suara"
+    "how": "Cara",
+    "mode": {
+      "voice": "Suara saja",
+      "show": "Di layar saja, tanpa suara",
+      "both": "Suara dan layar"
+    },
+    "needOverlay": "Izinkan aplikasi tampil di atas aplikasi lain agar zikir muncul di layar. Sebelum itu, zikir datang sebagai notifikasi.",
+    "credit": "Suara: Syekh Hamad ad-Duraihim, rekaman Hisnul Muslim di hisnmuslim.com"
   },
   "find": {
     "pages": "Halaman aplikasi",
@@ -2155,7 +2197,8 @@
     "kept": "Terjaga bulan ini",
     "hint": "Tandai salat yang dikerjakan, di sini atau di beranda, untuk melihat bulan Anda.",
     "owe": "Tambahkan yang belum ditandai ke salat terlewat: {{n}}",
-    "owed": "Ditambahkan ke salat terlewat"
+    "owed": "Ditambahkan ke salat terlewat",
+    "times": "Jadwal salat bulan ini"
   },
   "family": {
     "title": "Keluarga saya",
@@ -2195,5 +2238,20 @@
     "missed": "Tidak puasa (harus diqada)",
     "year": "Puasa sunah tahun Hijriah ini: {{n}}",
     "hint": "Pilih hari dan catat puasanya. Hari Ramadan yang tidak dipuasai ditambahkan ke qada, dan puasa qada menguranginya."
+  },
+  "prayerCard": {
+    "title": "Kartu salat",
+    "follow": "Yang diikuti",
+    "followPrayed": "Salat lima waktu",
+    "followMosque": "Salat di masjid",
+    "mosqueHint": "Ketuk sekali: salat di masjid. Kedua: salat di tempat lain. Ketiga: hapus.",
+    "mosqueOf": "{{n}} dari 5 di masjid",
+    "inMosque": "Di masjid",
+    "shown": "Isi kartu",
+    "show": "Tampilkan kartu di beranda",
+    "week": "Tujuh hari terakhir",
+    "streak": "Hari lengkap berturut-turut",
+    "athkar": "Hitung zikir pagi dan petang",
+    "hiddenHint": "Anda dapat menampilkannya lagi di sini atau di Pengaturan."
   }
 }

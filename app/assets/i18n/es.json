@@ -798,7 +798,32 @@
     "invalid": "Introduce un número de página entero (1–604) y un número entero positivo de días. Termina antes cualquier plan activo.",
     "byPrayer": "Repartido entre las cinco oraciones",
     "notStarted": "Lectura aún no empezada",
-    "partRead": "Leído"
+    "partRead": "Leído",
+    "times": "Momentos de lectura",
+    "timesHint": "Elige cuándo tienes tiempo para el Corán. Las páginas del día se reparten entre esos momentos.",
+    "fivePrayers": "Después de las cinco oraciones",
+    "fajrMaghrib": "Después de Fajr y antes de Maghrib",
+    "time": "Momento de lectura {{n}}",
+    "addTime": "Añadir un momento",
+    "afterPrayer": "Después de {{prayer}}",
+    "beforePrayer": "Antes de {{prayer}}",
+    "atTime": "A una hora fija",
+    "atOnce": "En ese momento",
+    "needPlace": "Indica tu ubicación en los horarios y recordatorios de oración para calcular estos momentos.",
+    "remind": "Recordarme en estos momentos",
+    "remindHint": "Abre el mushaf donde te quedaste",
+    "inexact": "Los recordatorios pueden retrasarse hasta que permitas las alarmas exactas.",
+    "again": "Empezar otra jatma al terminar",
+    "againHint": "De la misma duración, para más de una al mes",
+    "byTimes": "Repartido entre tus momentos de lectura",
+    "finishOn": "Termina el {{date}}",
+    "changeFinish": "Cambiar la fecha de fin",
+    "monthly": "Jatmas al mes",
+    "finish": "Fecha de fin",
+    "pace": "Cada día: {{pages}} páginas, unos {{juz}} yuz",
+    "remindTitle": "Es hora de tu lectura del Corán",
+    "remindExact": "Páginas {{from}}–{{to}}. Toca para seguir donde te quedaste.",
+    "remindLater": "{{pages}} páginas. Toca para seguir donde te quedaste."
   },
   "tafsirLib": {
     "title": "Biblioteca de tafsir",
@@ -933,7 +958,9 @@
     "testTitle": "Prueba del adhan",
     "testBody": "El adhan funciona en tu teléfono.",
     "renewTitle": "Abre la aplicación para que siga el adhan",
-    "renewBody": "Los horarios programados del adhan están por terminar. Abre la aplicación una vez para renovarlos."
+    "renewBody": "Los horarios programados del adhan están por terminar. Abre la aplicación una vez para renovarlos.",
+    "moreMuezzins": "Todos los almuédanos ({{n}})",
+    "fewerMuezzins": "Ocultar los almuédanos"
   },
   "athkarPrefs": {
     "title": "Opciones de adhkar",
@@ -1414,7 +1441,10 @@
     "ready": "La recitación está lista para compartir",
     "hadithOnly": "solo el hadiz",
     "hadithFull": "con explicación y grado",
-    "separate": "Estas aleyas se grabaron en formatos distintos, así que cada una se compartirá en su propio archivo."
+    "separate": "Estas aleyas se grabaron en formatos distintos, así que cada una se compartirá en su propio archivo.",
+    "facebook": "Facebook",
+    "facebookHow": "Facebook no acepta texto de otras aplicaciones, así que el hadiz se envía como imagen y su texto se copia. En tu publicación, mantén pulsado y elige Pegar.",
+    "facebookGo": "Copiar y compartir"
   },
   "recall": {
     "title": "Ponte a prueba",
@@ -1686,7 +1716,7 @@
     "loop": "Repetir la ruqya desde el inicio al terminar",
     "offline": "No se pudo reproducir. Comprueba tu conexión a internet e inténtalo de nuevo.",
     "length": "{{count}} aleyas del Corán",
-    "times": "al-Fátiha siete veces; al-Ijlás y las dos Mu'awwidhat tres veces cada una (según la fatua del jeque Ibn Baz)",
+    "times": "al-Fátiha siete veces; al-Ijlás y las dos Mu'awwidhat tres veces cada una",
     "timesCount": "{{count}} veces",
     "rep": "{{n}} de {{total}}",
     "verses": "Aleyas de la ruqya",
@@ -2084,7 +2114,13 @@
     "family": "Mi familia: sigue las oraciones y la memorización de tus hijos",
     "drive": "Copia automática en Google Drive y cambio fácil a un teléfono nuevo",
     "watch": "La aplicación en tu reloj (Wear OS): próxima oración, horarios y tasbih",
-    "wird": "Tu wird repartido entre las oraciones, un registro del ayuno y los días por recuperar, y una prueba del adhan"
+    "wird": "Tu wird repartido entre las oraciones, un registro del ayuno y los días por recuperar, y una prueba del adhan",
+    "reader": "Adhkar con la voz de un lector árabe, o escritos en pantalla sin sonido",
+    "flip": "Pasar páginas del mushaf es más rápido y fácil, con una separación más suave",
+    "khatmahTimes": "Jatma: elige tus momentos de lectura y la fecha de fin, con avisos que abren el mushaf donde te quedaste",
+    "mosque": "La tarjeta de oraciones a tu gusto: sigue las de la mezquita u ocúltala",
+    "prayerTimes": "Calendario de oraciones con fechas de la Hégira y los horarios de cada día",
+    "athan": "Ajustes del adhan más claros: cada oración en una línea"
   },
   "groupKhatmah": {
     "title": "Jatma en grupo",
@@ -2125,8 +2161,8 @@
   },
   "spoken": {
     "title": "Athkar en voz alta",
-    "intro": "El teléfono dice un dhikr corto cada cierto tiempo, incluso con la aplicación cerrada y la pantalla apagada.",
-    "enable": "Decir los athkar en voz alta",
+    "intro": "Cada cierto tiempo el teléfono te recuerda un dhikr corto: con la voz de un lector o escrito en pantalla hasta que lo toques, incluso con la app cerrada.",
+    "enable": "Recordarme los adhkar",
     "every": "Cada",
     "minutes": "{{n}} minutos",
     "hour": "Hora",
@@ -2138,8 +2174,14 @@
     "listen": "Escuchar",
     "fridayList": "Athkar del viernes",
     "silentWhen": "También calla cuando el teléfono está en silencio, vibración o no molestar, durante las llamadas y mientras suena otro audio.",
-    "noVoice": "Tu teléfono no tiene una voz árabe. Instálala en los ajustes de texto a voz y vuelve aquí.",
-    "voiceSettings": "Abrir ajustes de voz"
+    "how": "Modo",
+    "mode": {
+      "voice": "Solo voz",
+      "show": "Solo en pantalla, sin sonido",
+      "both": "Voz y pantalla"
+    },
+    "needOverlay": "Permite que la app aparezca sobre otras para mostrar el dhikr en pantalla. Mientras tanto llega como notificación.",
+    "credit": "Voz: jeque Hamad ad-Duraihim, grabación de Hisn al-Muslim en hisnmuslim.com"
   },
   "find": {
     "pages": "Páginas de la aplicación",
@@ -2155,7 +2197,8 @@
     "kept": "Cumplidas este mes",
     "hint": "Marca las oraciones que hagas, aquí o en el inicio, para ver tu mes.",
     "owe": "Añadir las no marcadas a las oraciones perdidas: {{n}}",
-    "owed": "Añadidas a tus oraciones perdidas"
+    "owed": "Añadidas a tus oraciones perdidas",
+    "times": "Horarios de oración de este mes"
   },
   "family": {
     "title": "Mi familia",
@@ -2195,5 +2238,20 @@
     "missed": "No ayuné (por recuperar)",
     "year": "Ayunos voluntarios este año hegiriano: {{n}}",
     "hint": "Elige un día y anota su ayuno. Un día de Ramadán no ayunado se suma a los que debes recuperar, y un ayuno de recuperación resta uno."
+  },
+  "prayerCard": {
+    "title": "Tarjeta de oraciones",
+    "follow": "Qué seguir",
+    "followPrayed": "Las cinco oraciones",
+    "followMosque": "Oraciones en la mezquita",
+    "mosqueHint": "Primer toque: rezada en la mezquita. Segundo: rezada en otro lugar. Tercero: borrar.",
+    "mosqueOf": "{{n}} de 5 en la mezquita",
+    "inMosque": "En la mezquita",
+    "shown": "Qué muestra la tarjeta",
+    "show": "Mostrar la tarjeta en el inicio",
+    "week": "Los últimos siete días",
+    "streak": "Días completos seguidos",
+    "athkar": "Contar los adhkar de la mañana y la tarde",
+    "hiddenHint": "Puedes volver a mostrarla aquí o en Ajustes."
   }
 }
