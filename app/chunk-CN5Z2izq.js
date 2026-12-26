@@ -1,1 +1,0 @@
-import{et as Or,ir as w,jn as mI}from"./chunk-fbD9WK90.js";import{h as Hu}from"./chunk-BbIa1Y0Y.js";var a=class c{constructor(){let t=w(Hu),e=w(Or).nativeElement;e.okText=t.instant(`common.ok`),e.cancelText=t.instant(`common.cancel`)}static ɵfac=function(e){return new(e||c)};static ɵdir=mI({type:c,selectors:[[`ion-select`]]})};export{a as t};

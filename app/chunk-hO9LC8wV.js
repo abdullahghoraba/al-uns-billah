@@ -1,0 +1,1 @@
+import{Vt as ae}from"./chunk-D22aepyx.js";var e=class o{owner;claim(t,i){let r=this.owner;this.owner={name:t,stop:i},r&&r.name!==t&&r.stop()}static ɵfac=function(i){return new(i||o)};static ɵprov=ae({token:o,factory:o.ɵfac,providedIn:`root`})};export{e as t};

@@ -1,0 +1,1 @@
+import{i as U,t as D}from"./chunk-BVqY8ea2.js";import{Vt as ae}from"./chunk-D22aepyx.js";var a=D(`QuranAudio`);var r=class e{enabled=U.getPlatform()===`android`;player=a;static ɵfac=function(t){return new(t||e)};static ɵprov=ae({token:e,factory:e.ɵfac,providedIn:`root`})};export{r as t};
