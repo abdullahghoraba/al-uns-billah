@@ -92,7 +92,9 @@
     "previousDhikr": "Vorheriger Dhikr",
     "moreOptions": "Weitere Optionen",
     "showCompleted": "Erledigte anzeigen ({{count}})",
-    "hideCompleted": "Erledigte ausblenden"
+    "hideCompleted": "Erledigte ausblenden",
+    "search": "In diesen Adhkar suchen",
+    "showInList": "In der Liste zeigen"
   },
   "reader": {
     "tapToCount": "Tippe irgendwo auf die Karte, um zu zählen",
@@ -1064,7 +1066,11 @@
     "openSettings": "Standorteinstellungen öffnen",
     "chooseCountry": "Land wählen",
     "countries": "Länder",
-    "searchCountry": "Land suchen"
+    "searchCountry": "Land suchen",
+    "moved": "Standort aktualisiert: {{place}}",
+    "follow": "Meinen Standort beim Öffnen aktualisieren",
+    "followHint": "Bei jedem Öffnen mit eingeschaltetem Standort gelten die Zeiten für den Ort, an dem Sie sind. Ausschalten, um eine gewählte Stadt zu behalten.",
+    "followUntil": "Dieser Ort bleibt, bis Sie die App wieder mit eingeschaltetem Standort öffnen. Zum Behalten „Meinen Standort beim Öffnen aktualisieren“ ausschalten."
   },
   "categoryNames": {
     "morning": "Morgen-Adhkar",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan: Zeit bis zum Iftar, Tarawih, die letzten zehn Nächte und die Zeiten des Monats",
     "mosques": "Moscheen in der Nähe auf der Karte, mit Weg und Iqama-Zeiten",
     "plan": "Plan für heute: ein paar Minuten Koran, Athkar und ein Hadith",
-    "widgets": "Neue Widgets für den Startbildschirm: Khatma, Hidschri-Datum und Tasbih"
+    "widgets": "Neue Widgets für den Startbildschirm: Khatma, Hidschri-Datum und Tasbih",
+    "arrange": "Ordnen Sie die Startseite nach Wunsch: Teile zeigen, ausblenden oder verschieben, und Ihre Gebete in der Moschee festhalten",
+    "follow": "Die Gebetszeiten folgen beim Öffnen Ihrem Standort, und Sie können in den Morgen- und Abend-Adhkar suchen"
   },
   "groupKhatmah": {
     "title": "Gemeinsame Khatma",
@@ -2434,5 +2442,16 @@
     "what": "Was gesendet wird",
     "send": "An den Entwickler senden",
     "none": "Es wurden keine Probleme aufgezeichnet."
+  },
+  "homeLayout": {
+    "title": "Startseite anordnen",
+    "hint": "Schalten Sie aus, was Sie nicht sehen möchten, und ziehen Sie den Rest in die gewünschte Reihenfolge.",
+    "reset": "Ursprüngliche Reihenfolge wiederherstellen",
+    "times": "Gebetszeiten",
+    "salah": "Heutige Gebete abhaken",
+    "ramadan": "Ramadan",
+    "now": "Erinnerung an Adhkar der Stunde und al-Kahf",
+    "continue": "Unvollendete Adhkar",
+    "verse": "Vers des Tages"
   }
 }

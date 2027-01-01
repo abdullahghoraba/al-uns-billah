@@ -92,7 +92,9 @@
     "previousDhikr": "Zikir sebelumnya",
     "moreOptions": "Pilihan lain",
     "showCompleted": "Tunjukkan yang selesai ({{count}})",
-    "hideCompleted": "Sembunyikan yang selesai"
+    "hideCompleted": "Sembunyikan yang selesai",
+    "search": "Cari dalam zikir ini",
+    "showInList": "Tunjukkan dalam senarai"
   },
   "reader": {
     "tapToCount": "Ketik di mana-mana pada kad untuk mengira",
@@ -1064,7 +1066,11 @@
     "openSettings": "Buka tetapan lokasi",
     "chooseCountry": "Pilih negara",
     "countries": "Negara",
-    "searchCountry": "Cari negara"
+    "searchCountry": "Cari negara",
+    "moved": "Lokasi dikemas kini: {{place}}",
+    "follow": "Kemas kini lokasi saya apabila membuka aplikasi",
+    "followHint": "Setiap kali aplikasi dibuka dengan lokasi dihidupkan, waktu solat mengikut tempat anda berada. Matikan untuk mengekalkan bandar pilihan anda.",
+    "followUntil": "Tempat ini kekal sehingga anda membuka aplikasi semula dengan lokasi dihidupkan. Untuk mengekalkannya, matikan “Kemas kini lokasi saya apabila membuka aplikasi”."
   },
   "categoryNames": {
     "morning": "Zikir pagi",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan: masa hingga berbuka, tarawih, sepuluh malam terakhir dan jadual sebulan",
     "mosques": "Masjid berdekatan pada peta, dengan arah dan waktu iqamahnya",
     "plan": "Rancangan hari ini: beberapa minit al-Quran, zikir dan satu hadis",
-    "widgets": "Widget baharu: khatam, tarikh Hijrah dan tasbih"
+    "widgets": "Widget baharu: khatam, tarikh Hijrah dan tasbih",
+    "arrange": "Susun halaman utama mengikut kehendak anda: tunjuk, sembunyi atau alihkan bahagiannya, dan catat solat anda di masjid",
+    "follow": "Waktu solat mengikut lokasi anda apabila membuka aplikasi, dan anda boleh mencari dalam zikir pagi dan petang"
   },
   "groupKhatmah": {
     "title": "Khatam berkumpulan",
@@ -2434,5 +2442,16 @@
     "what": "Yang akan dihantar",
     "send": "Hantar kepada pembangun",
     "none": "Tiada masalah direkodkan."
+  },
+  "homeLayout": {
+    "title": "Susun halaman utama",
+    "hint": "Matikan apa yang anda tidak mahu lihat, dan seret yang lain mengikut susunan anda.",
+    "reset": "Pulihkan susunan asal",
+    "times": "Waktu solat",
+    "salah": "Catatan solat hari ini",
+    "ramadan": "Ramadan",
+    "now": "Peringatan zikir waktu ini dan al-Kahfi",
+    "continue": "Zikir yang belum selesai",
+    "verse": "Ayat hari ini"
   }
 }

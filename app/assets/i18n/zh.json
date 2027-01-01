@@ -92,7 +92,9 @@
     "previousDhikr": "上一条记主词",
     "moreOptions": "更多选项",
     "showCompleted": "显示已完成（{{count}}）",
-    "hideCompleted": "隐藏已完成"
+    "hideCompleted": "隐藏已完成",
+    "search": "在这些记主词中搜索",
+    "showInList": "在列表中显示"
   },
   "reader": {
     "tapToCount": "点按卡片任意位置计数",
@@ -1064,7 +1066,11 @@
     "openSettings": "打开定位设置",
     "chooseCountry": "选择国家/地区",
     "countries": "国家/地区",
-    "searchCountry": "搜索国家/地区"
+    "searchCountry": "搜索国家/地区",
+    "moved": "位置已更新：{{place}}",
+    "follow": "打开应用时更新我的位置",
+    "followHint": "手机开启定位时，每次打开应用，礼拜时间都会切换到您所在的地方。如需固定所选城市，请关闭此项。",
+    "followUntil": "此地点会保留到您下次在开启定位的情况下打开应用。如需固定，请关闭“打开应用时更新我的位置”。"
   },
   "categoryNames": {
     "morning": "早晨记主词",
@@ -2156,7 +2162,9 @@
     "ramadan": "斋月：距离开斋的时间、间歇拜、最后十夜和本月时间表",
     "mosques": "地图上的附近清真寺，附路线和成拜时间",
     "plan": "今日计划：几分钟的《古兰经》、记主词和一段圣训",
-    "widgets": "新的主屏幕小部件：通读进度、伊历日期和赞珠"
+    "widgets": "新的主屏幕小部件：通读进度、伊历日期和赞珠",
+    "arrange": "按您的喜好整理首页：显示、隐藏或移动各部分，并记录您在清真寺的礼拜",
+    "follow": "打开应用时礼拜时间随您的位置更新，还可在早晚记主词中搜索"
   },
   "groupKhatmah": {
     "title": "集体通读",
@@ -2434,5 +2442,16 @@
     "what": "将要发送的内容",
     "send": "发送给开发者",
     "none": "没有记录到问题。"
+  },
+  "homeLayout": {
+    "title": "整理首页",
+    "hint": "关闭不想看到的内容，拖动其余内容调整顺序。",
+    "reset": "恢复原来的顺序",
+    "times": "礼拜时间",
+    "salah": "今日礼拜记录",
+    "ramadan": "斋月",
+    "now": "当前时段的记主词与山洞章提醒",
+    "continue": "未完成的记主词",
+    "verse": "每日经文"
   }
 }

@@ -1,1 +1,0 @@
-import{vr as yI}from"./chunk-D22aepyx.js";import{n as i}from"./chunk-DNc5W669.js";var a=class r{transform(t,e){if(t==null)return``;try{return new Intl.DateTimeFormat(i(e),{dateStyle:`medium`,timeStyle:`short`}).format(t)}catch{return new Date(t).toLocaleString()}}static ɵfac=function(e){return new(e||r)};static ɵpipe=yI({name:`localDate`,type:r,pure:!0})};export{a as t};

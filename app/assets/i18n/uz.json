@@ -92,7 +92,9 @@
     "previousDhikr": "Oldingi zikr",
     "moreOptions": "Boshqa sozlamalar",
     "showCompleted": "Bajarilganlarni ko'rsatish ({{count}})",
-    "hideCompleted": "Bajarilganlarni yashirish"
+    "hideCompleted": "Bajarilganlarni yashirish",
+    "search": "Shu zikrlardan qidirish",
+    "showInList": "Ro‘yxatda ko‘rsatish"
   },
   "reader": {
     "tapToCount": "Sanash uchun kartaning istalgan joyiga bosing",
@@ -1064,7 +1066,11 @@
     "openSettings": "Joylashuv sozlamalarini ochish",
     "chooseCountry": "Davlat tanlang",
     "countries": "Davlatlar",
-    "searchCountry": "Davlat qidirish"
+    "searchCountry": "Davlat qidirish",
+    "moved": "Joylashuvingiz yangilandi: {{place}}",
+    "follow": "Ilovani ochganimda joylashuvimni yangilash",
+    "followHint": "Telefonda joylashuv yoqilgan holda ilovani har ochganingizda vaqtlar siz turgan joyga moslanadi. Tanlagan shahringiz qolishi uchun o‘chiring.",
+    "followUntil": "Bu joy ilovani joylashuv yoqilgan holda qayta ochguningizcha qoladi. Saqlab qolish uchun “Ilovani ochganimda joylashuvimni yangilash”ni o‘chiring."
   },
   "categoryNames": {
     "morning": "Tong zikrlari",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramazon: iftorgacha qolgan vaqt, taroveh, oxirgi oʻn kecha va oy taqvimi",
     "mosques": "Xaritada yaqin masjidlar, yoʻl va iqomat vaqtlari",
     "plan": "Bugungi reja: bir necha daqiqa Qurʼon, zikrlar va bitta hadis",
-    "widgets": "Bosh ekran uchun yangi vidjetlar: xatm, hijriy sana va tasbeh"
+    "widgets": "Bosh ekran uchun yangi vidjetlar: xatm, hijriy sana va tasbeh",
+    "arrange": "Bosh sahifani o‘zingizga moslang: qismlarini ko‘rsating, yashiring yoki joyini o‘zgartiring, masjiddagi namozlaringizni belgilang",
+    "follow": "Ilovani ochganingizda namoz vaqtlari joylashuvingizga qarab o‘zgaradi, tong va kech zikrlari ichidan qidirish mumkin"
   },
   "groupKhatmah": {
     "title": "Jamoaviy xatm",
@@ -2434,5 +2442,16 @@
     "what": "Yuboriladigan matn",
     "send": "Dasturchiga yuborish",
     "none": "Nosozlik qayd etilmagan."
+  },
+  "homeLayout": {
+    "title": "Bosh sahifani tartiblash",
+    "hint": "Ko‘rishni istamaganingizni o‘chiring, qolganini surib o‘zingizga qulay tartibga soling.",
+    "reset": "Dastlabki tartibni tiklash",
+    "times": "Namoz vaqtlari",
+    "salah": "Bugungi namozlar hisobi",
+    "ramadan": "Ramazon",
+    "now": "Shu vaqtning zikrlari va Kahf surasi eslatmasi",
+    "continue": "Tugallanmagan zikrlar",
+    "verse": "Kun oyati"
   }
 }

@@ -92,7 +92,9 @@
     "previousDhikr": "Dhikr anterior",
     "moreOptions": "Mais opções",
     "showCompleted": "Mostrar concluídos ({{count}})",
-    "hideCompleted": "Ocultar concluídos"
+    "hideCompleted": "Ocultar concluídos",
+    "search": "Procurar nestes adhkar",
+    "showInList": "Mostrar na lista"
   },
   "reader": {
     "tapToCount": "Toque em qualquer lugar do cartão para contar",
@@ -1064,7 +1066,11 @@
     "openSettings": "Abrir ajustes de localização",
     "chooseCountry": "Escolher um país",
     "countries": "Países",
-    "searchCountry": "Buscar um país"
+    "searchCountry": "Buscar um país",
+    "moved": "Localização atualizada: {{place}}",
+    "follow": "Atualizar a minha localização ao abrir a aplicação",
+    "followHint": "Sempre que abre a aplicação com a localização ligada, os horários passam para o lugar onde está. Desligue para manter uma cidade escolhida.",
+    "followUntil": "Este lugar fica até voltar a abrir a aplicação com a localização ligada. Para o manter, desligue «Atualizar a minha localização ao abrir a aplicação»."
   },
   "categoryNames": {
     "morning": "Adhkar da manhã",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadão: tempo até ao iftar, tarawih, as últimas dez noites e os horários do mês",
     "mosques": "Mesquitas próximas no mapa, com o caminho e as horas da iqama",
     "plan": "Plano de hoje: alguns minutos de Alcorão, adhkar e um hadith",
-    "widgets": "Novos widgets: khatma, data hegírica e tasbih"
+    "widgets": "Novos widgets: khatma, data hegírica e tasbih",
+    "arrange": "Organize a página inicial à sua maneira: mostre, oculte ou mova as suas partes, e registe as suas orações na mesquita",
+    "follow": "Os horários das orações seguem a sua localização ao abrir a aplicação, e pode procurar nos adhkar da manhã e da noite"
   },
   "groupKhatmah": {
     "title": "Khatma em grupo",
@@ -2434,5 +2442,16 @@
     "what": "O que será enviado",
     "send": "Enviar ao programador",
     "none": "Não foi registado nenhum problema."
+  },
+  "homeLayout": {
+    "title": "Organizar a página inicial",
+    "hint": "Desative o que não quer ver e arraste o resto para a ordem que preferir.",
+    "reset": "Restaurar a ordem original",
+    "times": "Horários das orações",
+    "salah": "Registo das orações de hoje",
+    "ramadan": "Ramadão",
+    "now": "Lembrete dos adhkar do momento e de al-Kahf",
+    "continue": "Adhkar por terminar",
+    "verse": "Versículo do dia"
   }
 }

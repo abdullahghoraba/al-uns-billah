@@ -92,7 +92,9 @@
     "previousDhikr": "Dhikri iliyotangulia",
     "moreOptions": "Chaguo zaidi",
     "showCompleted": "Onyesha zilizokamilika ({{count}})",
-    "hideCompleted": "Ficha zilizokamilika"
+    "hideCompleted": "Ficha zilizokamilika",
+    "search": "Tafuta katika adhkar hizi",
+    "showInList": "Onyesha kwenye orodha"
   },
   "reader": {
     "tapToCount": "Gusa popote kwenye kadi ili kuhesabu",
@@ -1064,7 +1066,11 @@
     "openSettings": "Fungua mipangilio ya eneo",
     "chooseCountry": "Chagua nchi",
     "countries": "Nchi",
-    "searchCountry": "Tafuta nchi"
+    "searchCountry": "Tafuta nchi",
+    "moved": "Mahali pamesasishwa: {{place}}",
+    "follow": "Sasisha mahali nilipo ninapofungua programu",
+    "followHint": "Kila unapofungua programu huduma ya mahali ikiwa imewashwa, nyakati hufuata mahali ulipo. Zima ili kubakiza mji uliouchagua.",
+    "followUntil": "Mahali hapa patabaki hadi utakapofungua programu tena huduma ya mahali ikiwa imewashwa. Ili kupabakiza, zima “Sasisha mahali nilipo ninapofungua programu”."
   },
   "categoryNames": {
     "morning": "Adhkari za asubuhi",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadhani: muda hadi iftari, tarawehe, usiku kumi wa mwisho na nyakati za mwezi",
     "mosques": "Misikiti ya karibu kwenye ramani, pamoja na njia na nyakati za ikama",
     "plan": "Mpango wa leo: dakika chache za Qurani, adhkari na hadithi moja",
-    "widgets": "Wijeti mpya: hitima, tarehe ya Hijria na tasbihi"
+    "widgets": "Wijeti mpya: hitima, tarehe ya Hijria na tasbihi",
+    "arrange": "Panga ukurasa wa mwanzo upendavyo: onyesha, ficha au hamisha sehemu zake, na ufuatilie swala zako msikitini",
+    "follow": "Nyakati za swala hufuata mahali ulipo unapofungua programu, na unaweza kutafuta ndani ya adhkar za asubuhi na jioni"
   },
   "groupKhatmah": {
     "title": "Khatma ya kikundi",
@@ -2434,5 +2442,16 @@
     "what": "Kitakachotumwa",
     "send": "Tuma kwa msanidi",
     "none": "Hakuna hitilafu iliyoandikwa."
+  },
+  "homeLayout": {
+    "title": "Panga ukurasa wa mwanzo",
+    "hint": "Zima usichotaka kuona, na uburute vilivyobaki kwa mpangilio unaoupenda.",
+    "reset": "Rudisha mpangilio wa awali",
+    "times": "Nyakati za swala",
+    "salah": "Kumbukumbu ya swala za leo",
+    "ramadan": "Ramadhani",
+    "now": "Kikumbusho cha adhkar za wakati huu na al-Kahf",
+    "continue": "Adhkar ambazo hazijakamilika",
+    "verse": "Aya ya leo"
   }
 }

@@ -92,7 +92,9 @@
     "previousDhikr": "Dhikr précédent",
     "moreOptions": "Plus d'options",
     "showCompleted": "Afficher les terminés ({{count}})",
-    "hideCompleted": "Masquer les terminés"
+    "hideCompleted": "Masquer les terminés",
+    "search": "Chercher dans ces adhkar",
+    "showInList": "Voir dans la liste"
   },
   "reader": {
     "tapToCount": "Touchez n'importe où sur la carte pour compter",
@@ -1064,7 +1066,11 @@
     "openSettings": "Ouvrir les réglages de localisation",
     "chooseCountry": "Choisir un pays",
     "countries": "Pays",
-    "searchCountry": "Rechercher un pays"
+    "searchCountry": "Rechercher un pays",
+    "moved": "Position mise à jour : {{place}}",
+    "follow": "Mettre à jour ma position à l’ouverture",
+    "followHint": "À chaque ouverture avec la localisation activée, les heures passent à l’endroit où vous êtes. Désactivez pour garder une ville choisie.",
+    "followUntil": "Ce lieu reste jusqu’à la prochaine ouverture avec la localisation activée. Pour le garder, désactivez « Mettre à jour ma position à l’ouverture »."
   },
   "categoryNames": {
     "morning": "Adhkar du matin",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan : temps restant avant l’iftar, tarawih, dix dernières nuits et horaires du mois",
     "mosques": "Mosquées proches sur la carte, avec l’itinéraire et les heures de l’iqama",
     "plan": "Programme du jour : quelques minutes de Coran, d’athkar et un hadith",
-    "widgets": "Nouveaux widgets d’accueil : khatma, date hégirienne et tasbih"
+    "widgets": "Nouveaux widgets d’accueil : khatma, date hégirienne et tasbih",
+    "arrange": "Organisez la page d’accueil à votre façon : affichez, masquez ou déplacez ses parties, et suivez vos prières à la mosquée",
+    "follow": "Les heures de prière suivent votre position à l’ouverture, et vous pouvez chercher dans les adhkar du matin et du soir"
   },
   "groupKhatmah": {
     "title": "Khatma en groupe",
@@ -2434,5 +2442,16 @@
     "what": "Ce qui sera envoyé",
     "send": "Envoyer au développeur",
     "none": "Aucun problème n’a été noté."
+  },
+  "homeLayout": {
+    "title": "Organiser la page d’accueil",
+    "hint": "Désactivez ce que vous ne voulez pas voir et faites glisser le reste dans l’ordre voulu.",
+    "reset": "Rétablir l’ordre d’origine",
+    "times": "Heures de prière",
+    "salah": "Suivi des prières du jour",
+    "ramadan": "Ramadan",
+    "now": "Rappel des adhkar du moment et d’al-Kahf",
+    "continue": "Adhkar inachevés",
+    "verse": "Verset du jour"
   }
 }

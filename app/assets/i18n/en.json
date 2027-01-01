@@ -92,7 +92,9 @@
     "previousDhikr": "Previous dhikr",
     "moreOptions": "More options",
     "showCompleted": "Show completed ({{count}})",
-    "hideCompleted": "Hide completed"
+    "hideCompleted": "Hide completed",
+    "search": "Search these athkar",
+    "showInList": "Show in the list"
   },
   "reader": {
     "tapToCount": "Tap anywhere on the card to count",
@@ -1064,7 +1066,11 @@
     "openSettings": "Open location settings",
     "chooseCountry": "Choose a country",
     "countries": "Countries",
-    "searchCountry": "Search for a country"
+    "searchCountry": "Search for a country",
+    "moved": "Location updated: {{place}}",
+    "follow": "Update my location when I open the app",
+    "followHint": "Whenever you open the app with location on in your phone, the prayer times move to where you are. Turn it off to keep a city you choose.",
+    "followUntil": "This place stays until you next open the app with location on. To keep it, turn off “Update my location when I open the app”."
   },
   "categoryNames": {
     "morning": "Morning Athkar",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan: time left to iftar, taraweeh, the last ten nights and the month’s times",
     "mosques": "Nearby mosques on the map, with directions and their iqamah times",
     "plan": "Today’s plan: a few minutes of Quran, athkar and one hadith",
-    "widgets": "New home-screen widgets: khatmah, Hijri date and tasbih"
+    "widgets": "New home-screen widgets: khatmah, Hijri date and tasbih",
+    "arrange": "Arrange the home page your way: show, hide or move its parts, and follow your prayers in the mosque",
+    "follow": "Prayer times follow your location when you open the app, and you can search inside the morning and evening athkar"
   },
   "groupKhatmah": {
     "title": "Group khatmah",
@@ -2434,5 +2442,16 @@
     "what": "What will be sent",
     "send": "Send to the developer",
     "none": "No problems have been recorded."
+  },
+  "homeLayout": {
+    "title": "Arrange the home page",
+    "hint": "Turn off what you don’t want to see, and drag the rest into the order you like.",
+    "reset": "Restore the original order",
+    "times": "Prayer times",
+    "salah": "Today’s prayers to tick",
+    "ramadan": "Ramadan",
+    "now": "Athkar of the hour and al-Kahf",
+    "continue": "Unfinished athkar",
+    "verse": "Verse of the day"
   }
 }

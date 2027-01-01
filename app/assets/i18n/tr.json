@@ -92,7 +92,9 @@
     "previousDhikr": "Önceki zikir",
     "moreOptions": "Diğer seçenekler",
     "showCompleted": "Tamamlananları göster ({{count}})",
-    "hideCompleted": "Tamamlananları gizle"
+    "hideCompleted": "Tamamlananları gizle",
+    "search": "Bu zikirlerde ara",
+    "showInList": "Listede göster"
   },
   "reader": {
     "tapToCount": "Saymak için kartın herhangi bir yerine dokunun",
@@ -1064,7 +1066,11 @@
     "openSettings": "Konum ayarlarını aç",
     "chooseCountry": "Ülke seçin",
     "countries": "Ülkeler",
-    "searchCountry": "Ülke ara"
+    "searchCountry": "Ülke ara",
+    "moved": "Konumunuz güncellendi: {{place}}",
+    "follow": "Uygulamayı açtığımda konumumu güncelle",
+    "followHint": "Telefonunuzda konum açıkken uygulamayı her açtığınızda vakitler bulunduğunuz yere göre değişir. Seçtiğiniz şehrin kalması için kapatın.",
+    "followUntil": "Bu yer, uygulamayı konum açıkken yeniden açana kadar kalır. Sabit kalması için “Uygulamayı açtığımda konumumu güncelle” seçeneğini kapatın."
   },
   "categoryNames": {
     "morning": "Sabah zikirleri",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramazan: iftara kalan süre, teravih, son on gece ve ayın imsakiyesi",
     "mosques": "Haritada yakındaki camiler, yol tarifi ve kamet vakitleri",
     "plan": "Bugünün planı: birkaç dakika Kur’an, zikir ve bir hadis",
-    "widgets": "Yeni ana ekran araçları: hatim, hicri tarih ve tesbih"
+    "widgets": "Yeni ana ekran araçları: hatim, hicri tarih ve tesbih",
+    "arrange": "Ana sayfayı dilediğiniz gibi düzenleyin: bölümleri gösterin, gizleyin veya taşıyın; camideki namazlarınızı takip edin",
+    "follow": "Uygulamayı açtığınızda namaz vakitleri konumunuza göre değişir; sabah ve akşam zikirlerinde arama yapabilirsiniz"
   },
   "groupKhatmah": {
     "title": "Toplu hatim",
@@ -2434,5 +2442,16 @@
     "what": "Gönderilecek olan",
     "send": "Geliştiriciye gönder",
     "none": "Kayıtlı sorun yok."
+  },
+  "homeLayout": {
+    "title": "Ana sayfayı düzenle",
+    "hint": "Görmek istemediklerinizi kapatın, kalanları sürükleyerek sıralayın.",
+    "reset": "İlk sıralamayı geri yükle",
+    "times": "Namaz vakitleri",
+    "salah": "Bugünün namaz takibi",
+    "ramadan": "Ramazan",
+    "now": "Vaktin zikirleri ve Kehf hatırlatması",
+    "continue": "Tamamlanmamış zikirler",
+    "verse": "Günün ayeti"
   }
 }

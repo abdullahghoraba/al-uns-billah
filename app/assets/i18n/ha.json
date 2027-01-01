@@ -92,7 +92,9 @@
     "previousDhikr": "Zikiri na baya",
     "moreOptions": "Ƙarin zaɓuɓɓuka",
     "showCompleted": "Nuna waɗanda aka gama ({{count}})",
-    "hideCompleted": "Ɓoye waɗanda aka gama"
+    "hideCompleted": "Ɓoye waɗanda aka gama",
+    "search": "Nemi a cikin waɗannan azkar",
+    "showInList": "Nuna a jerin"
   },
   "reader": {
     "tapToCount": "Taɓa ko'ina a kan katin don ƙirgawa",
@@ -1064,7 +1066,11 @@
     "openSettings": "Buɗe saitunan wuri",
     "chooseCountry": "Zaɓi ƙasa",
     "countries": "Ƙasashe",
-    "searchCountry": "Nemi ƙasa"
+    "searchCountry": "Nemi ƙasa",
+    "moved": "An sabunta wurinka: {{place}}",
+    "follow": "Sabunta wurina idan na buɗe manhajar",
+    "followHint": "Duk lokacin da ka buɗe manhajar da wuri a kunne, lokutan salla suna komawa inda kake. Kashe shi don riƙe garin da ka zaɓa.",
+    "followUntil": "Wannan wurin zai kasance har sai ka sake buɗe manhajar da wuri a kunne. Don riƙe shi, kashe “Sabunta wurina idan na buɗe manhajar”."
   },
   "categoryNames": {
     "morning": "Zikirin safe",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan: lokacin da ya rage kafin buɗa baki, tarawihi, darare goma na ƙarshe da lokutan wata",
     "mosques": "Masallatai na kusa a taswira, da hanya da lokutan iƙama",
     "plan": "Tsarin yau: mintoci na Alƙur’ani, zikiri da hadisi ɗaya",
-    "widgets": "Sababbin widget: sauka, kwanan Hijira da tasbihi"
+    "widgets": "Sababbin widget: sauka, kwanan Hijira da tasbihi",
+    "arrange": "Tsara shafin farko yadda kake so: nuna, ɓoye ko matsar da sassansa, kuma ka bi sallolinka a masallaci",
+    "follow": "Lokutan salla suna bin wurinka idan ka buɗe manhajar, kuma za ka iya nema a cikin azkar na safe da na yamma"
   },
   "groupKhatmah": {
     "title": "Saukar rukuni",
@@ -2434,5 +2442,16 @@
     "what": "Abin da za a aika",
     "send": "Aika wa mai manhajar",
     "none": "Ba a rubuta wata matsala ba."
+  },
+  "homeLayout": {
+    "title": "Tsara shafin farko",
+    "hint": "Kashe abin da ba ka son gani, ka ja sauran zuwa jerin da kake so.",
+    "reset": "Mayar da jerin farko",
+    "times": "Lokutan salla",
+    "salah": "Rajistar sallolin yau",
+    "ramadan": "Ramadan",
+    "now": "Tunatarwar azkar na lokaci da Suratul Kahfi",
+    "continue": "Azkar da ba a gama ba",
+    "verse": "Ayar yau"
   }
 }

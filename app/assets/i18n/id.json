@@ -92,7 +92,9 @@
     "previousDhikr": "Zikir sebelumnya",
     "moreOptions": "Opsi lain",
     "showCompleted": "Tampilkan yang selesai ({{count}})",
-    "hideCompleted": "Sembunyikan yang selesai"
+    "hideCompleted": "Sembunyikan yang selesai",
+    "search": "Cari di zikir ini",
+    "showInList": "Tampilkan di daftar"
   },
   "reader": {
     "tapToCount": "Ketuk di mana saja pada kartu untuk menghitung",
@@ -1064,7 +1066,11 @@
     "openSettings": "Buka pengaturan lokasi",
     "chooseCountry": "Pilih negara",
     "countries": "Negara",
-    "searchCountry": "Cari negara"
+    "searchCountry": "Cari negara",
+    "moved": "Lokasi diperbarui: {{place}}",
+    "follow": "Perbarui lokasi saya saat membuka aplikasi",
+    "followHint": "Setiap kali aplikasi dibuka dengan lokasi aktif, waktu salat mengikuti tempat Anda berada. Matikan agar kota pilihan Anda tetap.",
+    "followUntil": "Tempat ini berlaku sampai Anda membuka aplikasi lagi dengan lokasi aktif. Agar tetap, matikan “Perbarui lokasi saya saat membuka aplikasi”."
   },
   "categoryNames": {
     "morning": "Zikir pagi",
@@ -2156,7 +2162,9 @@
     "ramadan": "Ramadan: sisa waktu berbuka, tarawih, sepuluh malam terakhir, dan jadwal sebulan",
     "mosques": "Masjid terdekat di peta, dengan petunjuk arah dan waktu ikamahnya",
     "plan": "Rencana hari ini: beberapa menit Al-Qur’an, zikir, dan satu hadis",
-    "widgets": "Widget baru: khataman, tanggal Hijriah, dan tasbih"
+    "widgets": "Widget baru: khataman, tanggal Hijriah, dan tasbih",
+    "arrange": "Atur halaman utama sesuka Anda: tampilkan, sembunyikan, atau pindahkan bagiannya, dan catat salat Anda di masjid",
+    "follow": "Waktu salat mengikuti lokasi Anda saat membuka aplikasi, dan Anda dapat mencari di dalam zikir pagi dan petang"
   },
   "groupKhatmah": {
     "title": "Khatam bersama",
@@ -2434,5 +2442,16 @@
     "what": "Yang akan dikirim",
     "send": "Kirim ke pengembang",
     "none": "Belum ada masalah yang tercatat."
+  },
+  "homeLayout": {
+    "title": "Atur halaman utama",
+    "hint": "Matikan yang tidak ingin Anda lihat, dan seret sisanya ke urutan yang Anda suka.",
+    "reset": "Kembalikan urutan semula",
+    "times": "Waktu salat",
+    "salah": "Catatan salat hari ini",
+    "ramadan": "Ramadan",
+    "now": "Pengingat zikir waktu ini dan al-Kahfi",
+    "continue": "Zikir yang belum selesai",
+    "verse": "Ayat hari ini"
   }
 }
