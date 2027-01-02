@@ -1673,7 +1673,8 @@
       "unavailable": "Bu telefonda konuşma tanıma yok. İnternetsiz çalışan akıllı düzelticiyi kullanın.",
       "denied": "Okumak için mikrofona izin verin.",
       "network": "Telefonun tanıması internete (veya çevrimdışı Arapça paketine) ihtiyaç duyar. Ya da internetsiz çalışan akıllı düzelticiyi kullanın.",
-      "download": "İndirme başarısız. Bağlantıyı kontrol edip tekrar deneyin."
+      "download": "İndirme başarısız. Bağlantıyı kontrol edip tekrar deneyin.",
+      "mic": "Dinleme durdu. Kaldığınız yerden devam etmek için “Devam” düğmesine dokunun."
     },
     "heard": "duyulan: {{word}}",
     "youSkipped": "Atladınız:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Mushaf sayfası yüklenemedi (ilk seferde internet gerekir); âyetler metin olarak gösteriliyor.",
     "often": "Tekrarlanan hatalar",
     "times": "Kez: {{n}}",
-    "practise": "Bu ayeti oku"
+    "practise": "Bu ayeti oku",
+    "phoneWeak": "Telefonun konuşma tanımasını kullanıyorsunuz; Kur’an kelimelerini yanlış duyabilir ve durabilir. Akıllı düzeltici daha isabetlidir: başlamadan önce ayarlardan indirin."
   },
   "ruqyah": {
     "title": "Rukye",

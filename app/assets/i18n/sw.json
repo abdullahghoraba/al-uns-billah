@@ -1673,7 +1673,8 @@
       "unavailable": "Utambuzi wa sauti haupatikani kwenye simu hii. Tumia kisahihishaji mahiri, kinachofanya kazi bila mtandao.",
       "denied": "Ruhusu maikrofoni ili kusoma.",
       "network": "Utambuzi wa simu unahitaji mtandao (au kifurushi cha Kiarabu). Au tumia kisahihishaji mahiri, kinachofanya kazi bila mtandao.",
-      "download": "Upakuaji umeshindwa. Kagua muunganisho ujaribu tena."
+      "download": "Upakuaji umeshindwa. Kagua muunganisho ujaribu tena.",
+      "mic": "Kusikiliza kumesimama. Gusa “Endelea” kuendelea kutoka ulipoishia."
     },
     "heard": "imesikika: {{word}}",
     "youSkipped": "Uliruka:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Ukurasa wa msahafu haukuweza kupakiwa (unahitaji intaneti mara ya kwanza), kwa hiyo aya zinaonyeshwa kama maandishi.",
     "often": "Makosa yanayojirudia",
     "times": "Mara: {{n}}",
-    "practise": "Soma aya hii"
+    "practise": "Soma aya hii",
+    "phoneWeak": "Unatumia utambuzi wa sauti wa simu, ambao hukosea maneno ya Qurani na unaweza kusimama. Kisahihishaji mahiri ni sahihi zaidi: kipakue kwenye mipangilio kabla ya kuanza."
   },
   "ruqyah": {
     "title": "Ruqya ya kisheria",

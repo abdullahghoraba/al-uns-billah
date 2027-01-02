@@ -1673,7 +1673,8 @@
       "unavailable": "Spracherkennung ist auf diesem Telefon nicht verfügbar. Nutze den intelligenten Prüfer, er funktioniert offline.",
       "denied": "Erlaube das Mikrofon, um vorzutragen.",
       "network": "Die Erkennung des Telefons braucht Internet (oder das Offline-Arabischpaket). Oder nutze den intelligenten Prüfer, er funktioniert offline.",
-      "download": "Download fehlgeschlagen. Verbindung prüfen und erneut versuchen."
+      "download": "Download fehlgeschlagen. Verbindung prüfen und erneut versuchen.",
+      "mic": "Das Zuhören wurde unterbrochen. Tippe auf „Fortsetzen“, um an derselben Stelle weiterzumachen."
     },
     "heard": "gehört: {{word}}",
     "youSkipped": "Ausgelassen:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Die Mushaf-Seite konnte nicht geladen werden (beim ersten Mal ist Internet nötig); die Verse werden als Text gezeigt.",
     "often": "Wiederholte Fehler",
     "times": "Male: {{n}}",
-    "practise": "Diesen Vers aufsagen"
+    "practise": "Diesen Vers aufsagen",
+    "phoneWeak": "Du nutzt die Spracherkennung des Telefons. Sie versteht Koranwörter oft falsch und kann stehen bleiben. Der intelligente Prüfer ist genauer: Lade ihn vor dem Start in den Einstellungen herunter."
   },
   "ruqyah": {
     "title": "Ruqya",

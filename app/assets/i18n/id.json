@@ -1673,7 +1673,8 @@
       "unavailable": "Pengenalan suara tidak tersedia di ponsel ini. Pakai korektor pintar, yang bekerja tanpa internet.",
       "denied": "Izinkan mikrofon untuk menyetor bacaan.",
       "network": "Pengenalan ponsel butuh internet (atau paket Arab offline). Atau pakai korektor pintar, yang bekerja tanpa internet.",
-      "download": "Unduhan gagal. Periksa koneksi lalu coba lagi."
+      "download": "Unduhan gagal. Periksa koneksi lalu coba lagi.",
+      "mic": "Pendengaran terhenti. Ketuk “Lanjutkan” untuk melanjutkan dari tempat terakhir."
     },
     "heard": "terdengar: {{word}}",
     "youSkipped": "Anda melewatkan:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Halaman mushaf tidak dapat dimuat (perlu internet pertama kali), jadi ayat ditampilkan sebagai teks.",
     "often": "Kesalahan berulang",
     "times": "Kali: {{n}}",
-    "practise": "Baca ayat ini"
+    "practise": "Baca ayat ini",
+    "phoneWeak": "Anda memakai pengenalan suara ponsel, yang sering salah mendengar kata Al-Qur’an dan bisa berhenti. Korektor pintar lebih akurat: unduh di pengaturan sebelum mulai."
   },
   "ruqyah": {
     "title": "Ruqyah",

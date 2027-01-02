@@ -1673,7 +1673,8 @@
       "unavailable": "Pengecaman pertuturan tiada pada telefon ini. Guna penyemak pintar, yang berfungsi tanpa internet.",
       "denied": "Benarkan mikrofon untuk membaca.",
       "network": "Pengecaman telefon perlukan internet (atau pakej Arab luar talian). Atau guna penyemak pintar, yang berfungsi tanpa internet.",
-      "download": "Muat turun gagal. Semak sambungan dan cuba lagi."
+      "download": "Muat turun gagal. Semak sambungan dan cuba lagi.",
+      "mic": "Pendengaran terhenti. Ketik “Sambung” untuk menyambung dari tempat terakhir."
     },
     "heard": "didengar: {{word}}",
     "youSkipped": "Anda tertinggal:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Halaman mushaf tidak dapat dimuatkan (perlukan internet kali pertama), jadi ayat dipaparkan sebagai teks.",
     "often": "Kesilapan berulang",
     "times": "Kali: {{n}}",
-    "practise": "Baca ayat ini"
+    "practise": "Baca ayat ini",
+    "phoneWeak": "Anda menggunakan pengecaman suara telefon, yang sering tersalah dengar perkataan al-Quran dan boleh terhenti. Penyemak pintar lebih tepat: muat turun dalam tetapan sebelum bermula."
   },
   "ruqyah": {
     "title": "Ruqyah",

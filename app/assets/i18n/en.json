@@ -1673,7 +1673,8 @@
       "unavailable": "Speech recognition is not available on this phone. Use the smart corrector, which works offline.",
       "denied": "Allow the microphone to recite.",
       "network": "The phone's recognition needs the internet (or its offline Arabic pack). Or use the smart corrector, which works offline.",
-      "download": "The download failed. Check the connection and try again."
+      "download": "The download failed. Check the connection and try again.",
+      "mic": "Listening stopped. Tap “Resume” to go on from where you were."
     },
     "heard": "heard: {{word}}",
     "youSkipped": "You skipped:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "The mushaf page could not be loaded (it needs the internet the first time), so the ayat are shown as text.",
     "often": "Repeated mistakes",
     "times": "Times: {{n}}",
-    "practise": "Recite this ayah"
+    "practise": "Recite this ayah",
+    "phoneWeak": "You are using the phone’s speech recognition, which mishears Quran words and may stop. The smart corrector is more accurate: download it in the settings above before you start."
   },
   "ruqyah": {
     "title": "Ruqyah",

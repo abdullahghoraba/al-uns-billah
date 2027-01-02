@@ -1673,7 +1673,8 @@
       "unavailable": "El reconocimiento de voz no está disponible en este teléfono. Usa el corrector inteligente, que funciona sin conexión.",
       "denied": "Permite el micrófono para recitar.",
       "network": "El reconocimiento del teléfono necesita internet (o el paquete árabe sin conexión). O usa el corrector inteligente, que funciona sin conexión.",
-      "download": "La descarga falló. Comprueba la conexión e inténtalo de nuevo."
+      "download": "La descarga falló. Comprueba la conexión e inténtalo de nuevo.",
+      "mic": "Se dejó de escuchar. Toca «Reanudar» para seguir desde donde ibas."
     },
     "heard": "se oyó: {{word}}",
     "youSkipped": "Omitiste:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "No se pudo cargar la página del mushaf (necesita internet la primera vez); las aleyas se muestran como texto.",
     "often": "Errores repetidos",
     "times": "Veces: {{n}}",
-    "practise": "Recitar esta aleya"
+    "practise": "Recitar esta aleya",
+    "phoneWeak": "Estás usando el reconocimiento de voz del teléfono, que confunde palabras del Corán y puede detenerse. El corrector inteligente es más preciso: descárgalo en los ajustes antes de empezar."
   },
   "ruqyah": {
     "title": "Ruqya",

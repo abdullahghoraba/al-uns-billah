@@ -1673,7 +1673,8 @@
       "unavailable": "Gane magana ba ya aiki a wannan waya. Yi amfani da mai gyara mai basira, yana aiki ba tare da intanet ba.",
       "denied": "Ba da izinin makirofo don karatu.",
       "network": "Ganewar waya na buƙatar intanet (ko fakitin Larabci). Ko yi amfani da mai gyara mai basira da ke aiki ba tare da intanet ba.",
-      "download": "Saukewa ta kasa. Duba haɗi ka sake gwadawa."
+      "download": "Saukewa ta kasa. Duba haɗi ka sake gwadawa.",
+      "mic": "Sauraro ya tsaya. Danna “Ci gaba” don ci gaba daga inda ka tsaya."
     },
     "heard": "an ji: {{word}}",
     "youSkipped": "Ka tsallake:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Ba a iya loda shafin mushafi ba (yana bukatar intanet a karon farko), don haka an nuna ayoyin a matsayin rubutu.",
     "often": "Kurakurai masu maimaituwa",
     "times": "Sau: {{n}}",
-    "practise": "Karanta wannan aya"
+    "practise": "Karanta wannan aya",
+    "phoneWeak": "Kana amfani da gane magana na waya, wanda yake kuskuren jin kalmomin Alƙur’ani kuma yana iya tsayawa. Mai gyara mai basira ya fi daidai: sauke shi a saituna kafin ka fara."
   },
   "ruqyah": {
     "title": "Ruƙiyya ta shari'a",

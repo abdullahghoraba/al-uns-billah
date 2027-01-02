@@ -1673,7 +1673,8 @@
       "unavailable": "Bu telefonda nutqni tanish yo‘q. Internetsiz ishlaydigan aqlli tekshiruvchidan foydalaning.",
       "denied": "Tilovat uchun mikrofonga ruxsat bering.",
       "network": "Telefonning nutqni tanish xizmati internetni (yoki oflayn arab tili paketini) talab qiladi. Yoki internetsiz ishlaydigan aqlli tekshiruvchidan foydalaning.",
-      "download": "Yuklab bo‘lmadi. Ulanishni tekshirib, qayta urining."
+      "download": "Yuklab bo‘lmadi. Ulanishni tekshirib, qayta urining.",
+      "mic": "Tinglash to‘xtadi. To‘xtagan joydan davom etish uchun “Davom etish” tugmasini bosing."
     },
     "heard": "eshitildi: {{word}}",
     "youSkipped": "Tashlab ketdingiz:",
@@ -1739,7 +1740,8 @@
     "pageFailed": "Mushaf sahifasini yuklab bo‘lmadi (birinchi marta internet kerak), shuning uchun oyatlar matn sifatida ko‘rsatildi.",
     "often": "Takrorlanadigan xatolar",
     "times": "Marta: {{n}}",
-    "practise": "Shu oyatni o‘qish"
+    "practise": "Shu oyatni o‘qish",
+    "phoneWeak": "Siz telefonning nutqni tanishidan foydalanyapsiz: u Qur’on so‘zlarini noto‘g‘ri eshitadi va to‘xtab qolishi mumkin. Aqlli tekshiruvchi aniqroq: boshlashdan oldin uni sozlamalardan yuklab oling."
   },
   "ruqyah": {
     "title": "Shar'iy ruqya",
